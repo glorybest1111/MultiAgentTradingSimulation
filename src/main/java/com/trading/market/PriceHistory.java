@@ -21,6 +21,12 @@ public class PriceHistory {
         prices.addLast(price);
     }
 
+    /** 重置历史，仅保留一个起点价（真实行情接入时首期前播种用） */
+    public void reset(double seedPrice) {
+        prices.clear();
+        prices.addLast(seedPrice);
+    }
+
     public int size() {
         return prices.size();
     }

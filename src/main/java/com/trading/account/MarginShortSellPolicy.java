@@ -41,7 +41,7 @@ public class MarginShortSellPolicy implements ShortSellPolicy {
             // 虚拟流动性池等无账户对手方不参与做空限制
             return ValidationResult.accept();
         }
-        int currentPosition = account.getPosition();
+        int currentPosition = account.getPosition(symbol);
         int increment = quantity - Math.max(0, currentPosition);
         if (increment <= 0) {
             return ValidationResult.accept();   // 卖出的是已有多头，属于平仓
@@ -70,7 +70,7 @@ public class MarginShortSellPolicy implements ShortSellPolicy {
         if (account == null) {
             return;
         }
-        int increment = Math.min(quantity, Math.max(0, -account.getPosition()));
+        int increment = Math.min(quantity, Math.max(0, -account.getPosition(symbol)));
         if (increment <= 0) {
             return;
         }

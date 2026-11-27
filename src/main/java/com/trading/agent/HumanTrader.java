@@ -18,6 +18,7 @@ import com.trading.model.Side;
 public class HumanTrader implements TraderAgent {
 
     private final CommandSource commandSource;
+    private final String name;
     private boolean exited;
 
     public HumanTrader() {
@@ -25,12 +26,18 @@ public class HumanTrader implements TraderAgent {
     }
 
     public HumanTrader(CommandSource commandSource) {
+        this(commandSource, "HumanTrader");
+    }
+
+    /** 自定义交易者名（订单/决策归属用；用户终端子 Agent 借此与主 Agent 共享同名账户） */
+    public HumanTrader(CommandSource commandSource, String name) {
         this.commandSource = commandSource;
+        this.name = name;
     }
 
     @Override
     public String getName() {
-        return "HumanTrader";
+        return name;
     }
 
     /** 用户已选择退出（GUI/控制台都能用它判断是否需要停止驱动） */

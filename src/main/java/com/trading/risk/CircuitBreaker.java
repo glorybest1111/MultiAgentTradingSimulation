@@ -67,6 +67,15 @@ public class CircuitBreaker {
         }
     }
 
+    /** 市场重置/新盘：清空全部熔断状态（触发标记、暂停计时、滑动窗口、原因）。 */
+    public void reset() {
+        tripped = false;
+        resumeAtMillis = 0;
+        resumeAtTick = Integer.MAX_VALUE;
+        windowPrices.clear();
+        lastReason = "";
+    }
+
     /** 当前是否处于熔断暂停状态 */
     public boolean isHalted(int tick, long nowMillis) {
         if (!tripped) {

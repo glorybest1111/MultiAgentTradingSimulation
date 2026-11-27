@@ -16,4 +16,12 @@ public interface TraderAgent {
      */
     Decision onTick(MarketSnapshot snapshot, TradingApi api);
 
+    /**
+     * 市场整体重置（v2.2 退出登录「不保留」）时调用：清除策略内部状态
+     * （止损单引用、新闻记忆、硬负面待办等），使 AI 以干净状态重新开始。
+     * 默认空实现：控制台旧策略不受影响。
+     */
+    default void reset() {
+    }
+
 }

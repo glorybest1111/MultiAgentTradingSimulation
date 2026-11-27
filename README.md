@@ -27,7 +27,7 @@ Java 课程项目。本项目不仅是股票交易模拟器，而是一个结合
 | 多智能体 AI 交易比赛 | `Momentum`（趋势）/ `Value`（价值）/ `HFT`（高频）/ `MarketMaker`（做市商）同场竞技 |
 | 实时控制台 Dashboard | `simulation/Dashboard` — 每 N 期输出排名与净值（不再是纸面描述） |
 | AI 辩论决策机制 | `ai/` — BullAgent / BearAgent 陈述证据，JudgeAgent 仲裁后执行 |
-| 新闻情绪分析 | `market/` — NewsEngine 发布新闻，情绪分析器打分并影响价格漂移与**全部**交易路径 |
+| 新闻情绪分析 | `market/` — NewsEngine 发布新闻，情绪分析器打分（关键词词典**支持中文与英文**）并影响价格漂移与**全部**交易路径 |
 | 可解释 AI | 每个 AI 每次决策记录动作/置信度/理由；每笔成交记录归因原因，按实验落盘 CSV |
 
 ### 扩展层（本次重构新增）
@@ -46,19 +46,41 @@ Java 课程项目。本项目不仅是股票交易模拟器，而是一个结合
 
 | 项 | 要求 |
 | --- | --- |
+| 系统 | macOS（Intel / Apple 芯片均可）或 Windows 10 / 11（64 位） |
 | JDK | **25 及以上**（项目以 Java 25 编译并运行） |
 | Maven | 可选。不安装也能用 `scripts\run.ps1` 或直接 `javac/java` 编译运行 |
-| JavaFX | 仅 GUI 需要，执行一次下面的下载脚本即可，jar 落在 `lib/` |
+| JavaFX | **已内置**：macOS 用 `lib/mac/`，Windows 用 `lib/win/`（JavaFX 25.0.4，jar + 原生库），无需下载 |
 
-### 步骤 0：下载 JavaFX 依赖（只需一次）
+### 启动方式：双击即用（推荐）
+
+| 系统 | 图形界面 | 终端实验 |
+| --- | --- | --- |
+| macOS | 双击 `启动图形界面.command` | 双击 `运行实验.command` |
+| Windows | 双击 `启动图形界面.bat` | 双击 `运行实验.bat` |
+
+- 两个平台的双击启动器都会**自动查找 JDK ≥ 25**（Windows：`JAVA_HOME`、VS Code 自带运行时、常见安装目录；macOS：`JAVA_HOME`、`~/java/`、`/Library/Java`、PATH），找不到时会提示安装。
+- Windows 双击启动器自动 `chcp 65001` 并加 UTF-8 输出参数，**中文不乱码**。
+- macOS 首次打开若提示"无法验证开发者"，右键 →「打开」放行一次即可。
+
+> **Windows 双击没反应 / 窗口一闪而过？**
+> 1. 先确认 **JDK 是 25 或更高**——JDK 17/21 等旧版本跑不了本项目。没装的话在 PowerShell 里执行
+>    `winget install EclipseAdoptium.Temurin.25.JDK`，装完**重新双击**即可（启动器会自动找到它）。
+> 2. 还不行就用 PowerShell 手动跑一次看完整报错（同时验证脚本本身）：
+>    `cd` 到项目目录，执行 `powershell -ExecutionPolicy Bypass -File .\scripts\run.ps1 gui`，
+>    把窗口里的红字截图反馈即可。
+> 3. 启动器窗口无论成功失败都会停在 `[Launcher] Exit code: N` 这一行——把该窗口截图是最快的排查方式。
+
+### 依赖说明（通常无需操作）
+
+JavaFX 依赖已内置在项目里：macOS 用 `lib/mac/`，Windows 用 `lib/win/`（JavaFX 25.0.4，jar + 原生库；jar 内含平台专属类，**两个目录不能混用**）。
+只有从源码仓库全新克隆（`lib/` 被 `.gitignore` 忽略）时才需要执行一次：
 
 ```powershell
-# 在项目根目录执行
+# 在项目根目录执行（Windows）
 .\scripts\download-javafx.ps1
 ```
 
-脚本会把 `javafx-base / javafx-graphics / javafx-controls`（含 Windows 平台 native）共 6 个 jar 下载到 `lib/`。
-`lib/*.jar` 已在 `.gitignore` 中忽略，换机器时重新执行脚本即可。
+脚本会下载 JavaFX 25.0.4 官方 Windows SDK 并解压到 `lib\win\`。
 
 ### 编码问题（Windows）
 
@@ -108,8 +130,8 @@ Windows 系统 ANSI 代码页是 **GB2312**。当 `java` 的 stdout 被管道/�
 # 0) 指定 JDK 25 安装目录
 $JDK = "C:\Program Files\Java\jdk-25"
 
-# 依赖 classpath（必须先执行过 scripts\download-javafx.ps1）
-$CP = (Get-ChildItem lib -Filter *.jar | ForEach-Object { $_.FullName }) -join ';'
+# 依赖 classpath（Windows 平台 jar 在 lib\win，压缩包已内置）
+$CP = (Get-ChildItem lib\win -Filter *.jar | ForEach-Object { $_.FullName }) -join ';'
 
 # 1) 编译全部源码（含 GUI）
 $SRC = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }
@@ -144,7 +166,7 @@ $JVMPARAM = "-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-Dstderr.encodi
 
 ```powershell
 $JDK = "C:\Program Files\Java\jdk-25"
-$MP  = (Get-ChildItem lib -Filter *.jar | ForEach-Object { $_.FullName }) -join ';'
+$MP  = (Get-ChildItem lib\win -Filter *.jar | ForEach-Object { $_.FullName }) -join ';'
 
 & "$JDK\bin\java.exe" "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" "-Dstderr.encoding=UTF-8" `
     --module-path "$MP" --add-modules javafx.controls `
@@ -270,7 +292,7 @@ flowchart LR
 - **输入隔离**：控制台 `Scanner` 被抽到 `ScannerCommandSource`；GUI 使用非阻塞的 `QueueCommandSource`，彻底消除主循环被 `Scanner` 卡住的风险
 - **并发安全**：`MatchingEngine` 全局锁保护「取最优档 → 成交 → 减仓」复合操作；`Account` 用 `ReentrantLock` 保护余额/持仓；`OrderBook` 方法同步
 - **做空**：`Account` 增加 `shortPosition` / `borrowedShares` / `margin` / `loanInterest`；三种模式见 `ShortSellingMode`（默认 `LEGACY` 以保持历史实验逐比特可复现）
-- **风控**：委托价超出参考价 ±10% 拒单；窗口内跌幅 ≥5% 触发熔断并暂停交易。离线实验按「仿真期数」计时，GUI 实时模式可切换为真实毫秒计时
+- **风控**：委托价超出参考价 ±10% 拒单；窗口内跌幅 ≥5% 触发熔断并暂停交易。涨跌停参考价支持滚动锚定（`SimulationConfig.priceLimitReferenceTicks`，GUI 默认锚定 20 期前价格，近似「昨收价」；0 = 锚定初始价，离线实验默认保持旧行为以逐比特复现历史结果）。离线实验按「仿真期数」计时，GUI 实时模式可切换为真实毫秒计时
 
 ### 模块二：JavaFX 前端与权限系统
 

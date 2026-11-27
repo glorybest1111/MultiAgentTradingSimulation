@@ -20,8 +20,9 @@ data/
 .classpath
 .project
 
-# 第三方依赖 jar（体积较大，用 scripts/download-javafx.ps1 重新拉取）
-lib/*.jar
+# 第三方依赖（JavaFX 按平台分目录：lib/mac、lib/win，体积较大，
+# Windows 端用 scripts/download-javafx.ps1 重新拉取）
+lib/
 
 # 系统文件
 .DS_Store

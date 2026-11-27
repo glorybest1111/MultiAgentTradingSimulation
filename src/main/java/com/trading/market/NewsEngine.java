@@ -1,6 +1,8 @@
 package com.trading.market;
 
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Random;
 import java.util.concurrent.CopyOnWriteArrayList;
 
@@ -34,6 +36,7 @@ public class NewsEngine {
     private final SentimentAnalyzer analyzer;
     private final Random rng;
     private final List<NewsListener> listeners = new CopyOnWriteArrayList<>();
+    private final Map<String, String[]> symbolPools = new LinkedHashMap<>();
     private volatile double probability;
 
     public NewsEngine(SentimentAnalyzer analyzer, Random rng, double probability) {
@@ -50,7 +53,28 @@ public class NewsEngine {
         String headline = NEWS_POOL[rng.nextInt(NEWS_POOL.length)];
         // 情绪分数 × 随机强度 (0.7 ~ 1.3)
         double impact = analyzer.analyze(headline) * (0.7 + rng.nextDouble() * 0.6);
-        return publish(headline, impact);
+        return publish(headline, impact, null);
+    }
+
+    /** 为指定标的注册新闻池（v2.0 单标的消息：从该标的池随机取一条并打上 symbol 标签） */
+    public synchronized void setSymbolPool(String symbol, String[] pool) {
+        if (symbol != null && pool != null && pool.length > 0) {
+            symbolPools.put(symbol, pool);
+        }
+    }
+
+    /** 每期为指定标的以 probability 的概率发布一条新闻；不发布时返回 null */
+    public synchronized NewsItem maybeGenerateFor(String symbol) {
+        if (rng.nextDouble() > probability) {
+            return null;
+        }
+        String[] pool = symbolPools.get(symbol);
+        if (pool == null || pool.length == 0) {
+            return null;
+        }
+        String headline = pool[rng.nextInt(pool.length)];
+        double impact = analyzer.analyze(headline) * (0.7 + rng.nextDouble() * 0.6);
+        return publish(headline, impact, symbol);
     }
 
     /**
@@ -65,7 +89,7 @@ public class NewsEngine {
             return null;
         }
         double impact = analyzer.analyze(content) * (0.7 + rng.nextDouble() * 0.6);
-        return publish(content.trim(), impact);
+        return publish(content.trim(), impact, null);
     }
 
     /** 指定确定冲击力度地发布（用于可复现实验） */
@@ -73,11 +97,19 @@ public class NewsEngine {
         if (content == null || content.isBlank()) {
             return null;
         }
-        return publish(content.trim(), impact);
+        return publish(content.trim(), impact, null);
     }
 
-    private NewsItem publish(String headline, double impact) {
-        NewsItem item = new NewsItem(headline, impact);
+    /** v2.4：指定单标的 + 指定冲击力度地发布（前一天真实新闻接入用；控制台路径不使用） */
+    public synchronized NewsItem injectNews(String content, double impact, String symbol) {
+        if (content == null || content.isBlank()) {
+            return null;
+        }
+        return publish(content.trim(), impact, symbol);
+    }
+
+    private NewsItem publish(String headline, double impact, String symbol) {
+        NewsItem item = new NewsItem(headline, impact, symbol);
         for (NewsListener listener : listeners) {
             // 监听器异常不应影响主循环
             try {

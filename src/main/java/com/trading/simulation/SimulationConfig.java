@@ -7,7 +7,21 @@ package com.trading.simulation;
 public class SimulationConfig {
 
     // ---------------- 基础 ----------------
-    public String symbol = "AAPL";
+    /**
+     * 股票代码列表（多股票支持）。首个元素为「主标的」：
+     * 无参兼容 API（{@code getPrice()} 等）与控制台实验输出均以主标的为准。
+     * 默认单标的，控制台三个实验的行为与旧版完全一致。
+     */
+    public String[] symbols = { "AAPL" };
+
+    /** 兼容旧单标的用法：读取 = symbols[0]；赋值 = 只保留该标的 */
+    public String getSymbol() {
+        return symbols[0];
+    }
+
+    public void setSymbol(String symbol) {
+        this.symbols = new String[] { symbol };
+    }
     /** 实验名：用于日志分文件与控制台标题 */
     public String experimentName = "simulation";
     public double initialPrice = 150;
@@ -23,6 +37,12 @@ public class SimulationConfig {
     public double moodScale = 0.0005;        // 情绪对价格漂移的影响
     /** 情绪是否参与 Agent 决策（关闭后即为「无情绪」对照组） */
     public boolean sentimentAffectsStrategies = true;
+    /**
+     * v2.0 三AI磋商模式：true 时自动新闻按标的生成（每条新闻只冲击一只股票，
+     * 各 AI 只对自己标的的新闻做反应）；false 时保持市场级新闻（旧行为，
+     * 离线实验逐比特可复现）。
+     */
+    public boolean symbolScopedNews = false;
 
     // ---------------- 账户与费用 ----------------
     public double initialCash = 100_000;     // 每个账户初始资金
@@ -37,7 +57,13 @@ public class SimulationConfig {
 
     // ---------------- 风控：涨跌停 + 熔断 ----------------
     public boolean riskControlEnabled = true;
-    public double priceLimitPct = 0.10;           // 相对参考价（初始价）±10% 拒单
+    public double priceLimitPct = 0.10;           // 相对参考价 ±10% 拒单
+    /**
+     * 涨跌停参考价滚动窗口：&gt;0 时参考价锚定 N 期前的价格（近似真实市场的「昨收价」），
+     * 避免长期运行时涨跌停区间与当前行情越离越远、盘口被大量拒单。
+     * 0 表示锚定初始价（旧行为，保持离线实验逐比特可复现）。
+     */
+    public int priceLimitReferenceTicks = 0;
     public double circuitBreakerDropPct = 0.05;   // 窗口内跌幅超过 5% 触发熔断
     public int circuitBreakerWindow = 20;         // 熔断观察窗口（期数）
     public long circuitBreakerHaltMillis = 60_000L; // 熔断暂停时长（真实时钟模式）
@@ -54,7 +80,7 @@ public class SimulationConfig {
     /** 复制配置用于对比实验 */
     public SimulationConfig copy() {
         SimulationConfig c = new SimulationConfig();
-        c.symbol = symbol;
+        c.symbols = symbols.clone();
         c.experimentName = experimentName;
         c.initialPrice = initialPrice;
         c.ticks = ticks;
@@ -66,6 +92,7 @@ public class SimulationConfig {
         c.moodDecay = moodDecay;
         c.moodScale = moodScale;
         c.sentimentAffectsStrategies = sentimentAffectsStrategies;
+        c.symbolScopedNews = symbolScopedNews;
         c.initialCash = initialCash;
         c.feeRate = feeRate;
         c.slippagePerLevel = slippagePerLevel;
@@ -75,6 +102,7 @@ public class SimulationConfig {
         c.borrowInterestPerTick = borrowInterestPerTick;
         c.riskControlEnabled = riskControlEnabled;
         c.priceLimitPct = priceLimitPct;
+        c.priceLimitReferenceTicks = priceLimitReferenceTicks;
         c.circuitBreakerDropPct = circuitBreakerDropPct;
         c.circuitBreakerWindow = circuitBreakerWindow;
         c.circuitBreakerHaltMillis = circuitBreakerHaltMillis;

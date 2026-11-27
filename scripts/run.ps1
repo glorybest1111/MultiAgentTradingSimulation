@@ -42,8 +42,13 @@ Set-Location $root
 # ---------- 2. Locate a JDK >= 25 ----------
 function Get-JdkVersion($exe) {
     if (-not (Test-Path $exe)) { return 0 }
-    # PowerShell 5.1 对原生命令 stderr 的处理不可靠，统一交给 cmd 合并捕获
-    $out = (cmd /c "`"$exe`" -version 2>&1" | Out-String)
+    # 直接调用（避免 cmd /c 引号拼接在含空格路径下失效）；
+    # java -version 走 stderr，PS 5.1 在 EAP=Stop 下会抛 NativeCommandError，这里临时放宽
+    $prev = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    $out = ''
+    try { $out = (& $exe '-version' 2>&1 | Out-String) } catch { }
+    $ErrorActionPreference = $prev
     if ($out -match '"(\d+)(\.(\d+))?') {
         $major = [int]$Matches[1]
         if ($major -eq 1 -and $Matches[3]) { $major = [int]$Matches[3] }
@@ -56,6 +61,10 @@ $candidates = @()
 if ($Jdk -ne '') { $candidates += (Join-Path $Jdk 'bin\java.exe') }
 if ($env:JAVA_HOME) { $candidates += (Join-Path $env:JAVA_HOME 'bin\java.exe') }
 
+# PATH 里的 java（Get-Command 取首次命中）
+$pathJava = Get-Command 'java.exe' -ErrorAction SilentlyContinue
+if ($pathJava) { $candidates += $pathJava.Source }
+
 # VS Code ships its own Temurin runtime (redhat.java extension)
 $vscodeExt = Join-Path $env:USERPROFILE '.vscode\extensions'
 if (Test-Path $vscodeExt) {
@@ -63,10 +72,13 @@ if (Test-Path $vscodeExt) {
         -ErrorAction SilentlyContinue | Where-Object { $_.FullName -like '*redhat.java*' } |
         ForEach-Object { $_.FullName })
 }
-# Common JDK install roots
-foreach ($base in @('C:\Program Files\Java', 'C:\Program Files\Eclipse Adoption',
-    'C:\Program Files\Microsoft', 'C:\Program Files\BellSoft')) {
-    if (Test-Path $base) {
+# Common JDK install roots（含各发行版默认目录；Adoptium 拼写勿写错）
+$adoptiumLocal = ''
+if ($env:LOCALAPPDATA) { $adoptiumLocal = Join-Path $env:LOCALAPPDATA 'Programs\Eclipse Adoptium' }
+foreach ($base in @('C:\Program Files\Java', 'C:\Program Files\Eclipse Adoptium',
+    'C:\Program Files\Microsoft', 'C:\Program Files\BellSoft', 'C:\Program Files\Zulu',
+    'C:\Program Files\Amazon Corretto', 'C:\Program Files\IBM', $adoptiumLocal)) {
+    if ($base -and (Test-Path $base)) {
         $candidates += @(Get-ChildItem -Path $base -Recurse -Depth 3 -Filter 'java.exe' `
             -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName })
     }
@@ -74,17 +86,26 @@ foreach ($base in @('C:\Program Files\Java', 'C:\Program Files\Eclipse Adoption'
 
 $javaExe = $null
 $best = 0
+$foundAny = $null
+$foundAnyVer = 0
 foreach ($candidate in ($candidates | Select-Object -Unique)) {
     $version = Get-JdkVersion $candidate
+    if ($version -gt 0 -and $version -gt $foundAnyVer) { $foundAnyVer = $version; $foundAny = $candidate }
     if ($version -ge 25 -and $version -gt $best) { $best = $version; $javaExe = $candidate }
 }
 
 if (-not $javaExe) {
-    Write-Host "[错误] 没有找到 JDK 25 及以上版本。" -ForegroundColor Red
+    Write-Host "[错误] 没有找到 JDK 25 及以上版本（JDK 17/21 等旧版本跑不了本项目）。" -ForegroundColor Red
+    if ($foundAnyVer -gt 0) {
+        Write-Host "       检测到 Java $foundAnyVer：$foundAny —— 版本过低，请升级到 JDK 25+。" -ForegroundColor Red
+    }
     Write-Host "       已尝试的路径：" -ForegroundColor Red
     foreach ($candidate in ($candidates | Select-Object -Unique)) { Write-Host "         $candidate" }
-    Write-Host "       解决方式：安装 JDK 25 后用 -Jdk 指定，例如" -ForegroundColor Yellow
-    Write-Host "         .\scripts\run.ps1 -Jdk 'C:\Program Files\Java\jdk-25'" -ForegroundColor Yellow
+    Write-Host "       解决方式（任选其一）：" -ForegroundColor Yellow
+    Write-Host "         1) 装 Temurin JDK 25：https://adoptium.net/temurin/releases/?version=25" -ForegroundColor Yellow
+    Write-Host "            或在 PowerShell 里执行：winget install EclipseAdoptium.Temurin.25.JDK" -ForegroundColor Yellow
+    Write-Host "         2) 如果已经装好，指定路径运行：" -ForegroundColor Yellow
+    Write-Host "            .\scripts\run.ps1 gui -Jdk 'C:\Program Files\Eclipse Adoptium\jdk-25.x.x-hotspot'" -ForegroundColor Yellow
     exit 2
 }
 
@@ -93,7 +114,8 @@ Write-Host "JDK   : $javaExe  (Java $best)" -ForegroundColor DarkGray
 Write-Host "编码   : 终端 $([Console]::OutputEncoding.WebName), 代码页 $((chcp) -replace '.*: ')" -ForegroundColor DarkGray
 
 # ---------- 3. Dependency classpath ----------
-$fxCp = (Get-ChildItem -Path lib -Filter *.jar -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName }) -join ';'
+# JavaFX 的 jar 按平台分目录：Windows 用 lib\win，macOS 用 lib\mac
+$fxCp = (Get-ChildItem -Path 'lib\win' -Filter *.jar -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName }) -join ';'
 
 # The actual mojibake fix: file.encoding does not affect stdout
 $javaFlags = @('-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8')
@@ -122,14 +144,20 @@ switch ($Task) {
         Write-Host "编译完成: $($src.Count) 个源文件 -> target\classes" -ForegroundColor Green
     }
     'gui' {
-        if (-not $fxCp) { Write-Host '[错误] 缺少 JavaFX，请先运行 .\scripts\download-javafx.ps1' -ForegroundColor Red; exit 3 }
+        if (-not $fxCp) { Write-Host '[错误] lib\win 缺少 JavaFX，请先运行 .\scripts\download-javafx.ps1' -ForegroundColor Red; exit 3 }
+        if (-not (Test-Path 'lib\win\glass.dll')) {
+            Write-Host '[错误] lib\win 缺少 JavaFX 原生库（glass.dll）。请确认压缩包完整解压，或运行 .\scripts\download-javafx.ps1 重新下载。' -ForegroundColor Red; exit 5
+        }
         if (-not (Test-Path 'target\classes\com\trading\Main.class')) {
             Write-Host '[错误] 尚未编译，请先运行 .\scripts\run.ps1 build' -ForegroundColor Red; exit 4
         }
         $all = $javaFlags + @('--module-path', $fxCp, '--add-modules', 'javafx.controls',
             '--enable-native-access=javafx.graphics', '-cp', 'target\classes',
             'com.trading.ui.TradingPlatformApplication')
+        Write-Host "[启动] $javaExe" -ForegroundColor DarkGray
+        Write-Host "[启动] 如窗口未出现，请把本窗口全部输出截图反馈。" -ForegroundColor DarkGray
         & $javaExe $all
+        if ($LASTEXITCODE -ne 0) { Write-Host "[错误] GUI 进程退出码 $LASTEXITCODE（Java 异常信息见上方）" -ForegroundColor Red; exit $LASTEXITCODE }
     }
     'main' { Invoke-JavaTask @('com.trading.Main') "target\classes;$fxCp" }
     'human' { Invoke-JavaTask @('com.trading.Main', '--human') "target\classes;$fxCp" }

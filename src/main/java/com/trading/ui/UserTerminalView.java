@@ -14,10 +14,10 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
-import javafx.scene.chart.LineChart;
-import javafx.scene.chart.NumberAxis;
-import javafx.scene.chart.XYChart;
+import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
+import javafx.scene.control.ButtonBar;
+import javafx.scene.control.ButtonType;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
@@ -33,7 +33,11 @@ import java.io.File;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
 import java.util.List;
+import java.util.Map;
+import java.util.Optional;
 
 /**
  * 普通用户终端：
@@ -52,13 +56,21 @@ public class UserTerminalView {
     private final UserTerminalAgent agent;
     private final Stage stage;
 
-    private final XYChart.Series<Number, Number> priceSeries = new XYChart.Series<>();
+    private final CandleStickChart candleChart = new CandleStickChart();
     private final ListView<String> bookList = new ListView<>();
     private final ListView<String> newsList = new ListView<>();
     private final Label accountLabel = new Label();
     private final Label statusLabel = new Label();
+    /** 操作回报：下单/撤单/导出的结果提示——持久显示，不被每秒行情刷新覆盖 */
+    private final Label actionFeedbackLabel = new Label("尚未下单");
     private final Label profileLabel = new Label("尚未开启 AI 托管");
+    private final Label symbolTitle = new Label();
     private final NewsListener newsListener;
+    private ComboBox<String> symbolBox;
+    private TextField priceField;
+    private AIMonitorView aiMonitor;
+    /** v2.1 退出登录流程守卫：防止关闭请求/按钮重复触发确认弹窗 */
+    private boolean loggingOut = false;
 
     public UserTerminalView(TradingPlatformApplication app, UserTerminalAgent agent, Session session) {
         this.app = app;
@@ -74,19 +86,19 @@ public class UserTerminalView {
     }
 
     private void build() {
-        // ---- 行情 ----
-        NumberAxis xAxis = new NumberAxis("期数", 0, 200, 20);
-        NumberAxis yAxis = new NumberAxis("价格", 0, 400, 20);
-        yAxis.setForceZeroInRange(false);
-        LineChart<Number, Number> chart = new LineChart<>(xAxis, yAxis);
-        chart.setTitle("实时价格走势");
-        chart.setAnimated(false);
-        chart.setCreateSymbols(false);
-        priceSeries.setName("price");
-        chart.getData().add(priceSeries);
-        chart.setPrefHeight(240);
-        xAxis.setAutoRanging(true);
-        yAxis.setAutoRanging(true);
+        // ---- 选股 ----
+        String[] symbols = app.getSymbols();
+        symbolBox = new ComboBox<>(FXCollections.observableArrayList(symbols));
+        symbolBox.setValue(symbols.length > 0 ? symbols[0] : "");
+        symbolBox.setOnAction(event -> {
+            String symbol = selectedSymbol();
+            app.setTradingSymbol(session, symbol);
+            priceField.setText(String.format("%.2f", app.getPrice(symbol)));
+            refresh();
+        });
+
+        // ---- 行情：东方财富风格 1 分钟 K 线图（十字光标，红涨绿跌） ----
+        candleChart.setPrefHeight(320);
 
         // ---- 盘口 ----
         bookList.setPrefHeight(180);
@@ -98,7 +110,7 @@ public class UserTerminalView {
         typeBox.setValue(OrderType.LIMIT);
         TextField quantityField = new TextField("10");
         quantityField.setPrefWidth(70);
-        TextField priceField = new TextField("150");
+        priceField = new TextField(String.format("%.2f", app.getPrice(symbols[0])));
         priceField.setPrefWidth(80);
 
         Button submitButton = new Button("下单");
@@ -106,19 +118,35 @@ public class UserTerminalView {
             try {
                 int quantity = Integer.parseInt(quantityField.getText().trim());
                 double price = Double.parseDouble(priceField.getText().trim());
-                if (typeBox.getValue() == OrderType.MARKET) {
-                    price = app.getPrice();
+                OrderType type = typeBox.getValue();
+                Side side = sideBox.getValue();
+                if (type == OrderType.MARKET) {
+                    price = app.getPrice(selectedSymbol());
                 }
-                app.placeUserOrder(session, sideBox.getValue(), typeBox.getValue(), Math.max(1, quantity), price);
+                TradingPlatformApplication.OrderResult result = app.placeUserOrder(
+                        session, selectedSymbol(), side, type, Math.max(1, quantity), price);
+                String action = side == Side.BUY ? "买入" : "卖出";
+                if (result.filled() > 0) {
+                    String msg = String.format("✅ 已成交：%s %d 股 @%.2f", action, result.filled(), result.avgFillPrice());
+                    if (result.resting()) {
+                        msg += String.format("；剩余 %d 股已挂入五档", result.remaining());
+                    }
+                    actionFeedbackLabel.setText(msg);
+                } else if (result.resting()) {
+                    actionFeedbackLabel.setText(String.format("📌 已挂单：%s %d 股 @%.2f，等市场走到你的价位",
+                            action, result.remaining(), price));
+                } else {
+                    actionFeedbackLabel.setText("❌ 下单被拒：可能超出涨跌停价或熔断暂停中");
+                }
             } catch (NumberFormatException e) {
-                statusLabel.setText("数量/价格格式错误");
+                actionFeedbackLabel.setText("数量/价格格式错误");
             } catch (SecurityException e) {
-                statusLabel.setText("下单失败：" + e.getMessage());
+                actionFeedbackLabel.setText("下单失败：" + e.getMessage());
             }
         });
 
         Button cancelButton = new Button("撤销我的挂单");
-        cancelButton.setOnAction(event -> statusLabel.setText("已撤销 " + app.cancelMyOrders(session) + " 笔挂单"));
+        cancelButton.setOnAction(event -> actionFeedbackLabel.setText("已撤销 " + app.cancelMyOrders(session) + " 笔挂单"));
 
         GridPane tradePane = new GridPane();
         tradePane.setHgap(8);
@@ -147,19 +175,34 @@ public class UserTerminalView {
         exportButton.setOnAction(event -> export());
 
         Button logoutButton = new Button("退出登录");
-        logoutButton.setOnAction(event -> {
-            stage.close();
-            app.logout(session);
+        logoutButton.setOnAction(event -> confirmLogout());
+
+        // ---- 九AI 交易大厅（v2.6：三性格 × 各 3 账户的即时交易记录与持仓盈亏） ----
+        Button aiMonitorButton = new Button("进入九AI 交易大厅");
+        aiMonitorButton.setOnAction(event -> {
+            if (aiMonitor == null || !aiMonitor.isShowing()) {
+                aiMonitor = new AIMonitorView(app);
+                aiMonitor.show();
+            } else {
+                aiMonitor.toFront();
+            }
         });
 
-        VBox left = new VBox(8, new Label("【实时行情】"), chart, new Label("【买卖五档】"), bookList);
+        VBox left = new VBox(8,
+                new Label("【选择股票】"), symbolBox,
+                new Label("【实时行情 · 1 分钟 K 线】（九AI 磋商定价）"), symbolTitle, candleChart,
+                new Label("【买卖五档】"), bookList);
+        actionFeedbackLabel.setWrapText(true);
         VBox right = new VBox(8,
                 new Label("【账户】账号 " + session.getUser().getUsername()), accountLabel,
-                new Label("【交易面板】"), tradePane, statusLabel,
+                new Label("【交易面板】"), tradePane,
+                new Label("【操作回报】"), actionFeedbackLabel,
+                statusLabel,
                 new Label("【AI 智能投顾】"), aiToggle, profileLabel,
+                new Label("【九AI 交易大厅】"), aiMonitorButton,
                 new Label("【新闻播报 · 只读】"), newsList,
                 new HBox(8, exportButton, logoutButton));
-        left.setPrefWidth(520);
+        left.setPrefWidth(540);
         right.setPrefWidth(430);
         left.setPadding(new Insets(10));
         right.setPadding(new Insets(10));
@@ -167,28 +210,82 @@ public class UserTerminalView {
         this.stage.setScene(new Scene(new HBox(10, left, right), 980, 660));
         this.stage.setTitle("用户终端 - " + session.getUser().getUsername());
         this.stage.setOnCloseRequest(event -> {
-            app.removeNewsListener(newsListener);
-            app.logout(session);
+            event.consume();  // v2.1：先弹「是否保留数据」，确认后才真正关闭
+            confirmLogout();
         });
+    }
+
+    /**
+     * v2.3 退出登录确认弹窗：是否封存九AI磋商数据（K线走势、九AI 持仓现金、即时成交记录）。
+     * 保留 → 市场快照 + 账户落盘存档，市场停止在当期，下次登录/启动从停住的地方继续；
+     * 不保留 → 删除全部存档，整个市场重置并停止（登录后重新集合竞价）；
+     * 取消 → 留在终端。
+     */
+    private void confirmLogout() {
+        if (loggingOut) {
+            return;
+        }
+        // 已被其他终端踢下线：会话已失效，直接关闭，不再询问封存
+        if (!session.isValid()) {
+            loggingOut = true;
+            if (aiMonitor != null && aiMonitor.isShowing()) {
+                aiMonitor.close();
+            }
+            app.removeNewsListener(newsListener);
+            stage.close();
+            return;
+        }
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        alert.setTitle("退出登录");
+        alert.setHeaderText("是否保留当前数据？（九AI 磋商数据）");
+        String savedTip = app.hasSavedState(session.getUser().getUsername())
+                ? "\n\n提示：该账号已有封存数据——选择「保留」将覆盖旧档，选择「不保留」将删除存档。"
+                : "";
+        alert.setContentText("当前市场：" + app.marketSummary() + "\n当前账户："
+                + app.accountSummary(session) + "\n\n"
+                + "· 保留数据并封存 → 九AI 磋商数据整体封存（K线走势、九AI 持仓现金、即时成交记录、最新价格），市场停止在当期不再后台运行；下次登录/启动在之前数据的基础上继续（K线接着长、九AI 接着磋商）；\n"
+                + "· 不保留，重新开始 → 九AI 磋商数据清空，市场整体重置并停止（登录后重新集合竞价、K线清空、账户回到初始 10 万现金）。" + savedTip);
+        ButtonType keepButton = new ButtonType("保留数据并封存", ButtonBar.ButtonData.YES);
+        ButtonType resetButton = new ButtonType("不保留，重新开始", ButtonBar.ButtonData.NO);
+        ButtonType cancelButton = new ButtonType("取消", ButtonBar.ButtonData.CANCEL_CLOSE);
+        alert.getButtonTypes().setAll(keepButton, resetButton, cancelButton);
+        Optional<ButtonType> choice = alert.showAndWait();
+        if (choice.isEmpty() || choice.get() == cancelButton) {
+            return;  // 取消：留在用户终端
+        }
+        loggingOut = true;
+        // 三AI 交易大厅随终端一起关闭：市场停止在当期，大厅不再展示
+        if (aiMonitor != null && aiMonitor.isShowing()) {
+            aiMonitor.close();
+        }
+        app.removeNewsListener(newsListener);
+        app.logoutWithChoice(session, choice.get() == keepButton);
+        stage.close();
+    }
+
+    /** 当前选中的股票代码（下拉未就绪时回退 Agent 绑定标的） */
+    private String selectedSymbol() {
+        String symbol = symbolBox == null ? null : symbolBox.getValue();
+        return symbol == null || symbol.isEmpty() ? agent.getTradingSymbol() : symbol;
     }
 
     private void refresh() {
         if (!session.isValid()) {
             return;
         }
-        double price = app.getPrice();
-        int tick = app.getSimulation().getCurrentTick();
-
-        if (priceSeries.getData().size() > 300) {
-            priceSeries.getData().remove(0);
+        String symbol = selectedSymbol();
+        if (symbol == null || symbol.isEmpty()) {
+            return;
         }
-        priceSeries.getData().add(new XYChart.Data<>(tick, price));
-        if (priceSeries.getNode() != null) {
-            priceSeries.getNode().setStyle("-fx-stroke: #2563eb;");
-        }
+        double price = app.getPrice(symbol);
+        // 1 分钟 K 线：三 AI 磋商产生的蜡烛 + 昨开价基准（涨幅 = 相对前一天开盘初值）
+        candleChart.setData(symbol, app.getSessionCandles(symbol), app.getSeedPrice(symbol), price);
+        double seed = app.getSeedPrice(symbol);
+        symbolTitle.setText(String.format("%s %s 最新价 %.2f（%+.2f%%）",
+                symbol, app.getStockName(symbol), price, seed > 0 ? (price - seed) / seed * 100 : 0));
 
         ObservableList<String> book = FXCollections.observableArrayList();
-        var orderBook = app.getSimulation().getEngine().getOrderBook();
+        var orderBook = app.getSimulation().getEngine().getOrderBook(symbol);
         List<double[]> asks = SlippageEstimator.topLevels(orderBook, Side.SELL, 5);
         List<double[]> bids = SlippageEstimator.topLevels(orderBook, Side.BUY, 5);
         book.add(String.format("%-12s %8s | %-12s %8s", "ASK(sell)", "Size", "BID(buy)", "Size"));
@@ -202,17 +299,29 @@ public class UserTerminalView {
         Account account = app.getAccounts().get(session.getUser().getTraderName());
         double base = app.getConfig().initialCash;
         if (account != null) {
-            double equity = account.equity(price);
+            double equity = account.equity(app.getPrices());
             int openOrders = app.getSimulation().openOrdersOf(session.getUser().getTraderName()).size();
+            StringBuilder positionText = new StringBuilder();
+            for (Map.Entry<String, Integer> entry : account.getPositions().entrySet()) {
+                if (positionText.length() > 0) {
+                    positionText.append(" / ");
+                }
+                positionText.append(entry.getKey()).append(":").append(entry.getValue());
+            }
+            if (positionText.length() == 0) {
+                positionText.append("无");
+            }
             accountLabel.setText(String.format(
-                    "现金 %.2f | 持仓 %d | 总权益 %.2f | 收益率 %+.2f%%\n"
+                    "现金 %.2f | 持仓 [%s] | 总权益 %.2f | 收益率 %+.2f%%\n"
                             + "累计已实现 %.2f | 手续费 %.2f | 成交 %d 笔 | 在途挂单 %d",
-                    account.getCash(), account.getPosition(), equity,
+                    account.getCash(), positionText, equity,
                     base > 0 ? (equity - base) / base * 100 : 0,
                     account.getRealizedPnl(), account.getTotalFees(), account.getTradeCount(), openOrders));
         }
-        statusLabel.setText(String.format("最新价 %.2f | 第 %d 期 | %s",
-                price, tick, app.isHalted() ? "熔断暂停中" : "正常交易"));
+        statusLabel.setText(String.format("%s 最新价 %.2f | %s | %s",
+                symbol, price,
+                LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss")),
+                app.getSimulation().isHalted(symbol) ? "熔断暂停中" : "正常交易"));
 
         UserProfile profile = agent.getCustodyAgent().getProfile();
         if (agent.isAiManaged() && profile != null) {
@@ -241,11 +350,11 @@ public class UserTerminalView {
         try {
             Path generated = app.exportUserCsv(session);
             Files.copy(generated, target.toPath(), StandardCopyOption.REPLACE_EXISTING);
-            statusLabel.setText("已导出到 " + target.getAbsolutePath());
+            actionFeedbackLabel.setText("已导出到 " + target.getAbsolutePath());
         } catch (SecurityException e) {
-            statusLabel.setText("导出失败：" + e.getMessage());
+            actionFeedbackLabel.setText("导出失败：" + e.getMessage());
         } catch (Exception e) {
-            statusLabel.setText("导出失败：" + e.getMessage());
+            actionFeedbackLabel.setText("导出失败：" + e.getMessage());
         }
     }
 

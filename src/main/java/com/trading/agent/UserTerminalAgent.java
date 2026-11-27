@@ -17,10 +17,12 @@ public class UserTerminalAgent implements TraderAgent {
     private final HumanTrader humanTrader;
     private final AiCustodyAgent custodyAgent;
     private volatile boolean aiManaged;
+    /** 当前交易标的（GUI 选股联动）；null 时仿真使用主标的 */
+    private volatile String tradingSymbol;
 
     public UserTerminalAgent(String traderName, LLMClient llmClient, double initialCash, double referencePrice) {
         this.traderName = traderName;
-        this.humanTrader = new HumanTrader(commandSource);
+        this.humanTrader = new HumanTrader(commandSource, traderName);
         this.custodyAgent = new AiCustodyAgent(traderName, llmClient);
         this.custodyAgent.setInitialCash(initialCash);
         this.custodyAgent.setReferencePrice(referencePrice);
@@ -42,6 +44,15 @@ public class UserTerminalAgent implements TraderAgent {
     /** GUI 的「AI 智能托管」开关 */
     public void setAiManaged(boolean aiManaged) {
         this.aiManaged = aiManaged;
+    }
+
+    /** 当前选中的交易标的（GUI 选股联动）；未设置时为 null（仿真回退主标的） */
+    public String getTradingSymbol() {
+        return tradingSymbol;
+    }
+
+    public void setTradingSymbol(String symbol) {
+        this.tradingSymbol = symbol;
     }
 
     /** GUI 提交人工下单指令 */

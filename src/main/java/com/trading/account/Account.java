@@ -2,26 +2,33 @@ package com.trading.account;
 
 import com.trading.model.Side;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.concurrent.locks.ReentrantLock;
 
 /**
  * 交易账户：现金 + 持仓 + 已实现盈亏 + 手续费 + 空头/保证金。
  *
- * <p>多头用正数表示，空头用负数表示（{@link #getPosition()} 返回净持仓）；
- * 同时单独维护 {@code shortPosition} / {@code borrowedShares} / {@code margin} /
- * {@code loanInterest} 四个字段，用于做空额度、保证金占用与强平风控。
+ * <p>持仓按股票标的分别记账（{@code positions}/{@code avgCosts} 两表），
+ * 多头用正数表示，空头用负数表示；{@link #getPosition(String)} 返回某标的净持仓，
+ * 无参的 {@link #getPosition()} 返回全部标的净持仓之和（兼容旧单标的 API）。
+ * 空头相关的 {@code shortPosition} / {@code borrowedShares} / {@code margin} /
+ * {@code loanInterest} 四个字段仍为账户级汇总，用于做空额度、保证金占用与强平风控。
  *
  * <p>账户状态是本系统的「钱」，所有变更方法均为线程安全
  * （GUI 线程、Timer 线程、AI 托管线程可能并发操作同一账户）。
  */
 public class Account {
 
+    /** 无参兼容 API 的默认标的（旧版单标的行为） */
+    public static final String DEFAULT_SYMBOL = "AAPL";
+
     private final ReentrantLock lock = new ReentrantLock();
 
     private final String name;
     private double cash;
-    private int position;            // 净持仓：正 = 多头，负 = 空头
-    private double avgCost;          // 持仓均价（加权平均成本）
+    private final Map<String, Integer> positions = new HashMap<>(); // 各标的净持仓：正 = 多头，负 = 空头
+    private final Map<String, Double> avgCosts = new HashMap<>();   // 各标的持仓均价（加权平均成本）
     private double realizedPnl;      // 已实现盈亏
     private double totalFees;        // 累计手续费
     private int tradeCount;          // 累计成交笔数
@@ -43,15 +50,20 @@ public class Account {
      * 结算一笔成交：买方按成交额 + 手续费扣现金，卖方按成交额 - 手续费收现金。
      */
     public void applyFill(Side side, double price, int quantity, double fee) {
+        applyFill(DEFAULT_SYMBOL, side, price, quantity, fee);
+    }
+
+    /** 多股票版结算：按订单标的记入对应持仓 */
+    public void applyFill(String symbol, Side side, double price, int quantity, double fee) {
         lock.lock();
         try {
             totalFees += fee;
             tradeCount++;
             if (side == Side.BUY) {
-                buy(price, quantity);
+                buy(symbol, price, quantity);
                 cash -= price * quantity + fee;
             } else {
-                sell(price, quantity);
+                sell(symbol, price, quantity);
                 cash += price * quantity - fee;
             }
         } finally {
@@ -59,7 +71,35 @@ public class Account {
         }
     }
 
-    private void buy(double price, int quantity) {
+    /**
+     * 状态封存恢复（v2.1 退出登录「保留数据」续玩）：把现金 / 各标的持仓与成本 /
+     * 盈亏统计整体覆盖为存档值。做空相关状态清零（图形界面未开做空）。
+     */
+    public void restoreState(double cash, Map<String, Integer> positions,
+                             Map<String, Double> avgCosts, double realizedPnl,
+                             double totalFees, int tradeCount) {
+        lock.lock();
+        try {
+            this.cash = cash;
+            this.positions.clear();
+            this.positions.putAll(positions);
+            this.avgCosts.clear();
+            this.avgCosts.putAll(avgCosts);
+            this.realizedPnl = realizedPnl;
+            this.totalFees = totalFees;
+            this.tradeCount = tradeCount;
+            this.shortPosition = 0;
+            this.borrowedShares = 0;
+            this.margin = 0;
+            this.loanInterest = 0;
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    private void buy(String symbol, double price, int quantity) {
+        int position = positions.getOrDefault(symbol, 0);
+        double avgCost = avgCosts.getOrDefault(symbol, 0.0);
         if (position < 0) {
             // 先平空头（买券还券）
             int cover = Math.min(-position, quantity);
@@ -67,50 +107,59 @@ public class Account {
             position += cover;
             shortPosition = Math.max(0, shortPosition - cover);
             releaseMargin(cover, avgCost);
+            positions.put(symbol, position);
             if (position == 0) {
-                avgCost = 0;
+                avgCosts.remove(symbol);
             }
             int rest = quantity - cover;
             if (rest > 0) {
-                openPosition(price, rest);
+                openPosition(symbol, price, rest);
             }
         } else {
-            openPosition(price, quantity);
+            openPosition(symbol, price, quantity);
         }
     }
 
-    private void sell(double price, int quantity) {
+    private void sell(String symbol, double price, int quantity) {
+        int position = positions.getOrDefault(symbol, 0);
+        double avgCost = avgCosts.getOrDefault(symbol, 0.0);
         if (position > 0) {
             // 先平多头
             int close = Math.min(position, quantity);
             realizedPnl += (price - avgCost) * close;
             position -= close;
+            positions.put(symbol, position);
             if (position == 0) {
-                avgCost = 0;
+                avgCosts.remove(symbol);
             }
             int rest = quantity - close;
             if (rest > 0) {
-                openShort(price, rest);
+                openShort(symbol, price, rest);
             }
         } else {
             // 已有空头或空仓 → 建立/加大空头
-            openShort(price, quantity);
+            openShort(symbol, price, quantity);
         }
     }
 
-    private void openPosition(double price, int quantity) {
+    private void openPosition(String symbol, double price, int quantity) {
+        int position = positions.getOrDefault(symbol, 0);
         double oldQuantity = position;
-        avgCost = (avgCost * oldQuantity + price * quantity) / (oldQuantity + quantity);
-        position += quantity;
+        double avgCost = avgCosts.getOrDefault(symbol, 0.0);
+        double newAvgCost = (avgCost * oldQuantity + price * quantity) / (oldQuantity + quantity);
+        avgCosts.put(symbol, newAvgCost);
+        positions.put(symbol, position + quantity);
     }
 
-    private void openShort(double price, int quantity) {
+    private void openShort(String symbol, double price, int quantity) {
+        int position = positions.getOrDefault(symbol, 0);
+        double avgCost = avgCosts.getOrDefault(symbol, 0.0);
         if (position < 0) {
-            avgCost = (avgCost * (-position) + price * quantity) / (-position + quantity);
+            avgCosts.put(symbol, (avgCost * (-position) + price * quantity) / (-position + quantity));
         } else {
-            avgCost = price;
+            avgCosts.put(symbol, price);
         }
-        position -= quantity;
+        positions.put(symbol, position - quantity);
         shortPosition += quantity;
         borrowedShares += quantity;
     }
@@ -227,21 +276,44 @@ public class Account {
 
     // ---------------- 查询 ----------------
 
-    /** 净值 = 现金 + 持仓市值（按市价标记） */
+    /** 净值 = 现金 + 各标的持仓市值（全部标的按同一市价标记；单标的场景与旧版一致） */
     public double equity(double markPrice) {
         lock.lock();
         try {
-            return cash + position * markPrice;
+            double value = cash;
+            for (Map.Entry<String, Integer> entry : positions.entrySet()) {
+                value += entry.getValue() * markPrice;
+            }
+            return value;
         } finally {
             lock.unlock();
         }
     }
 
-    /** 总权益 = 现金 + 市值 + 被占用的保证金 */
+    /** 多股票版净值：每个标的按各自市价标记；价格表中缺失的标的按 0 计价 */
+    public double equity(Map<String, Double> markPrices) {
+        lock.lock();
+        try {
+            double value = cash;
+            for (Map.Entry<String, Integer> entry : positions.entrySet()) {
+                Double price = markPrices.get(entry.getKey());
+                value += entry.getValue() * (price == null ? 0.0 : price);
+            }
+            return value;
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    /** 总权益 = 现金 + 各标的市值 + 被占用的保证金 */
     public double totalEquity(double markPrice) {
         lock.lock();
         try {
-            return cash + margin + position * markPrice;
+            double value = cash + margin;
+            for (Map.Entry<String, Integer> entry : positions.entrySet()) {
+                value += entry.getValue() * markPrice;
+            }
+            return value;
         } finally {
             lock.unlock();
         }
@@ -265,19 +337,55 @@ public class Account {
         }
     }
 
-    public int getPosition() {
+    /** 某一标的的净持仓（正 = 多头，负 = 空头；未持有返回 0） */
+    public int getPosition(String symbol) {
         lock.lock();
         try {
-            return position;
+            return positions.getOrDefault(symbol, 0);
         } finally {
             lock.unlock();
         }
     }
 
+    /** 全部标的净持仓之和（兼容旧单标的 API） */
+    public int getPosition() {
+        lock.lock();
+        try {
+            int total = 0;
+            for (int position : positions.values()) {
+                total += position;
+            }
+            return total;
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    /** 各标的持仓明细（管理员监控/用户终端展示用） */
+    public Map<String, Integer> getPositions() {
+        lock.lock();
+        try {
+            return new HashMap<>(positions);
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    /** 某一标的的持仓均价（未持有返回 0） */
+    public double getAvgCost(String symbol) {
+        lock.lock();
+        try {
+            return avgCosts.getOrDefault(symbol, 0.0);
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    /** 持仓均价（多标的时返回第一个记账标的的均价，兼容旧单标的 API） */
     public double getAvgCost() {
         lock.lock();
         try {
-            return avgCost;
+            return avgCosts.isEmpty() ? 0.0 : avgCosts.values().iterator().next();
         } finally {
             lock.unlock();
         }

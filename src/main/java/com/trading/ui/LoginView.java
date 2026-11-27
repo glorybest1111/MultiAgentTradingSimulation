@@ -65,7 +65,7 @@ public class LoginView {
         loginButton.setOnAction(event -> attempt.run());
         passwordField.setOnAction(event -> attempt.run());
 
-        Label hint = new Label("演示账号：admin/admin123（管理员）  trader/trader123、Alice/alice123（普通用户）");
+        Label hint = new Label("演示账号：admin/admin123（管理员）；普通用户 trader/Alice/Bob/Carol/David/Emma/Frank/Grace，密码=用户名小写+123");
         hint.setStyle("-fx-font-size: 11px; -fx-text-fill: #6b7280;");
 
         VBox root = new VBox(12, title, messageLabel, form, loginButton, hint);

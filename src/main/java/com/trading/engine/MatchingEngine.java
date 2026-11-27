@@ -11,13 +11,20 @@ import com.trading.risk.ValidationResult;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Map;
 
 /**
  * 撮合引擎：按「价格优先 + 时间优先」撮合买卖双方。
  * 支持限价单、市价单（簿深不足时用滑点模型模拟更深层流动性）、
  * 止损单（市价触及触发价后自动转市价单）、IOC（未成交部分立即取消）、冰山单（分批可见）。
+ *
+ * <p>多股票支持：订单簿 / 最新价 / 虚拟深度按订单标的（{@link Order#getSymbol()}）
+ * 分别维护，订单天然携带标的，同一引擎可撮合任意数量的股票。
+ * 无参兼容 API（{@link #getOrderBook()} / {@link #setLastPrice(double)} 等）
+ * 作用于「首个使用的标的」。
  *
  * <p>并发模型：GUI 线程、Timer 线程、AI 托管线程可能同时下单，
  * 因此所有会修改订单簿状态的入口（submitOrder / cancelOrder / triggerStopOrders）
@@ -34,13 +41,18 @@ public class MatchingEngine {
     /** 虚拟流动性提供方名称：簿深耗尽时的成交对手 */
     public static final String LIQUIDITY_POOL = "LIQUIDITY_POOL";
 
-    private final OrderBook orderBook = new OrderBook();
+    /** 无参兼容 API 的默认标的（主标的未确定时的回退） */
+    private static final String DEFAULT_SYMBOL = "AAPL";
+
+    private final Map<String, OrderBook> books = new HashMap<>();
     private final List<Order> stopOrders = new ArrayList<>();
     private final SlippageModel slippage;
     private final Object bookLock = new Object();
 
-    private volatile double lastPrice = Double.NaN;
-    private volatile int virtualUsed;   // 本期内已消耗的虚拟深度（每期重置）
+    private final Map<String, Double> lastPrices = new HashMap<>();          // 各标的市价
+    private final Map<String, Integer> virtualUsedBySymbol = new HashMap<>(); // 各标的已消耗虚拟深度（每期重置）
+    private volatile String primarySymbol;          // 首个使用的标的（无参兼容 API 的对象）
+    private volatile double legacyLastPrice = Double.NaN; // 兼容 setLastPrice(double)：无标的归属时的回退市价
 
     private volatile OrderValidator validator;
     private volatile ShortSellPolicy shortSellPolicy;
@@ -69,20 +81,52 @@ public class MatchingEngine {
         return rejectedCount;
     }
 
-    /** 更新最新市价（每期由仿真系统调用，用于止损触发与滑点计算） */
+    /** 更新最新市价（兼容旧单标的用法：写入回退市价；若主标的已确定则同步写入主标的） */
     public void setLastPrice(double price) {
-        this.lastPrice = price;
-    }
-
-    /** 重置本期的虚拟流动性深度（每期开始交易前调用） */
-    public void resetVirtualDepth() {
+        legacyLastPrice = price;
         synchronized (bookLock) {
-            virtualUsed = 0;
+            if (primarySymbol != null) {
+                lastPrices.put(primarySymbol, price);
+            }
         }
     }
 
+    /** 多股票版：更新指定标的最新市价（首个标的自动成为无参兼容 API 的主标的） */
+    public void setLastPrice(String symbol, double price) {
+        synchronized (bookLock) {
+            if (primarySymbol == null) {
+                primarySymbol = symbol;
+            }
+            lastPrices.put(symbol, price);
+        }
+    }
+
+    /** 重置本期的虚拟流动性深度（每期开始交易前调用，重置全部标的） */
+    public void resetVirtualDepth() {
+        synchronized (bookLock) {
+            virtualUsedBySymbol.clear();
+        }
+    }
+
+    /** 主标的市价（兼容旧单标的用法；未确定时为 NaN） */
     public double getLastPrice() {
-        return lastPrice;
+        synchronized (bookLock) {
+            Double price = primarySymbol == null ? null : lastPrices.get(primarySymbol);
+            return price == null ? legacyLastPrice : price;
+        }
+    }
+
+    /** 指定标的市价；从未更新过时返回 NaN */
+    public double getLastPrice(String symbol) {
+        synchronized (bookLock) {
+            Double price = lastPrices.get(symbol);
+            return price == null ? legacyLastPrice : price;
+        }
+    }
+
+    /** 取（必要时创建）某标的的订单簿；调用方须持有 bookLock */
+    private OrderBook bookFor(String symbol) {
+        return books.computeIfAbsent(symbol, key -> new OrderBook());
     }
 
     /**
@@ -121,9 +165,10 @@ public class MatchingEngine {
             return Collections.emptyList();
         }
 
+        String symbol = order.getSymbol();
         OrderValidator currentValidator = validator;
         if (currentValidator != null && referencePrice > 0) {
-            MarketContext context = new MarketContext(order.getSymbol(), lastPrice, referencePrice, tick, nowMillis);
+            MarketContext context = new MarketContext(symbol, getLastPrice(symbol), referencePrice, tick, nowMillis);
             ValidationResult result = currentValidator.validate(order, context);
             if (!result.isAccepted()) {
                 rejectedCount++;
@@ -133,17 +178,14 @@ public class MatchingEngine {
 
         ShortSellPolicy policy = shortSellPolicy;
         if (policy != null && order.getSide() == Side.SELL) {
-            double reference = Double.isNaN(order.getPrice()) || order.getPrice() <= 0 ? lastPrice : order.getPrice();
-            ValidationResult result = policy.checkSell(order.getTraderName(), order.getSymbol(),
+            double reference = Double.isNaN(order.getPrice()) || order.getPrice() <= 0
+                    ? getLastPrice(symbol) : order.getPrice();
+            ValidationResult result = policy.checkSell(order.getTraderName(), symbol,
                     reference, order.getQuantity());
             if (!result.isAccepted()) {
                 rejectedCount++;
                 return Collections.emptyList();
             }
-        }
-
-        if (Double.isNaN(lastPrice) && Double.isFinite(order.getPrice()) && order.getPrice() > 0) {
-            lastPrice = order.getPrice();
         }
 
         List<Trade> trades = new ArrayList<>();
@@ -154,6 +196,17 @@ public class MatchingEngine {
                 : "aggressor crossed the spread";
 
         synchronized (bookLock) {
+            OrderBook orderBook = bookFor(symbol);
+            if (primarySymbol == null) {
+                primarySymbol = symbol;
+            }
+            double lastPrice = getLastPrice(symbol);
+            if (Double.isNaN(lastPrice) && Double.isFinite(order.getPrice()) && order.getPrice() > 0) {
+                lastPrices.put(symbol, order.getPrice());
+                lastPrice = order.getPrice();
+            }
+            int virtualUsed = virtualUsedBySymbol.getOrDefault(symbol, 0);
+
             while (order.getQuantity() > 0) {
                 Order best = isBuy ? orderBook.getBestAsk() : orderBook.getBestBid();
                 boolean priceCross = best != null && (isMarket
@@ -168,13 +221,14 @@ public class MatchingEngine {
                     trades.add(trade);
                     order.reduceQuantity(quantity);
                     best.reduceQuantity(quantity);
-                    lastPrice = tradePrice;
+                    lastPrices.put(symbol, tradePrice);
+                    lastPrice = tradePrice;   // 滑点阶梯锚定本次撮合的最新成交价（与旧版单标的行为一致）
                     if (best.getQuantity() == 0) {
                         orderBook.removeOrder(best);
                     }
                     // 冰山单：effectiveQuantity 自动补充下一个切片，无需额外处理
                     if (!isBuy && shortSellPolicy != null) {
-                        shortSellPolicy.onSellFill(order.getTraderName(), order.getSymbol(), tradePrice, quantity);
+                        shortSellPolicy.onSellFill(order.getTraderName(), symbol, tradePrice, quantity);
                     }
                 } else if (isMarket && virtualUsed < slippage.virtualCapacity()) {
                     // 簿深不足：进入有限容量的虚拟深度，逐层恶化成交价（按 0.01 最小变动价位取整）
@@ -182,7 +236,7 @@ public class MatchingEngine {
                     int quantity = Math.min(order.getQuantity(), slippage.remainingInLevel(virtualUsed));
                     double execPrice = Math.round(slippage.priceAfterLevels(lastPrice, level, order.getSide()) * 100) / 100.0;
                     Order counterparty = new Order(
-                            order.getSymbol(),
+                            symbol,
                             isBuy ? Side.SELL : Side.BUY,
                             OrderType.MARKET,
                             execPrice,
@@ -203,6 +257,7 @@ public class MatchingEngine {
                     break;
                 }
             }
+            virtualUsedBySymbol.put(symbol, virtualUsed);
 
             // 剩余部分：限价单挂入订单簿；IOC 与市价单直接取消
             if (order.getQuantity() > 0 && !isMarket && order.getType() != OrderType.IOC) {
@@ -247,6 +302,45 @@ public class MatchingEngine {
         return triggeredTrades;
     }
 
+    /**
+     * 多股票版止损触发：每个标的按自己的市价/参考价判断。
+     * 价格表中缺失的标的（如熔断暂停的股票）本期不触发。
+     */
+    public List<Trade> triggerStopOrders(Map<String, Double> marketPrices, Map<String, Double> referencePrices,
+                                         long nowMillis) {
+        List<Trade> triggeredTrades = new ArrayList<>();
+        List<Order> toTrigger = new ArrayList<>();
+        synchronized (bookLock) {
+            Iterator<Order> iterator = stopOrders.iterator();
+            while (iterator.hasNext()) {
+                Order stopOrder = iterator.next();
+                Double marketPrice = marketPrices.get(stopOrder.getSymbol());
+                if (marketPrice == null) {
+                    continue; // 该标的暂停交易，本期不检查
+                }
+                boolean triggered = (stopOrder.getSide() == Side.SELL && marketPrice <= stopOrder.getStopPrice())
+                        || (stopOrder.getSide() == Side.BUY && marketPrice >= stopOrder.getStopPrice());
+                if (triggered) {
+                    iterator.remove();
+                    toTrigger.add(stopOrder);
+                }
+            }
+        }
+        for (Order stopOrder : toTrigger) {
+            Order marketOrder = new Order(
+                    stopOrder.getSymbol(),
+                    stopOrder.getSide(),
+                    OrderType.MARKET,
+                    stopOrder.getStopPrice(),
+                    stopOrder.getQuantity(),
+                    stopOrder.getTraderName());
+            marketOrder.markStopTriggered();
+            double reference = referencePrices.getOrDefault(stopOrder.getSymbol(), -1.0);
+            triggeredTrades.addAll(submitOrder(marketOrder, reference, nowMillis));
+        }
+        return triggeredTrades;
+    }
+
     /** 兼容旧签名（无风控上下文） */
     public List<Trade> triggerStopOrders(double marketPrice) {
         return triggerStopOrders(marketPrice, -1, System.currentTimeMillis());
@@ -261,18 +355,36 @@ public class MatchingEngine {
             if (order.getType() == OrderType.STOP) {
                 return stopOrders.remove(order);
             }
-            return orderBook.removeOrder(order);
+            OrderBook orderBook = books.get(order.getSymbol());
+            return orderBook != null && orderBook.removeOrder(order);
         }
     }
 
+    /** 主标的的订单簿（兼容旧单标的 API；从未交易时为默认标的的空簿） */
     public OrderBook getOrderBook() {
-        return orderBook;
+        synchronized (bookLock) {
+            if (primarySymbol == null) {
+                primarySymbol = books.isEmpty() ? DEFAULT_SYMBOL : books.keySet().iterator().next();
+            }
+            return bookFor(primarySymbol);
+        }
     }
 
-    /** 某一交易员当前的全部挂单（AI 托管自动撤单用） */
+    /** 指定标的的订单簿（不存在时返回空簿） */
+    public OrderBook getOrderBook(String symbol) {
+        synchronized (bookLock) {
+            return bookFor(symbol);
+        }
+    }
+
+    /** 某一交易员当前的全部挂单（跨全部标的；AI 托管自动撤单用） */
     public List<Order> openOrdersOf(String traderName) {
         synchronized (bookLock) {
-            return orderBook.ordersOf(traderName);
+            List<Order> result = new ArrayList<>();
+            for (OrderBook orderBook : books.values()) {
+                result.addAll(orderBook.ordersOf(traderName));
+            }
+            return result;
         }
     }
 }

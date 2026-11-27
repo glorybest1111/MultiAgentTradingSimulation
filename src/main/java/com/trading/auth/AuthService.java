@@ -34,7 +34,12 @@ public class AuthService {
                 new User("admin", "admin123", Role.ADMIN, "AdminDesk"),
                 new User("trader", "trader123", Role.USER, "Trader01"),
                 new User("Alice", "alice123", Role.USER, "Alice"),
-                new User("Bob", "bob123", Role.USER, "Bob"));
+                new User("Bob", "bob123", Role.USER, "Bob"),
+                new User("Carol", "carol123", Role.USER, "Carol"),
+                new User("David", "david123", Role.USER, "David"),
+                new User("Emma", "emma123", Role.USER, "Emma"),
+                new User("Frank", "frank123", Role.USER, "Frank"),
+                new User("Grace", "grace123", Role.USER, "Grace"));
     }
 
     public void register(User user) {
@@ -83,8 +88,29 @@ public class AuthService {
         return new ArrayList<>(online.values());
     }
 
+    /**
+     * 当前在线（有效）会话数（v2.3 市场暂停/恢复用）：
+     * 无人登录时三AI磋商市场停止在当期，有人登录后从停住的地方继续。
+     */
+    public int activeSessionCount() {
+        return online.size();
+    }
+
     public List<User> allUsers() {
         return new ArrayList<>(users.values());
+    }
+
+    /**
+     * v2.7：内部交易者名 → 账户名（用于交易大厅把用户成交/持仓标注为账户名，如 Trader01 → trader）。
+     * 查不到（AI 席位、虚拟流动性等）时原样返回。
+     */
+    public String usernameOfTrader(String traderName) {
+        for (User user : users.values()) {
+            if (user.getTraderName().equals(traderName)) {
+                return user.getUsername();
+            }
+        }
+        return traderName;
     }
 
     /**
