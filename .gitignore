@@ -1,10 +1,7 @@
-# 构建产物
+# 构建产物（run.ps1 / 启动器每次运行都会自动重新编译，无需入库）
 target/
 out/
 build/
-
-# 运行期产出（决策/成交日志按次运行生成，不应入库）
-data/
 
 # IDE
 .idea/
@@ -20,9 +17,20 @@ data/
 .classpath
 .project
 
-# 第三方依赖（JavaFX 按平台分目录：lib/mac、lib/win，体积较大，
-# Windows 端用 scripts/download-javafx.ps1 重新拉取）
-lib/
+# 第三方依赖：JavaFX 按平台分目录（lib/mac、lib/win）随仓库一起发布，
+# 队友 clone 后可直接双击启动，无需联网重新下载。
+#
+# 例外——lib/mac/libjfxwebkit.dylib（104.9MB）不入库，原因有二：
+#   1. 超过 GitHub 单文件 100MB 硬上限，普通推送会被服务端拒绝；
+#   2. 本项目 GUI 只用 javafx.controls / javafx.fxml（启动参数不含 javafx.web），
+#      运行期不会加载 WebKit 本地库，缺失不影响启动。
+# 若后续确实要用 WebView，运行 scripts/download-javafx.ps1 重新下载即可。
+lib/mac/libjfxwebkit.dylib
+
+# 运行期产出（决策 / 成交日志、市场快照、账户存档）
+# 说明：data/ 当前作为实验示例数据随仓库发布，方便队友直接看到回测结果；
+# 本地每次运行会重写这些文件，如果不想让运行痕迹进提交，可在此处改回忽略 data/。
+# data/
 
 # 系统文件
 .DS_Store

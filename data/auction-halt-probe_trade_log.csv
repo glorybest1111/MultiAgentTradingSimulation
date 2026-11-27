@@ -1,0 +1,8 @@
+experiment,tick,time,symbol,price,quantity,buyer,seller,reason
+auction-halt-probe,40,2026-11-12 14:41:25.293,600000,10.22,489,保守派-600000,LIQUIDITY_POOL,aggressor crossed the spread
+auction-halt-probe,40,2026-11-12 14:41:25.295,600000,10.22,978,激进派-600000,LIQUIDITY_POOL,aggressor crossed the spread
+auction-halt-probe,40,2026-11-12 14:41:25.295,600000,10.22,1467,偏好派-600000,LIQUIDITY_POOL,aggressor crossed the spread
+auction-halt-probe,40,2026-11-12 14:41:25.295,300750,246.96,20,保守派-300750,LIQUIDITY_POOL,aggressor crossed the spread
+auction-halt-probe,40,2026-11-12 14:41:25.295,300750,246.96,40,激进派-300750,LIQUIDITY_POOL,aggressor crossed the spread
+auction-halt-probe,40,2026-11-12 14:41:25.296,300750,246.96,60,偏好派-300750,LIQUIDITY_POOL,aggressor crossed the spread
+auction-halt-probe,45,2026-11-12 14:41:25.296,300750,247.06,1,probe,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
