@@ -1,0 +1,4 @@
+# Published CSV sizes are measured from these exact line endings.
+data/*.csv text eol=lf
+data/imports/**/*.csv -text whitespace=cr-at-eol
+examples/fear-sizing/**/*.csv text eol=lf

@@ -1,0 +1,1101 @@
+experiment,tick,time,agent,action,quantity,confidence,reason
+behavior-mm-lossaverse-on,1,2026-12-03 17:26:46.614,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0000 | turnover 0/10 | stop=off
+behavior-mm-lossaverse-on,1,2026-12-03 17:26:46.615,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0000 | turnover 0/10 | stop=off
+behavior-mm-lossaverse-on,1,2026-12-03 17:26:46.615,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0000 | turnover 0/10 | stop=off
+behavior-mm-lossaverse-on,1,2026-12-03 17:26:46.615,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0000 | turnover 0/10 | stop=off
+behavior-mm-lossaverse-on,1,2026-12-03 17:26:46.616,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.63 / ask 151.67 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.65)"
+behavior-mm-lossaverse-on,2,2026-12-03 17:26:46.616,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 0/20 | stop=off
+behavior-mm-lossaverse-on,2,2026-12-03 17:26:46.617,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 0/20 | stop=off
+behavior-mm-lossaverse-on,2,2026-12-03 17:26:46.617,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 0/20 | stop=off
+behavior-mm-lossaverse-on,2,2026-12-03 17:26:46.617,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 0/20 | stop=off
+behavior-mm-lossaverse-on,2,2026-12-03 17:26:46.618,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.88 / ask 149.92 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 149.90)"
+behavior-mm-lossaverse-on,3,2026-12-03 17:26:46.618,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/30 | stop=off
+behavior-mm-lossaverse-on,3,2026-12-03 17:26:46.618,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/30 | stop=off
+behavior-mm-lossaverse-on,3,2026-12-03 17:26:46.618,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/30 | stop=off
+behavior-mm-lossaverse-on,3,2026-12-03 17:26:46.618,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/30 | stop=off
+behavior-mm-lossaverse-on,3,2026-12-03 17:26:46.618,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.08 / ask 151.12 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.06)"
+behavior-mm-lossaverse-on,4,2026-12-03 17:26:46.618,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 0/40 | stop=off
+behavior-mm-lossaverse-on,4,2026-12-03 17:26:46.620,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 0/40 | stop=off
+behavior-mm-lossaverse-on,4,2026-12-03 17:26:46.620,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 0/40 | stop=off
+behavior-mm-lossaverse-on,4,2026-12-03 17:26:46.620,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 0/40 | stop=off
+behavior-mm-lossaverse-on,4,2026-12-03 17:26:46.620,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.70 / ask 150.74 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.68)"
+behavior-mm-lossaverse-on,5,2026-12-03 17:26:46.620,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 0/50 | stop=off
+behavior-mm-lossaverse-on,5,2026-12-03 17:26:46.620,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 0/50 | stop=off
+behavior-mm-lossaverse-on,5,2026-12-03 17:26:46.620,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 0/50 | stop=off
+behavior-mm-lossaverse-on,5,2026-12-03 17:26:46.621,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 0/50 | stop=off
+behavior-mm-lossaverse-on,5,2026-12-03 17:26:46.621,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.10 / ask 150.14 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.08)"
+behavior-mm-lossaverse-on,6,2026-12-03 17:26:46.621,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0004 | turnover 0/60 | stop=off
+behavior-mm-lossaverse-on,6,2026-12-03 17:26:46.622,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0004 | turnover 0/60 | stop=off
+behavior-mm-lossaverse-on,6,2026-12-03 17:26:46.622,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0004 | turnover 0/60 | stop=off
+behavior-mm-lossaverse-on,6,2026-12-03 17:26:46.622,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0004 | turnover 0/60 | stop=off
+behavior-mm-lossaverse-on,6,2026-12-03 17:26:46.623,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.51 / ask 152.55 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 152.45)"
+behavior-mm-lossaverse-on,7,2026-12-03 17:26:46.623,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 0/70 | stop=off
+behavior-mm-lossaverse-on,7,2026-12-03 17:26:46.623,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 0/70 | stop=off
+behavior-mm-lossaverse-on,7,2026-12-03 17:26:46.624,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 0/70 | stop=off
+behavior-mm-lossaverse-on,7,2026-12-03 17:26:46.624,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 0/70 | stop=off
+behavior-mm-lossaverse-on,7,2026-12-03 17:26:46.624,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.13 / ask 153.17 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 153.11)"
+behavior-mm-lossaverse-on,8,2026-12-03 17:26:46.625,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/80 | stop=off
+behavior-mm-lossaverse-on,8,2026-12-03 17:26:46.625,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/80 | stop=off
+behavior-mm-lossaverse-on,8,2026-12-03 17:26:46.625,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/80 | stop=off
+behavior-mm-lossaverse-on,8,2026-12-03 17:26:46.625,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/80 | stop=off
+behavior-mm-lossaverse-on,8,2026-12-03 17:26:46.626,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.04 / ask 151.08 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.06)"
+behavior-mm-lossaverse-on,9,2026-12-03 17:26:46.626,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 0/90 | stop=off
+behavior-mm-lossaverse-on,9,2026-12-03 17:26:46.626,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 0/90 | stop=off
+behavior-mm-lossaverse-on,9,2026-12-03 17:26:46.626,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 0/90 | stop=off
+behavior-mm-lossaverse-on,9,2026-12-03 17:26:46.627,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 0/90 | stop=off
+behavior-mm-lossaverse-on,9,2026-12-03 17:26:46.627,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.87 / ask 151.91 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.85)"
+behavior-mm-lossaverse-on,10,2026-12-03 17:26:46.627,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0027 | turnover 0/100 | stop=off
+behavior-mm-lossaverse-on,10,2026-12-03 17:26:46.628,lossaverse#2,BUY,25,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=3 bars | stop=139.28 (-10%)
+behavior-mm-lossaverse-on,10,2026-12-03 17:26:46.628,lossaverse#3,BUY,25,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=3 bars | stop=139.28 (-10%)
+behavior-mm-lossaverse-on,10,2026-12-03 17:26:46.628,lossaverse#4,BUY,25,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=3 bars | stop=139.28 (-10%)
+behavior-mm-lossaverse-on,10,2026-12-03 17:26:46.628,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.19 / ask 154.23 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.13)"
+behavior-mm-lossaverse-on,11,2026-12-03 17:26:46.628,lossaverse#1,BUY,15,0.70,"add-on: price above avg cost, combinedSignal=+0.0031 | stop=138.58 (-10%)"
+behavior-mm-lossaverse-on,11,2026-12-03 17:26:46.630,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 3869/110 | stop=on
+behavior-mm-lossaverse-on,11,2026-12-03 17:26:46.631,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 3869/110 | stop=on
+behavior-mm-lossaverse-on,11,2026-12-03 17:26:46.631,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 3869/110 | stop=on
+behavior-mm-lossaverse-on,11,2026-12-03 17:26:46.632,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.43 / ask 153.47 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 153.37)"
+behavior-mm-lossaverse-on,12,2026-12-03 17:26:46.632,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0022 | turnover 2310/120 | stop=on
+behavior-mm-lossaverse-on,12,2026-12-03 17:26:46.632,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0022 | turnover 3869/120 | stop=on
+behavior-mm-lossaverse-on,12,2026-12-03 17:26:46.632,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0022 | turnover 3869/120 | stop=on
+behavior-mm-lossaverse-on,12,2026-12-03 17:26:46.632,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0022 | turnover 3869/120 | stop=on
+behavior-mm-lossaverse-on,12,2026-12-03 17:26:46.633,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.11 / ask 155.15 (half-spread 0.02, inventory -35, sentiment +0.00 shifts centre to 155.06)"
+behavior-mm-lossaverse-on,13,2026-12-03 17:26:46.633,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 2310/130 | stop=on
+behavior-mm-lossaverse-on,13,2026-12-03 17:26:46.633,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 3869/130 | stop=on
+behavior-mm-lossaverse-on,13,2026-12-03 17:26:46.633,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 3869/130 | stop=on
+behavior-mm-lossaverse-on,13,2026-12-03 17:26:46.633,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 3869/130 | stop=on
+behavior-mm-lossaverse-on,13,2026-12-03 17:26:46.634,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.91 / ask 157.95 (half-spread 0.02, inventory -15, sentiment +0.00 shifts centre to 157.90)"
+behavior-mm-lossaverse-on,14,2026-12-03 17:26:46.634,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 2310/140 | stop=on
+behavior-mm-lossaverse-on,14,2026-12-03 17:26:46.634,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 3869/140 | stop=on
+behavior-mm-lossaverse-on,14,2026-12-03 17:26:46.634,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 3869/140 | stop=on
+behavior-mm-lossaverse-on,14,2026-12-03 17:26:46.635,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 3869/140 | stop=on
+behavior-mm-lossaverse-on,14,2026-12-03 17:26:46.635,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.62 / ask 157.66 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 157.64)"
+behavior-mm-lossaverse-on,15,2026-12-03 17:26:46.635,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 2310/150 | stop=on
+behavior-mm-lossaverse-on,15,2026-12-03 17:26:46.635,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 3869/150 | stop=on
+behavior-mm-lossaverse-on,15,2026-12-03 17:26:46.635,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 3869/150 | stop=on
+behavior-mm-lossaverse-on,15,2026-12-03 17:26:46.636,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 3869/150 | stop=on
+behavior-mm-lossaverse-on,15,2026-12-03 17:26:46.636,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.36 / ask 159.40 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 159.38)"
+behavior-mm-lossaverse-on,16,2026-12-03 17:26:46.636,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0015 | turnover 2310/160 | stop=on
+behavior-mm-lossaverse-on,16,2026-12-03 17:26:46.636,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0015 | turnover 3869/160 | stop=on
+behavior-mm-lossaverse-on,16,2026-12-03 17:26:46.636,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0015 | turnover 3869/160 | stop=on
+behavior-mm-lossaverse-on,16,2026-12-03 17:26:46.637,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0015 | turnover 3869/160 | stop=on
+behavior-mm-lossaverse-on,16,2026-12-03 17:26:46.637,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.11 / ask 160.15 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 160.13)"
+behavior-mm-lossaverse-on,17,2026-12-03 17:26:46.637,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0015 | turnover 2310/170 | stop=on
+behavior-mm-lossaverse-on,17,2026-12-03 17:26:46.637,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0015 | turnover 3869/170 | stop=on
+behavior-mm-lossaverse-on,17,2026-12-03 17:26:46.638,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0015 | turnover 3869/170 | stop=on
+behavior-mm-lossaverse-on,17,2026-12-03 17:26:46.638,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0015 | turnover 3869/170 | stop=on
+behavior-mm-lossaverse-on,17,2026-12-03 17:26:46.639,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.46 / ask 156.50 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 156.48)"
+behavior-mm-lossaverse-on,18,2026-12-03 17:26:46.639,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0027 | turnover 2310/180 | stop=on
+behavior-mm-lossaverse-on,18,2026-12-03 17:26:46.640,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0027 | turnover 3869/180 | stop=on
+behavior-mm-lossaverse-on,18,2026-12-03 17:26:46.640,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0027 | turnover 3869/180 | stop=on
+behavior-mm-lossaverse-on,18,2026-12-03 17:26:46.640,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0027 | turnover 3869/180 | stop=on
+behavior-mm-lossaverse-on,18,2026-12-03 17:26:46.640,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.17 / ask 154.21 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 154.15)"
+behavior-mm-lossaverse-on,19,2026-12-03 17:26:46.641,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 2310/190 | stop=on
+behavior-mm-lossaverse-on,19,2026-12-03 17:26:46.641,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 3869/190 | stop=on
+behavior-mm-lossaverse-on,19,2026-12-03 17:26:46.641,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 3869/190 | stop=on
+behavior-mm-lossaverse-on,19,2026-12-03 17:26:46.641,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 3869/190 | stop=on
+behavior-mm-lossaverse-on,19,2026-12-03 17:26:46.642,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.65 / ask 154.69 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.59)"
+behavior-mm-lossaverse-on,20,2026-12-03 17:26:46.642,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0018 | turnover 2310/200 | stop=on
+behavior-mm-lossaverse-on,20,2026-12-03 17:26:46.643,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0018 | turnover 3869/200 | stop=on
+behavior-mm-lossaverse-on,20,2026-12-03 17:26:46.643,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0018 | turnover 3869/200 | stop=on
+behavior-mm-lossaverse-on,20,2026-12-03 17:26:46.643,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0018 | turnover 3869/200 | stop=on
+behavior-mm-lossaverse-on,20,2026-12-03 17:26:46.643,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.22 / ask 154.26 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 154.12)"
+behavior-mm-lossaverse-on,21,2026-12-03 17:26:46.644,lossaverse#1,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,21,2026-12-03 17:26:46.645,lossaverse#2,SELL,14,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,21,2026-12-03 17:26:46.645,lossaverse#3,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,21,2026-12-03 17:26:46.645,lossaverse#4,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,21,2026-12-03 17:26:46.646,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.25 / ask 153.29 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 153.15)"
+behavior-mm-lossaverse-on,32,2026-12-03 17:26:46.646,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 6292/220 | stop=on
+behavior-mm-lossaverse-on,32,2026-12-03 17:26:46.646,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 6013/220 | stop=on
+behavior-mm-lossaverse-on,32,2026-12-03 17:26:46.647,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 7851/220 | stop=on
+behavior-mm-lossaverse-on,32,2026-12-03 17:26:46.647,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 7851/220 | stop=on
+behavior-mm-lossaverse-on,32,2026-12-03 17:26:46.647,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.72 / ask 154.76 (half-spread 0.02, inventory -66, sentiment +0.00 shifts centre to 154.61)"
+behavior-mm-lossaverse-on,33,2026-12-03 17:26:46.648,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 6292/230 | stop=on
+behavior-mm-lossaverse-on,33,2026-12-03 17:26:46.648,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 6013/230 | stop=on
+behavior-mm-lossaverse-on,33,2026-12-03 17:26:46.648,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 7851/230 | stop=on
+behavior-mm-lossaverse-on,33,2026-12-03 17:26:46.648,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 7851/230 | stop=on
+behavior-mm-lossaverse-on,33,2026-12-03 17:26:46.648,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.38 / ask 154.42 (half-spread 0.02, inventory -72, sentiment +0.00 shifts centre to 154.26)"
+behavior-mm-lossaverse-on,34,2026-12-03 17:26:46.648,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 6292/240 | stop=on
+behavior-mm-lossaverse-on,34,2026-12-03 17:26:46.648,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 6013/240 | stop=on
+behavior-mm-lossaverse-on,34,2026-12-03 17:26:46.650,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 7851/240 | stop=on
+behavior-mm-lossaverse-on,34,2026-12-03 17:26:46.650,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 7851/240 | stop=on
+behavior-mm-lossaverse-on,34,2026-12-03 17:26:46.650,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.73 / ask 157.77 (half-spread 0.02, inventory -92, sentiment +0.00 shifts centre to 157.57)"
+behavior-mm-lossaverse-on,35,2026-12-03 17:26:46.651,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 6292/250 | stop=on
+behavior-mm-lossaverse-on,35,2026-12-03 17:26:46.651,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 6013/250 | stop=on
+behavior-mm-lossaverse-on,35,2026-12-03 17:26:46.651,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 7851/250 | stop=on
+behavior-mm-lossaverse-on,35,2026-12-03 17:26:46.651,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 7851/250 | stop=on
+behavior-mm-lossaverse-on,35,2026-12-03 17:26:46.651,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.75 / ask 155.79 (half-spread 0.02, inventory -72, sentiment +0.00 shifts centre to 155.63)"
+behavior-mm-lossaverse-on,36,2026-12-03 17:26:46.652,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 6292/260 | stop=on
+behavior-mm-lossaverse-on,36,2026-12-03 17:26:46.652,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 6013/260 | stop=on
+behavior-mm-lossaverse-on,36,2026-12-03 17:26:46.653,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 7851/260 | stop=on
+behavior-mm-lossaverse-on,36,2026-12-03 17:26:46.653,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 7851/260 | stop=on
+behavior-mm-lossaverse-on,36,2026-12-03 17:26:46.653,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.22 / ask 158.26 (half-spread 0.02, inventory -92, sentiment +0.00 shifts centre to 158.06)"
+behavior-mm-lossaverse-on,37,2026-12-03 17:26:46.654,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 6292/270 | stop=on
+behavior-mm-lossaverse-on,37,2026-12-03 17:26:46.654,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 6013/270 | stop=on
+behavior-mm-lossaverse-on,37,2026-12-03 17:26:46.654,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 7851/270 | stop=on
+behavior-mm-lossaverse-on,37,2026-12-03 17:26:46.654,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 7851/270 | stop=on
+behavior-mm-lossaverse-on,37,2026-12-03 17:26:46.655,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.29 / ask 158.33 (half-spread 0.02, inventory -72, sentiment +0.00 shifts centre to 158.17)"
+behavior-mm-lossaverse-on,38,2026-12-03 17:26:46.655,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0042 | turnover 6292/280 | stop=on
+behavior-mm-lossaverse-on,38,2026-12-03 17:26:46.656,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0042 | turnover 6013/280 | stop=on
+behavior-mm-lossaverse-on,38,2026-12-03 17:26:46.656,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0042 | turnover 7851/280 | stop=on
+behavior-mm-lossaverse-on,38,2026-12-03 17:26:46.656,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0042 | turnover 7851/279 | stop=on
+behavior-mm-lossaverse-on,38,2026-12-03 17:26:46.657,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.30 / ask 151.34 (half-spread 0.02, inventory -52, sentiment -0.46 shifts centre to 151.21)"
+behavior-mm-lossaverse-on,39,2026-12-03 17:26:46.657,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0047 | turnover 6292/290 | stop=on
+behavior-mm-lossaverse-on,39,2026-12-03 17:26:46.657,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0047 | turnover 6013/290 | stop=on
+behavior-mm-lossaverse-on,39,2026-12-03 17:26:46.658,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0047 | turnover 7851/290 | stop=on
+behavior-mm-lossaverse-on,39,2026-12-03 17:26:46.658,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0047 | turnover 7851/289 | stop=on
+behavior-mm-lossaverse-on,39,2026-12-03 17:26:46.658,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.36 / ask 150.40 (half-spread 0.02, inventory -72, sentiment -0.41 shifts centre to 150.24)"
+behavior-mm-lossaverse-on,40,2026-12-03 17:26:46.658,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0040 | turnover 6292/300 | stop=on
+behavior-mm-lossaverse-on,40,2026-12-03 17:26:46.659,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0040 | turnover 6013/300 | stop=on
+behavior-mm-lossaverse-on,40,2026-12-03 17:26:46.659,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0040 | turnover 7851/300 | stop=on
+behavior-mm-lossaverse-on,40,2026-12-03 17:26:46.659,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0040 | turnover 7851/299 | stop=on
+behavior-mm-lossaverse-on,40,2026-12-03 17:26:46.659,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.68 / ask 151.72 (half-spread 0.02, inventory -92, sentiment -0.37 shifts centre to 151.52)"
+behavior-mm-lossaverse-on,41,2026-12-03 17:26:46.660,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0038 | turnover 6292/310 | stop=on
+behavior-mm-lossaverse-on,41,2026-12-03 17:26:46.660,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0038 | turnover 6013/310 | stop=on
+behavior-mm-lossaverse-on,41,2026-12-03 17:26:46.660,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0038 | turnover 7851/310 | stop=on
+behavior-mm-lossaverse-on,41,2026-12-03 17:26:46.660,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0038 | turnover 7851/309 | stop=on
+behavior-mm-lossaverse-on,41,2026-12-03 17:26:46.660,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.33 / ask 151.37 (half-spread 0.02, inventory -112, sentiment -0.34 shifts centre to 151.13)"
+behavior-mm-lossaverse-on,42,2026-12-03 17:26:46.660,lossaverse#1,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-lossaverse-on,42,2026-12-03 17:26:46.661,lossaverse#2,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-lossaverse-on,42,2026-12-03 17:26:46.661,lossaverse#3,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-lossaverse-on,42,2026-12-03 17:26:46.661,lossaverse#4,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-lossaverse-on,42,2026-12-03 17:26:46.662,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.74 / ask 152.78 (half-spread 0.02, inventory -132, sentiment -0.30 shifts centre to 152.50)"
+behavior-mm-lossaverse-on,43,2026-12-03 17:26:46.662,lossaverse#1,SELL,14,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,43,2026-12-03 17:26:46.662,lossaverse#2,SELL,20,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,43,2026-12-03 17:26:46.662,lossaverse#3,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,43,2026-12-03 17:26:46.662,lossaverse#4,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-lossaverse-on,43,2026-12-03 17:26:46.663,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.20 / ask 153.24 (half-spread 0.02, inventory -112, sentiment -0.27 shifts centre to 153.00)"
+behavior-mm-lossaverse-on,44,2026-12-03 17:26:46.663,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0046 | turnover 12402/340 | stop=on
+behavior-mm-lossaverse-on,44,2026-12-03 17:26:46.663,lossaverse#2,SELL,14,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-lossaverse-on,44,2026-12-03 17:26:46.664,lossaverse#3,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-lossaverse-on,44,2026-12-03 17:26:46.664,lossaverse#4,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-lossaverse-on,44,2026-12-03 17:26:46.664,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.91 / ask 152.95 (half-spread 0.02, inventory -92, sentiment -0.24 shifts centre to 152.75)"
+behavior-mm-lossaverse-on,45,2026-12-03 17:26:46.665,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0046 | turnover 12402/350 | stop=on
+behavior-mm-lossaverse-on,45,2026-12-03 17:26:46.665,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0046 | turnover 15181/350 | stop=on
+behavior-mm-lossaverse-on,45,2026-12-03 17:26:46.665,lossaverse#3,SELL,20,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-lossaverse-on,45,2026-12-03 17:26:46.666,lossaverse#4,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-lossaverse-on,45,2026-12-03 17:26:46.666,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.80 / ask 152.84 (half-spread 0.02, inventory -72, sentiment -0.22 shifts centre to 152.67)"
+behavior-mm-lossaverse-on,46,2026-12-03 17:26:46.666,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0047 | turnover 12402/360 | stop=on
+behavior-mm-lossaverse-on,46,2026-12-03 17:26:46.666,lossaverse#2,SELL,26,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-mm-lossaverse-on,46,2026-12-03 17:26:46.667,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0047 | turnover 22826/360 | stop=on
+behavior-mm-lossaverse-on,46,2026-12-03 17:26:46.667,lossaverse#4,SELL,26,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-mm-lossaverse-on,46,2026-12-03 17:26:46.667,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.06 / ask 153.10 (half-spread 0.02, inventory -52, sentiment -0.20 shifts centre to 152.98)"
+behavior-mm-lossaverse-on,47,2026-12-03 17:26:46.668,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0033 | turnover 12402/370 | stop=on
+behavior-mm-lossaverse-on,47,2026-12-03 17:26:46.668,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0033 | turnover 19160/370 | stop=on
+behavior-mm-lossaverse-on,47,2026-12-03 17:26:46.668,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0033 | turnover 22826/370 | stop=on
+behavior-mm-lossaverse-on,47,2026-12-03 17:26:46.668,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0033 | turnover 27722/369 | stop=on
+behavior-mm-lossaverse-on,47,2026-12-03 17:26:46.670,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.26 / ask 150.30 (half-spread 0.02, inventory -32, sentiment -0.18 shifts centre to 150.22)"
+behavior-mm-lossaverse-on,48,2026-12-03 17:26:46.670,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0037 | turnover 12402/380 | stop=on
+behavior-mm-lossaverse-on,48,2026-12-03 17:26:46.670,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0037 | turnover 19160/380 | stop=on
+behavior-mm-lossaverse-on,48,2026-12-03 17:26:46.670,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0037 | turnover 22826/380 | stop=on
+behavior-mm-lossaverse-on,48,2026-12-03 17:26:46.670,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0037 | turnover 27722/379 | stop=on
+behavior-mm-lossaverse-on,48,2026-12-03 17:26:46.671,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.12 / ask 151.16 (half-spread 0.02, inventory -52, sentiment -0.16 shifts centre to 151.03)"
+behavior-mm-lossaverse-on,49,2026-12-03 17:26:46.671,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0045 | turnover 12402/390 | stop=on
+behavior-mm-lossaverse-on,49,2026-12-03 17:26:46.671,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0045 | turnover 19160/390 | stop=on
+behavior-mm-lossaverse-on,49,2026-12-03 17:26:46.671,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0045 | turnover 22826/390 | stop=on
+behavior-mm-lossaverse-on,49,2026-12-03 17:26:46.671,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0045 | turnover 27722/389 | stop=on
+behavior-mm-lossaverse-on,49,2026-12-03 17:26:46.672,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.80 / ask 150.84 (half-spread 0.02, inventory -52, sentiment -0.14 shifts centre to 150.72)"
+behavior-mm-lossaverse-on,60,2026-12-03 17:26:46.676,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0053 | turnover 12402/400 | stop=on
+behavior-mm-lossaverse-on,60,2026-12-03 17:26:46.676,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0053 | turnover 19160/400 | stop=on
+behavior-mm-lossaverse-on,60,2026-12-03 17:26:46.676,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0053 | turnover 22826/400 | stop=on
+behavior-mm-lossaverse-on,60,2026-12-03 17:26:46.676,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0053 | turnover 27722/398 | stop=on
+behavior-mm-lossaverse-on,60,2026-12-03 17:26:46.677,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.17 / ask 149.21 (half-spread 0.02, inventory -72, sentiment -0.22 shifts centre to 149.04)"
+behavior-mm-lossaverse-on,61,2026-12-03 17:26:46.677,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0048 | turnover 12402/410 | stop=on
+behavior-mm-lossaverse-on,61,2026-12-03 17:26:46.677,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0048 | turnover 19160/410 | stop=on
+behavior-mm-lossaverse-on,61,2026-12-03 17:26:46.678,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0048 | turnover 22826/410 | stop=on
+behavior-mm-lossaverse-on,61,2026-12-03 17:26:46.678,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0048 | turnover 27722/408 | stop=on
+behavior-mm-lossaverse-on,61,2026-12-03 17:26:46.678,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.18 / ask 150.22 (half-spread 0.02, inventory -92, sentiment -0.20 shifts centre to 150.02)"
+behavior-mm-lossaverse-on,62,2026-12-03 17:26:46.679,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 12402/420 | stop=on
+behavior-mm-lossaverse-on,62,2026-12-03 17:26:46.679,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 19160/420 | stop=on
+behavior-mm-lossaverse-on,62,2026-12-03 17:26:46.679,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 22826/420 | stop=on
+behavior-mm-lossaverse-on,62,2026-12-03 17:26:46.679,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 27722/419 | stop=on
+behavior-mm-lossaverse-on,62,2026-12-03 17:26:46.680,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.52 / ask 151.56 (half-spread 0.02, inventory -112, sentiment -0.18 shifts centre to 151.32)"
+behavior-mm-lossaverse-on,63,2026-12-03 17:26:46.680,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 12402/430 | stop=on
+behavior-mm-lossaverse-on,63,2026-12-03 17:26:46.681,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 19160/430 | stop=on
+behavior-mm-lossaverse-on,63,2026-12-03 17:26:46.681,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 22826/430 | stop=on
+behavior-mm-lossaverse-on,63,2026-12-03 17:26:46.682,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 27722/429 | stop=on
+behavior-mm-lossaverse-on,63,2026-12-03 17:26:46.682,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.88 / ask 154.92 (half-spread 0.02, inventory -112, sentiment -0.16 shifts centre to 154.67)"
+behavior-mm-lossaverse-on,64,2026-12-03 17:26:46.683,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 12402/441 | stop=on
+behavior-mm-lossaverse-on,64,2026-12-03 17:26:46.683,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 19160/441 | stop=on
+behavior-mm-lossaverse-on,64,2026-12-03 17:26:46.683,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 22826/440 | stop=on
+behavior-mm-lossaverse-on,64,2026-12-03 17:26:46.683,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 27722/439 | stop=on
+behavior-mm-lossaverse-on,64,2026-12-03 17:26:46.684,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.12 / ask 156.16 (half-spread 0.02, inventory -92, sentiment -0.14 shifts centre to 155.96)"
+behavior-mm-lossaverse-on,65,2026-12-03 17:26:46.684,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 12402/451 | stop=on
+behavior-mm-lossaverse-on,65,2026-12-03 17:26:46.685,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 19160/451 | stop=on
+behavior-mm-lossaverse-on,65,2026-12-03 17:26:46.685,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 22826/450 | stop=on
+behavior-mm-lossaverse-on,65,2026-12-03 17:26:46.685,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 27722/449 | stop=on
+behavior-mm-lossaverse-on,65,2026-12-03 17:26:46.686,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.95 / ask 156.99 (half-spread 0.02, inventory -72, sentiment -0.13 shifts centre to 156.82)"
+behavior-mm-lossaverse-on,66,2026-12-03 17:26:46.686,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 12402/461 | stop=on
+behavior-mm-lossaverse-on,66,2026-12-03 17:26:46.686,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 19160/460 | stop=on
+behavior-mm-lossaverse-on,66,2026-12-03 17:26:46.686,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 22826/460 | stop=on
+behavior-mm-lossaverse-on,66,2026-12-03 17:26:46.687,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 27722/459 | stop=on
+behavior-mm-lossaverse-on,66,2026-12-03 17:26:46.687,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.84 / ask 153.88 (half-spread 0.02, inventory -52, sentiment -0.12 shifts centre to 153.75)"
+behavior-mm-lossaverse-on,67,2026-12-03 17:26:46.687,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0011 | turnover 12402/471 | stop=on
+behavior-mm-lossaverse-on,67,2026-12-03 17:26:46.687,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0011 | turnover 19160/471 | stop=on
+behavior-mm-lossaverse-on,67,2026-12-03 17:26:46.688,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0011 | turnover 22826/470 | stop=on
+behavior-mm-lossaverse-on,67,2026-12-03 17:26:46.688,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0011 | turnover 27722/469 | stop=on
+behavior-mm-lossaverse-on,67,2026-12-03 17:26:46.688,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.25 / ask 155.29 (half-spread 0.02, inventory -72, sentiment -0.11 shifts centre to 155.13)"
+behavior-mm-lossaverse-on,68,2026-12-03 17:26:46.688,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0013 | turnover 12402/481 | stop=on
+behavior-mm-lossaverse-on,68,2026-12-03 17:26:46.689,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0013 | turnover 19160/481 | stop=on
+behavior-mm-lossaverse-on,68,2026-12-03 17:26:46.689,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0013 | turnover 22826/480 | stop=on
+behavior-mm-lossaverse-on,68,2026-12-03 17:26:46.689,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0013 | turnover 27722/479 | stop=on
+behavior-mm-lossaverse-on,68,2026-12-03 17:26:46.689,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.93 / ask 154.97 (half-spread 0.02, inventory -52, sentiment -0.09 shifts centre to 154.84)"
+behavior-mm-lossaverse-on,69,2026-12-03 17:26:46.689,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0014 | turnover 12402/491 | stop=on
+behavior-mm-lossaverse-on,69,2026-12-03 17:26:46.690,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0014 | turnover 19160/491 | stop=on
+behavior-mm-lossaverse-on,69,2026-12-03 17:26:46.690,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0014 | turnover 22826/490 | stop=on
+behavior-mm-lossaverse-on,69,2026-12-03 17:26:46.690,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0014 | turnover 27722/489 | stop=on
+behavior-mm-lossaverse-on,69,2026-12-03 17:26:46.690,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.76 / ask 154.80 (half-spread 0.02, inventory -52, sentiment -0.09 shifts centre to 154.67)"
+behavior-mm-lossaverse-on,70,2026-12-03 17:26:46.690,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 12402/501 | stop=on
+behavior-mm-lossaverse-on,70,2026-12-03 17:26:46.691,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 19160/500 | stop=on
+behavior-mm-lossaverse-on,70,2026-12-03 17:26:46.691,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 22826/500 | stop=on
+behavior-mm-lossaverse-on,70,2026-12-03 17:26:46.691,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 27722/499 | stop=on
+behavior-mm-lossaverse-on,70,2026-12-03 17:26:46.692,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.81 / ask 153.85 (half-spread 0.02, inventory -52, sentiment -0.08 shifts centre to 153.73)"
+behavior-mm-lossaverse-on,71,2026-12-03 17:26:46.692,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0034 | turnover 12402/511 | stop=on
+behavior-mm-lossaverse-on,71,2026-12-03 17:26:46.692,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0034 | turnover 19160/510 | stop=on
+behavior-mm-lossaverse-on,71,2026-12-03 17:26:46.692,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0034 | turnover 22826/510 | stop=on
+behavior-mm-lossaverse-on,71,2026-12-03 17:26:46.693,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0034 | turnover 27722/508 | stop=on
+behavior-mm-lossaverse-on,71,2026-12-03 17:26:46.693,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.84 / ask 152.88 (half-spread 0.02, inventory -72, sentiment -0.07 shifts centre to 152.72)"
+behavior-mm-lossaverse-on,72,2026-12-03 17:26:46.693,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 12402/522 | stop=on
+behavior-mm-lossaverse-on,72,2026-12-03 17:26:46.693,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 19160/521 | stop=on
+behavior-mm-lossaverse-on,72,2026-12-03 17:26:46.694,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 22826/520 | stop=on
+behavior-mm-lossaverse-on,72,2026-12-03 17:26:46.694,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 27722/519 | stop=on
+behavior-mm-lossaverse-on,72,2026-12-03 17:26:46.694,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.97 / ask 157.01 (half-spread 0.02, inventory -92, sentiment -0.06 shifts centre to 156.80)"
+behavior-mm-lossaverse-on,73,2026-12-03 17:26:46.695,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 12402/532 | stop=on
+behavior-mm-lossaverse-on,73,2026-12-03 17:26:46.695,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 19160/531 | stop=on
+behavior-mm-lossaverse-on,73,2026-12-03 17:26:46.695,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 22826/530 | stop=on
+behavior-mm-lossaverse-on,73,2026-12-03 17:26:46.695,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 27722/529 | stop=on
+behavior-mm-lossaverse-on,73,2026-12-03 17:26:46.696,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.62 / ask 157.66 (half-spread 0.02, inventory -72, sentiment -0.06 shifts centre to 157.49)"
+behavior-mm-lossaverse-on,74,2026-12-03 17:26:46.696,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 12402/541 | stop=on
+behavior-mm-lossaverse-on,74,2026-12-03 17:26:46.696,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 19160/542 | stop=on
+behavior-mm-lossaverse-on,74,2026-12-03 17:26:46.696,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 22826/540 | stop=on
+behavior-mm-lossaverse-on,74,2026-12-03 17:26:46.696,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 27722/539 | stop=on
+behavior-mm-lossaverse-on,74,2026-12-03 17:26:46.697,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.96 / ask 159.00 (half-spread 0.02, inventory -52, sentiment -0.05 shifts centre to 158.87)"
+behavior-mm-lossaverse-on,75,2026-12-03 17:26:46.697,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0059 | turnover 12402/551 | stop=on
+behavior-mm-lossaverse-on,75,2026-12-03 17:26:46.698,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-lossaverse-on,75,2026-12-03 17:26:46.698,lossaverse#3,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-lossaverse-on,75,2026-12-03 17:26:46.699,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-lossaverse-on,75,2026-12-03 17:26:46.700,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.24 / ask 155.28 (half-spread 0.02, inventory -32, sentiment -0.05 shifts centre to 155.20)"
+behavior-mm-lossaverse-on,76,2026-12-03 17:26:46.700,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 12402/561 | stop=on
+behavior-mm-lossaverse-on,76,2026-12-03 17:26:46.700,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 23041/561 | stop=on
+behavior-mm-lossaverse-on,76,2026-12-03 17:26:46.700,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 26706/560 | stop=on
+behavior-mm-lossaverse-on,76,2026-12-03 17:26:46.700,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 31602/559 | stop=on
+behavior-mm-lossaverse-on,76,2026-12-03 17:26:46.701,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.42 / ask 155.46 (half-spread 0.02, inventory -52, sentiment -0.04 shifts centre to 155.34)"
+behavior-mm-lossaverse-on,77,2026-12-03 17:26:46.701,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 12402/572 | stop=on
+behavior-mm-lossaverse-on,77,2026-12-03 17:26:46.701,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 23041/571 | stop=on
+behavior-mm-lossaverse-on,77,2026-12-03 17:26:46.701,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 26706/570 | stop=on
+behavior-mm-lossaverse-on,77,2026-12-03 17:26:46.702,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 31602/568 | stop=on
+behavior-mm-lossaverse-on,77,2026-12-03 17:26:46.702,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.76 / ask 155.80 (half-spread 0.02, inventory -72, sentiment -0.04 shifts centre to 155.64)"
+behavior-mm-lossaverse-on,78,2026-12-03 17:26:46.703,lossaverse#1,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-lossaverse-on,78,2026-12-03 17:26:46.703,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-lossaverse-on,78,2026-12-03 17:26:46.703,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0053 | turnover 26706/580 | stop=on
+behavior-mm-lossaverse-on,78,2026-12-03 17:26:46.704,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-lossaverse-on,78,2026-12-03 17:26:46.704,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.15 / ask 154.19 (half-spread 0.02, inventory -52, sentiment -0.03 shifts centre to 154.07)"
+behavior-mm-lossaverse-on,79,2026-12-03 17:26:46.705,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0023 | turnover 16408/591 | stop=on
+behavior-mm-lossaverse-on,79,2026-12-03 17:26:46.705,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0023 | turnover 26893/591 | stop=on
+behavior-mm-lossaverse-on,79,2026-12-03 17:26:46.705,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0023 | turnover 26706/590 | stop=on
+behavior-mm-lossaverse-on,79,2026-12-03 17:26:46.705,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0023 | turnover 35454/588 | stop=on
+behavior-mm-lossaverse-on,79,2026-12-03 17:26:46.706,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.04 / ask 155.08 (half-spread 0.02, inventory -72, sentiment -0.03 shifts centre to 154.91)"
+behavior-mm-lossaverse-on,80,2026-12-03 17:26:46.706,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0010 | turnover 16408/602 | stop=on
+behavior-mm-lossaverse-on,80,2026-12-03 17:26:46.706,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0010 | turnover 26893/601 | stop=on
+behavior-mm-lossaverse-on,80,2026-12-03 17:26:46.706,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0010 | turnover 26706/600 | stop=on
+behavior-mm-lossaverse-on,80,2026-12-03 17:26:46.707,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0010 | turnover 35454/598 | stop=on
+behavior-mm-lossaverse-on,80,2026-12-03 17:26:46.707,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.59 / ask 157.63 (half-spread 0.02, inventory -92, sentiment -0.03 shifts centre to 157.42)"
+behavior-mm-lossaverse-on,81,2026-12-03 17:26:46.707,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0002 | turnover 16408/612 | stop=on
+behavior-mm-lossaverse-on,81,2026-12-03 17:26:46.707,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0002 | turnover 26893/612 | stop=on
+behavior-mm-lossaverse-on,81,2026-12-03 17:26:46.708,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0002 | turnover 26706/610 | stop=on
+behavior-mm-lossaverse-on,81,2026-12-03 17:26:46.708,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0002 | turnover 35454/609 | stop=on
+behavior-mm-lossaverse-on,81,2026-12-03 17:26:46.708,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.93 / ask 158.97 (half-spread 0.02, inventory -72, sentiment -0.02 shifts centre to 158.80)"
+behavior-mm-lossaverse-on,82,2026-12-03 17:26:46.708,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 16408/622 | stop=on
+behavior-mm-lossaverse-on,82,2026-12-03 17:26:46.708,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 26893/622 | stop=on
+behavior-mm-lossaverse-on,82,2026-12-03 17:26:46.708,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 26706/620 | stop=on
+behavior-mm-lossaverse-on,82,2026-12-03 17:26:46.710,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 35454/619 | stop=on
+behavior-mm-lossaverse-on,82,2026-12-03 17:26:46.710,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.43 / ask 158.47 (half-spread 0.02, inventory -52, sentiment -0.02 shifts centre to 158.34)"
+behavior-mm-lossaverse-on,83,2026-12-03 17:26:46.711,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0010 | turnover 16408/632 | stop=on
+behavior-mm-lossaverse-on,83,2026-12-03 17:26:46.711,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0010 | turnover 26893/632 | stop=on
+behavior-mm-lossaverse-on,83,2026-12-03 17:26:46.711,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0010 | turnover 26706/630 | stop=on
+behavior-mm-lossaverse-on,83,2026-12-03 17:26:46.711,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0010 | turnover 35454/628 | stop=on
+behavior-mm-lossaverse-on,83,2026-12-03 17:26:46.712,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.21 / ask 161.25 (half-spread 0.02, inventory -32, sentiment -0.02 shifts centre to 161.16)"
+behavior-mm-lossaverse-on,84,2026-12-03 17:26:46.712,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0032 | turnover 16408/643 | stop=on
+behavior-mm-lossaverse-on,84,2026-12-03 17:26:46.712,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0032 | turnover 26893/642 | stop=on
+behavior-mm-lossaverse-on,84,2026-12-03 17:26:46.712,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0032 | turnover 26706/640 | stop=on
+behavior-mm-lossaverse-on,84,2026-12-03 17:26:46.713,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0032 | turnover 35454/638 | stop=on
+behavior-mm-lossaverse-on,84,2026-12-03 17:26:46.713,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.36 / ask 163.40 (half-spread 0.02, inventory -12, sentiment -0.02 shifts centre to 163.35)"
+behavior-mm-lossaverse-on,85,2026-12-03 17:26:46.713,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0036 | turnover 16408/653 | stop=on
+behavior-mm-lossaverse-on,85,2026-12-03 17:26:46.713,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0036 | turnover 26893/652 | stop=on
+behavior-mm-lossaverse-on,85,2026-12-03 17:26:46.714,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0036 | turnover 26706/650 | stop=on
+behavior-mm-lossaverse-on,85,2026-12-03 17:26:46.714,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0036 | turnover 35454/648 | stop=on
+behavior-mm-lossaverse-on,85,2026-12-03 17:26:46.714,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.07 / ask 164.11 (half-spread 0.02, inventory 0, sentiment -0.02 shifts centre to 164.09)"
+behavior-mm-lossaverse-on,86,2026-12-03 17:26:46.714,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0048 | turnover 16408/663 | stop=on
+behavior-mm-lossaverse-on,86,2026-12-03 17:26:46.714,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0048 | turnover 26893/662 | stop=on
+behavior-mm-lossaverse-on,86,2026-12-03 17:26:46.714,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0048 | turnover 26706/660 | stop=on
+behavior-mm-lossaverse-on,86,2026-12-03 17:26:46.715,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0048 | turnover 35454/658 | stop=on
+behavior-mm-lossaverse-on,86,2026-12-03 17:26:46.715,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.35 / ask 166.39 (half-spread 0.02, inventory 0, sentiment -0.01 shifts centre to 166.37)"
+behavior-mm-lossaverse-on,87,2026-12-03 17:26:46.715,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0012 | turnover 16408/673 | stop=on
+behavior-mm-lossaverse-on,87,2026-12-03 17:26:46.716,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0012 | turnover 26893/672 | stop=on
+behavior-mm-lossaverse-on,87,2026-12-03 17:26:46.716,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0012 | turnover 26706/670 | stop=on
+behavior-mm-lossaverse-on,87,2026-12-03 17:26:46.716,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0012 | turnover 35454/668 | stop=on
+behavior-mm-lossaverse-on,87,2026-12-03 17:26:46.716,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.45 / ask 161.49 (half-spread 0.02, inventory 0, sentiment -0.43 shifts centre to 161.47)"
+behavior-mm-lossaverse-on,88,2026-12-03 17:26:46.717,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 16408/683 | stop=on
+behavior-mm-lossaverse-on,88,2026-12-03 17:26:46.717,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 26893/682 | stop=on
+behavior-mm-lossaverse-on,88,2026-12-03 17:26:46.717,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 26706/680 | stop=on
+behavior-mm-lossaverse-on,88,2026-12-03 17:26:46.717,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 35454/678 | stop=on
+behavior-mm-lossaverse-on,88,2026-12-03 17:26:46.717,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.01 / ask 163.05 (half-spread 0.02, inventory -20, sentiment -0.39 shifts centre to 162.99)"
+behavior-mm-lossaverse-on,89,2026-12-03 17:26:46.718,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 16408/693 | stop=on
+behavior-mm-lossaverse-on,89,2026-12-03 17:26:46.718,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 26893/692 | stop=on
+behavior-mm-lossaverse-on,89,2026-12-03 17:26:46.718,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 26706/690 | stop=on
+behavior-mm-lossaverse-on,89,2026-12-03 17:26:46.718,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 35454/688 | stop=on
+behavior-mm-lossaverse-on,89,2026-12-03 17:26:46.719,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.94 / ask 162.98 (half-spread 0.02, inventory -20, sentiment -0.35 shifts centre to 162.92)"
+behavior-mm-lossaverse-on,90,2026-12-03 17:26:46.719,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0024 | turnover 16408/703 | stop=on
+behavior-mm-lossaverse-on,90,2026-12-03 17:26:46.719,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0024 | turnover 26893/702 | stop=on
+behavior-mm-lossaverse-on,90,2026-12-03 17:26:46.719,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0024 | turnover 26706/700 | stop=on
+behavior-mm-lossaverse-on,90,2026-12-03 17:26:46.719,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0024 | turnover 35454/698 | stop=on
+behavior-mm-lossaverse-on,90,2026-12-03 17:26:46.720,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.73 / ask 163.77 (half-spread 0.02, inventory -20, sentiment -0.31 shifts centre to 163.71)"
+behavior-mm-lossaverse-on,91,2026-12-03 17:26:46.720,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0021 | turnover 16408/713 | stop=on
+behavior-mm-lossaverse-on,91,2026-12-03 17:26:46.720,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0021 | turnover 26893/712 | stop=on
+behavior-mm-lossaverse-on,91,2026-12-03 17:26:46.720,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0021 | turnover 26706/710 | stop=on
+behavior-mm-lossaverse-on,91,2026-12-03 17:26:46.721,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0021 | turnover 35454/708 | stop=on
+behavior-mm-lossaverse-on,91,2026-12-03 17:26:46.721,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.09 / ask 163.13 (half-spread 0.02, inventory 0, sentiment -0.28 shifts centre to 163.11)"
+behavior-mm-lossaverse-on,92,2026-12-03 17:26:46.721,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0031 | turnover 16408/723 | stop=on
+behavior-mm-lossaverse-on,92,2026-12-03 17:26:46.721,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0031 | turnover 26893/722 | stop=on
+behavior-mm-lossaverse-on,92,2026-12-03 17:26:46.722,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0031 | turnover 26706/720 | stop=on
+behavior-mm-lossaverse-on,92,2026-12-03 17:26:46.722,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0031 | turnover 35454/718 | stop=on
+behavior-mm-lossaverse-on,92,2026-12-03 17:26:46.722,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.02 / ask 163.06 (half-spread 0.02, inventory 0, sentiment -0.25 shifts centre to 163.04)"
+behavior-mm-lossaverse-on,93,2026-12-03 17:26:46.722,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 16408/733 | stop=on
+behavior-mm-lossaverse-on,93,2026-12-03 17:26:46.723,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 26893/732 | stop=on
+behavior-mm-lossaverse-on,93,2026-12-03 17:26:46.723,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 26706/730 | stop=on
+behavior-mm-lossaverse-on,93,2026-12-03 17:26:46.723,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 35454/728 | stop=on
+behavior-mm-lossaverse-on,93,2026-12-03 17:26:46.724,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.49 / ask 160.53 (half-spread 0.02, inventory 0, sentiment -0.23 shifts centre to 160.51)"
+behavior-mm-lossaverse-on,94,2026-12-03 17:26:46.724,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0085 | turnover 16408/743 | stop=on
+behavior-mm-lossaverse-on,94,2026-12-03 17:26:46.724,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0085 | turnover 26893/742 | stop=on
+behavior-mm-lossaverse-on,94,2026-12-03 17:26:46.724,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0085 | turnover 26706/740 | stop=on
+behavior-mm-lossaverse-on,94,2026-12-03 17:26:46.725,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0085 < -0.004
+behavior-mm-lossaverse-on,94,2026-12-03 17:26:46.725,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.06 / ask 160.10 (half-spread 0.02, inventory -20, sentiment -0.20 shifts centre to 160.04)"
+behavior-mm-lossaverse-on,95,2026-12-03 17:26:46.725,lossaverse#1,SELL,24,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-mm-lossaverse-on,95,2026-12-03 17:26:46.726,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0096 | turnover 26893/752 | stop=on
+behavior-mm-lossaverse-on,95,2026-12-03 17:26:46.726,lossaverse#3,SELL,9,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-mm-lossaverse-on,95,2026-12-03 17:26:46.726,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0096 | turnover 38656/748 | stop=on
+behavior-mm-lossaverse-on,95,2026-12-03 17:26:46.726,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.29 / ask 162.33 (half-spread 0.02, inventory -40, sentiment -0.18 shifts centre to 162.23)"
+behavior-mm-lossaverse-on,96,2026-12-03 17:26:46.727,lossaverse#1,SELL,11,0.65,trim: combinedSignal=-0.0108 < -0.004
+behavior-mm-lossaverse-on,96,2026-12-03 17:26:46.727,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0108 | turnover 26893/762 | stop=on
+behavior-mm-lossaverse-on,96,2026-12-03 17:26:46.727,lossaverse#3,SELL,9,0.65,trim: combinedSignal=-0.0108 < -0.004
+behavior-mm-lossaverse-on,96,2026-12-03 17:26:46.728,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0108 | turnover 38656/758 | stop=on
+behavior-mm-lossaverse-on,96,2026-12-03 17:26:46.728,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.57 / ask 164.61 (half-spread 0.02, inventory -20, sentiment -0.17 shifts centre to 164.55)"
+behavior-mm-lossaverse-on,97,2026-12-03 17:26:46.728,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0040 | turnover 22114/773 | stop=on
+behavior-mm-lossaverse-on,97,2026-12-03 17:26:46.729,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0040 | turnover 26893/772 | stop=on
+behavior-mm-lossaverse-on,97,2026-12-03 17:26:46.729,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0040 | turnover 29648/770 | stop=on
+behavior-mm-lossaverse-on,97,2026-12-03 17:26:46.729,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0040 | turnover 38656/768 | stop=on
+behavior-mm-lossaverse-on,97,2026-12-03 17:26:46.729,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.75 / ask 166.79 (half-spread 0.02, inventory 0, sentiment -0.15 shifts centre to 166.77)"
+behavior-mm-lossaverse-on,98,2026-12-03 17:26:46.729,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 22114/783 | stop=on
+behavior-mm-lossaverse-on,98,2026-12-03 17:26:46.730,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 26893/782 | stop=on
+behavior-mm-lossaverse-on,98,2026-12-03 17:26:46.730,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 29648/780 | stop=on
+behavior-mm-lossaverse-on,98,2026-12-03 17:26:46.730,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 38656/778 | stop=on
+behavior-mm-lossaverse-on,98,2026-12-03 17:26:46.730,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.69 / ask 165.73 (half-spread 0.02, inventory 0, sentiment -0.13 shifts centre to 165.71)"
+behavior-mm-lossaverse-on,99,2026-12-03 17:26:46.730,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 22114/793 | stop=on
+behavior-mm-lossaverse-on,99,2026-12-03 17:26:46.730,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 26893/792 | stop=on
+behavior-mm-lossaverse-on,99,2026-12-03 17:26:46.731,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 29648/790 | stop=on
+behavior-mm-lossaverse-on,99,2026-12-03 17:26:46.731,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 38656/788 | stop=on
+behavior-mm-lossaverse-on,99,2026-12-03 17:26:46.731,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.87 / ask 160.91 (half-spread 0.02, inventory 0, sentiment -0.12 shifts centre to 160.89)"
+behavior-mm-lossaverse-on,100,2026-12-03 17:26:46.732,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0062 | turnover 22114/804 | stop=on
+behavior-mm-lossaverse-on,100,2026-12-03 17:26:46.732,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0062 | turnover 26893/802 | stop=on
+behavior-mm-lossaverse-on,100,2026-12-03 17:26:46.732,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0062 | turnover 29648/800 | stop=on
+behavior-mm-lossaverse-on,100,2026-12-03 17:26:46.732,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0062 < -0.004
+behavior-mm-lossaverse-on,100,2026-12-03 17:26:46.733,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.16 / ask 171.20 (half-spread 0.02, inventory -20, sentiment +0.39 shifts centre to 171.14)"
+behavior-mm-lossaverse-on,101,2026-12-03 17:26:46.736,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 22114/814 | stop=on
+behavior-mm-lossaverse-on,101,2026-12-03 17:26:46.737,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 26893/812 | stop=on
+behavior-mm-lossaverse-on,101,2026-12-03 17:26:46.737,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 29648/810 | stop=on
+behavior-mm-lossaverse-on,101,2026-12-03 17:26:46.737,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-lossaverse-on,101,2026-12-03 17:26:46.737,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.77 / ask 171.81 (half-spread 0.02, inventory -20, sentiment +0.35 shifts centre to 171.75)"
+behavior-mm-lossaverse-on,102,2026-12-03 17:26:46.738,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 22114/824 | stop=on
+behavior-mm-lossaverse-on,102,2026-12-03 17:26:46.738,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 26893/822 | stop=on
+behavior-mm-lossaverse-on,102,2026-12-03 17:26:46.738,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 29648/820 | stop=on
+behavior-mm-lossaverse-on,102,2026-12-03 17:26:46.738,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-mm-lossaverse-on,102,2026-12-03 17:26:46.738,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.80 / ask 171.84 (half-spread 0.02, inventory -20, sentiment +0.32 shifts centre to 171.78)"
+behavior-mm-lossaverse-on,103,2026-12-03 17:26:46.738,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0067 | turnover 22114/834 | stop=on
+behavior-mm-lossaverse-on,103,2026-12-03 17:26:46.738,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0067 | turnover 26893/832 | stop=on
+behavior-mm-lossaverse-on,103,2026-12-03 17:26:46.740,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0067 | turnover 29648/830 | stop=on
+behavior-mm-lossaverse-on,103,2026-12-03 17:26:46.740,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0067 < -0.004
+behavior-mm-lossaverse-on,103,2026-12-03 17:26:46.740,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.09 / ask 172.13 (half-spread 0.02, inventory -20, sentiment +0.29 shifts centre to 172.07)"
+behavior-mm-lossaverse-on,104,2026-12-03 17:26:46.740,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0072 | turnover 22114/844 | stop=on
+behavior-mm-lossaverse-on,104,2026-12-03 17:26:46.741,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0072 | turnover 26893/842 | stop=on
+behavior-mm-lossaverse-on,104,2026-12-03 17:26:46.741,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0072 | turnover 29648/840 | stop=on
+behavior-mm-lossaverse-on,104,2026-12-03 17:26:46.741,lossaverse#4,SELL,20,0.80,"take-gain 6.34% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,104,2026-12-03 17:26:46.741,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.95 / ask 172.99 (half-spread 0.02, inventory -20, sentiment +0.26 shifts centre to 172.93)"
+behavior-mm-lossaverse-on,105,2026-12-03 17:26:46.741,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 22114/854 | stop=on
+behavior-mm-lossaverse-on,105,2026-12-03 17:26:46.742,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 26893/852 | stop=on
+behavior-mm-lossaverse-on,105,2026-12-03 17:26:46.742,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 29648/850 | stop=on
+behavior-mm-lossaverse-on,105,2026-12-03 17:26:46.742,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-lossaverse-on,105,2026-12-03 17:26:46.742,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.65 / ask 171.69 (half-spread 0.02, inventory -20, sentiment +0.23 shifts centre to 171.63)"
+behavior-mm-lossaverse-on,106,2026-12-03 17:26:46.742,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 22114/864 | stop=on
+behavior-mm-lossaverse-on,106,2026-12-03 17:26:46.743,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 26893/862 | stop=on
+behavior-mm-lossaverse-on,106,2026-12-03 17:26:46.743,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 29648/860 | stop=on
+behavior-mm-lossaverse-on,106,2026-12-03 17:26:46.743,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,106,2026-12-03 17:26:46.743,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.34 / ask 172.38 (half-spread 0.02, inventory -20, sentiment +0.21 shifts centre to 172.32)"
+behavior-mm-lossaverse-on,107,2026-12-03 17:26:46.743,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 22114/874 | stop=on
+behavior-mm-lossaverse-on,107,2026-12-03 17:26:46.743,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 26893/873 | stop=on
+behavior-mm-lossaverse-on,107,2026-12-03 17:26:46.744,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 29648/870 | stop=on
+behavior-mm-lossaverse-on,107,2026-12-03 17:26:46.744,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-lossaverse-on,107,2026-12-03 17:26:46.744,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.89 / ask 171.93 (half-spread 0.02, inventory -20, sentiment +0.19 shifts centre to 171.87)"
+behavior-mm-lossaverse-on,108,2026-12-03 17:26:46.744,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 22114/884 | stop=on
+behavior-mm-lossaverse-on,108,2026-12-03 17:26:46.744,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 26893/883 | stop=on
+behavior-mm-lossaverse-on,108,2026-12-03 17:26:46.745,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 29648/880 | stop=on
+behavior-mm-lossaverse-on,108,2026-12-03 17:26:46.745,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-mm-lossaverse-on,108,2026-12-03 17:26:46.745,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.13 / ask 172.17 (half-spread 0.02, inventory -20, sentiment +0.17 shifts centre to 172.11)"
+behavior-mm-lossaverse-on,109,2026-12-03 17:26:46.745,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 22114/894 | stop=on
+behavior-mm-lossaverse-on,109,2026-12-03 17:26:46.745,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 26893/893 | stop=on
+behavior-mm-lossaverse-on,109,2026-12-03 17:26:46.746,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 29648/890 | stop=on
+behavior-mm-lossaverse-on,109,2026-12-03 17:26:46.746,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-mm-lossaverse-on,109,2026-12-03 17:26:46.746,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.72 / ask 171.76 (half-spread 0.02, inventory -20, sentiment +0.15 shifts centre to 171.70)"
+behavior-mm-lossaverse-on,110,2026-12-03 17:26:46.747,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0127 | turnover 22114/904 | stop=on
+behavior-mm-lossaverse-on,110,2026-12-03 17:26:46.747,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0127 | turnover 26893/903 | stop=on
+behavior-mm-lossaverse-on,110,2026-12-03 17:26:46.747,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0127 | turnover 29648/900 | stop=on
+behavior-mm-lossaverse-on,110,2026-12-03 17:26:46.747,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0127 < -0.004
+behavior-mm-lossaverse-on,110,2026-12-03 17:26:46.747,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 168.15 / ask 168.19 (half-spread 0.02, inventory -20, sentiment +0.14 shifts centre to 168.13)"
+behavior-mm-lossaverse-on,111,2026-12-03 17:26:46.748,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0110 | turnover 22114/914 | stop=on
+behavior-mm-lossaverse-on,111,2026-12-03 17:26:46.748,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0110 | turnover 26893/913 | stop=on
+behavior-mm-lossaverse-on,111,2026-12-03 17:26:46.748,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0110 | turnover 29648/910 | stop=on
+behavior-mm-lossaverse-on,111,2026-12-03 17:26:46.748,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0110 < -0.004
+behavior-mm-lossaverse-on,111,2026-12-03 17:26:46.748,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.07 / ask 165.11 (half-spread 0.02, inventory -20, sentiment +0.12 shifts centre to 165.05)"
+behavior-mm-lossaverse-on,112,2026-12-03 17:26:46.749,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0113 | turnover 22114/924 | stop=on
+behavior-mm-lossaverse-on,112,2026-12-03 17:26:46.749,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0113 | turnover 26893/923 | stop=on
+behavior-mm-lossaverse-on,112,2026-12-03 17:26:46.749,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0113 | turnover 29648/920 | stop=on
+behavior-mm-lossaverse-on,112,2026-12-03 17:26:46.749,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0113 < -0.004
+behavior-mm-lossaverse-on,112,2026-12-03 17:26:46.750,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.46 / ask 165.50 (half-spread 0.02, inventory -20, sentiment +0.11 shifts centre to 165.44)"
+behavior-mm-lossaverse-on,113,2026-12-03 17:26:46.750,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0114 | turnover 22114/934 | stop=on
+behavior-mm-lossaverse-on,113,2026-12-03 17:26:46.750,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0114 | turnover 26893/933 | stop=on
+behavior-mm-lossaverse-on,113,2026-12-03 17:26:46.750,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0114 | turnover 29648/930 | stop=on
+behavior-mm-lossaverse-on,113,2026-12-03 17:26:46.750,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0114 < -0.004
+behavior-mm-lossaverse-on,113,2026-12-03 17:26:46.751,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.71 / ask 165.75 (half-spread 0.02, inventory -20, sentiment +0.10 shifts centre to 165.69)"
+behavior-mm-lossaverse-on,114,2026-12-03 17:26:46.751,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0105 | turnover 22114/944 | stop=on
+behavior-mm-lossaverse-on,114,2026-12-03 17:26:46.751,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0105 | turnover 26893/943 | stop=on
+behavior-mm-lossaverse-on,114,2026-12-03 17:26:46.751,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0105 | turnover 29648/940 | stop=on
+behavior-mm-lossaverse-on,114,2026-12-03 17:26:46.752,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0105 < -0.004
+behavior-mm-lossaverse-on,114,2026-12-03 17:26:46.752,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.00 / ask 166.04 (half-spread 0.02, inventory -20, sentiment +0.09 shifts centre to 165.98)"
+behavior-mm-lossaverse-on,125,2026-12-03 17:26:46.752,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0025 | turnover 22114/954 | stop=on
+behavior-mm-lossaverse-on,125,2026-12-03 17:26:46.752,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0025 | turnover 26893/953 | stop=on
+behavior-mm-lossaverse-on,125,2026-12-03 17:26:46.753,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0025 | turnover 29648/950 | stop=on
+behavior-mm-lossaverse-on,125,2026-12-03 17:26:46.753,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0025 | turnover 89629/948 | stop=off
+behavior-mm-lossaverse-on,125,2026-12-03 17:26:46.754,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.12 / ask 164.16 (half-spread 0.02, inventory -20, sentiment +0.17 shifts centre to 164.10)"
+behavior-mm-lossaverse-on,126,2026-12-03 17:26:46.754,lossaverse#1,SELL,10,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-lossaverse-on,126,2026-12-03 17:26:46.755,lossaverse#2,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-lossaverse-on,126,2026-12-03 17:26:46.755,lossaverse#3,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-lossaverse-on,126,2026-12-03 17:26:46.755,lossaverse#4,SELL,8,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-lossaverse-on,126,2026-12-03 17:26:46.756,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.92 / ask 162.96 (half-spread 0.02, inventory -20, sentiment +0.15 shifts centre to 162.90)"
+behavior-mm-lossaverse-on,127,2026-12-03 17:26:46.756,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 23742/974 | stop=on
+behavior-mm-lossaverse-on,127,2026-12-03 17:26:46.756,lossaverse#2,SELL,6,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-mm-lossaverse-on,127,2026-12-03 17:26:46.757,lossaverse#3,SELL,6,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-mm-lossaverse-on,127,2026-12-03 17:26:46.757,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 90931/968 | stop=off
+behavior-mm-lossaverse-on,127,2026-12-03 17:26:46.757,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.78 / ask 158.82 (half-spread 0.02, inventory 0, sentiment -0.22 shifts centre to 158.80)"
+behavior-mm-lossaverse-on,128,2026-12-03 17:26:46.758,lossaverse#1,SELL,20,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,128,2026-12-03 17:26:46.758,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0074 | turnover 31754/983 | stop=on
+behavior-mm-lossaverse-on,128,2026-12-03 17:26:46.758,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0074 | turnover 34510/980 | stop=on
+behavior-mm-lossaverse-on,128,2026-12-03 17:26:46.758,lossaverse#4,SELL,20,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,128,2026-12-03 17:26:46.759,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.11 / ask 158.15 (half-spread 0.02, inventory -20, sentiment -0.20 shifts centre to 158.09)"
+behavior-mm-lossaverse-on,129,2026-12-03 17:26:46.759,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0074 | turnover 26905/994 | stop=on
+behavior-mm-lossaverse-on,129,2026-12-03 17:26:46.759,lossaverse#2,SELL,10,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,129,2026-12-03 17:26:46.760,lossaverse#3,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,129,2026-12-03 17:26:46.760,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0074 | turnover 94094/988 | stop=off
+behavior-mm-lossaverse-on,129,2026-12-03 17:26:46.760,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.18 / ask 158.22 (half-spread 0.02, inventory -36, sentiment -0.18 shifts centre to 158.13)"
+behavior-mm-lossaverse-on,130,2026-12-03 17:26:46.761,lossaverse#1,SELL,25,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-lossaverse-on,130,2026-12-03 17:26:46.761,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0072 | turnover 33336/1002 | stop=on
+behavior-mm-lossaverse-on,130,2026-12-03 17:26:46.762,lossaverse#3,SELL,5,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-lossaverse-on,130,2026-12-03 17:26:46.762,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-lossaverse-on,130,2026-12-03 17:26:46.762,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.75 / ask 157.79 (half-spread 0.02, inventory -42, sentiment -0.16 shifts centre to 157.68)"
+behavior-mm-lossaverse-on,131,2026-12-03 17:26:46.763,lossaverse#1,SELL,6,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-lossaverse-on,131,2026-12-03 17:26:46.763,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-lossaverse-on,131,2026-12-03 17:26:46.764,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0081 | turnover 39253/1009 | stop=on
+behavior-mm-lossaverse-on,131,2026-12-03 17:26:46.764,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-lossaverse-on,131,2026-12-03 17:26:46.764,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.52 / ask 159.56 (half-spread 0.02, inventory -62, sentiment -0.14 shifts centre to 159.42)"
+behavior-mm-lossaverse-on,132,2026-12-03 17:26:46.765,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0091 | turnover 31805/1023 | stop=on
+behavior-mm-lossaverse-on,132,2026-12-03 17:26:46.765,lossaverse#2,SELL,6,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-lossaverse-on,132,2026-12-03 17:26:46.766,lossaverse#3,SELL,24,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-lossaverse-on,132,2026-12-03 17:26:46.766,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0091 | turnover 98994/1018 | stop=off
+behavior-mm-lossaverse-on,132,2026-12-03 17:26:46.766,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.42 / ask 161.46 (half-spread 0.02, inventory -62, sentiment -0.13 shifts centre to 161.32)"
+behavior-mm-lossaverse-on,133,2026-12-03 17:26:46.767,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 31805/1033 | stop=on
+behavior-mm-lossaverse-on,133,2026-12-03 17:26:46.767,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 38291/1032 | stop=on
+behavior-mm-lossaverse-on,133,2026-12-03 17:26:46.767,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 43126/1030 | stop=on
+behavior-mm-lossaverse-on,133,2026-12-03 17:26:46.767,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 98994/1028 | stop=off
+behavior-mm-lossaverse-on,133,2026-12-03 17:26:46.768,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.54 / ask 159.58 (half-spread 0.02, inventory -42, sentiment -0.12 shifts centre to 159.47)"
+behavior-mm-lossaverse-on,134,2026-12-03 17:26:46.768,lossaverse#1,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-lossaverse-on,134,2026-12-03 17:26:46.768,lossaverse#2,SELL,14,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-lossaverse-on,134,2026-12-03 17:26:46.770,lossaverse#3,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-lossaverse-on,134,2026-12-03 17:26:46.770,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-lossaverse-on,134,2026-12-03 17:26:46.771,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.29 / ask 159.33 (half-spread 0.02, inventory -42, sentiment -0.11 shifts centre to 159.23)"
+behavior-mm-lossaverse-on,135,2026-12-03 17:26:46.771,lossaverse#1,SELL,6,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-lossaverse-on,135,2026-12-03 17:26:46.771,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 40520/1052 | stop=on
+behavior-mm-lossaverse-on,135,2026-12-03 17:26:46.772,lossaverse#3,SELL,17,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-lossaverse-on,135,2026-12-03 17:26:46.772,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-lossaverse-on,135,2026-12-03 17:26:46.772,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.96 / ask 161.00 (half-spread 0.02, inventory -49, sentiment -0.10 shifts centre to 160.88)"
+behavior-mm-lossaverse-on,136,2026-12-03 17:26:46.773,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0090 | turnover 36752/1064 | stop=on
+behavior-mm-lossaverse-on,136,2026-12-03 17:26:46.773,lossaverse#2,SELL,20,0.65,trim: combinedSignal=-0.0090 < -0.004
+behavior-mm-lossaverse-on,136,2026-12-03 17:26:46.773,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0090 < -0.004
+behavior-mm-lossaverse-on,136,2026-12-03 17:26:46.773,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0090 < -0.004
+behavior-mm-lossaverse-on,136,2026-12-03 17:26:46.774,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.05 / ask 161.09 (half-spread 0.02, inventory -29, sentiment -0.09 shifts centre to 161.01)"
+behavior-mm-lossaverse-on,137,2026-12-03 17:26:46.774,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0064 | turnover 36752/1074 | stop=on
+behavior-mm-lossaverse-on,137,2026-12-03 17:26:46.774,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0064 | turnover 43741/1072 | stop=on
+behavior-mm-lossaverse-on,137,2026-12-03 17:26:46.774,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0064 < -0.004
+behavior-mm-lossaverse-on,137,2026-12-03 17:26:46.775,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0064 < -0.004
+behavior-mm-lossaverse-on,137,2026-12-03 17:26:46.775,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.54 / ask 169.59 (half-spread 0.02, inventory -9, sentiment +0.42 shifts centre to 169.55)"
+behavior-mm-lossaverse-on,138,2026-12-03 17:26:46.775,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0057 | turnover 36752/1084 | stop=on
+behavior-mm-lossaverse-on,138,2026-12-03 17:26:46.775,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0057 | turnover 43741/1082 | stop=on
+behavior-mm-lossaverse-on,138,2026-12-03 17:26:46.776,lossaverse#3,SELL,3,0.80,"take-gain 6.26% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,138,2026-12-03 17:26:46.776,lossaverse#4,SELL,6,0.80,"take-gain 6.39% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,138,2026-12-03 17:26:46.776,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 170.10 / ask 170.14 (half-spread 0.02, inventory -9, sentiment +0.38 shifts centre to 170.10)"
+behavior-mm-lossaverse-on,139,2026-12-03 17:26:46.776,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0063 | turnover 36752/1094 | stop=on
+behavior-mm-lossaverse-on,139,2026-12-03 17:26:46.776,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0063 | turnover 43741/1092 | stop=on
+behavior-mm-lossaverse-on,139,2026-12-03 17:26:46.777,lossaverse#3,SELL,3,0.80,"take-gain 7.05% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,139,2026-12-03 17:26:46.777,lossaverse#4,SELL,6,0.80,"take-gain 7.18% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,139,2026-12-03 17:26:46.777,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.35 / ask 171.39 (half-spread 0.02, inventory -9, sentiment +0.34 shifts centre to 171.35)"
+behavior-mm-lossaverse-on,140,2026-12-03 17:26:46.778,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0063 | turnover 36752/1104 | stop=on
+behavior-mm-lossaverse-on,140,2026-12-03 17:26:46.778,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0063 | turnover 43741/1102 | stop=on
+behavior-mm-lossaverse-on,140,2026-12-03 17:26:46.778,lossaverse#3,SELL,3,0.80,"take-gain 7.03% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,140,2026-12-03 17:26:46.778,lossaverse#4,SELL,6,0.80,"take-gain 7.16% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,140,2026-12-03 17:26:46.778,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.31 / ask 171.35 (half-spread 0.02, inventory -9, sentiment +0.31 shifts centre to 171.31)"
+behavior-mm-lossaverse-on,141,2026-12-03 17:26:46.779,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 36752/1114 | stop=on
+behavior-mm-lossaverse-on,141,2026-12-03 17:26:46.779,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 43741/1112 | stop=on
+behavior-mm-lossaverse-on,141,2026-12-03 17:26:46.779,lossaverse#3,SELL,3,0.80,"take-gain 7.59% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,141,2026-12-03 17:26:46.779,lossaverse#4,SELL,6,0.80,"take-gain 7.72% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,141,2026-12-03 17:26:46.779,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.19 / ask 172.23 (half-spread 0.02, inventory -9, sentiment +0.28 shifts centre to 172.19)"
+behavior-mm-lossaverse-on,142,2026-12-03 17:26:46.780,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0075 | turnover 36752/1124 | stop=on
+behavior-mm-lossaverse-on,142,2026-12-03 17:26:46.780,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0075 | turnover 43741/1122 | stop=on
+behavior-mm-lossaverse-on,142,2026-12-03 17:26:46.780,lossaverse#3,SELL,3,0.80,"take-gain 7.19% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,142,2026-12-03 17:26:46.780,lossaverse#4,SELL,6,0.80,"take-gain 7.32% >= 6.20% (disposition=0.95, archetype=LOSS_AVERSE)"
+behavior-mm-lossaverse-on,142,2026-12-03 17:26:46.780,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.55 / ask 171.59 (half-spread 0.02, inventory -9, sentiment +0.25 shifts centre to 171.55)"
+behavior-mm-lossaverse-on,143,2026-12-03 17:26:46.780,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 36752/1134 | stop=on
+behavior-mm-lossaverse-on,143,2026-12-03 17:26:46.780,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 43741/1132 | stop=on
+behavior-mm-lossaverse-on,143,2026-12-03 17:26:46.780,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-lossaverse-on,143,2026-12-03 17:26:46.781,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-lossaverse-on,143,2026-12-03 17:26:46.781,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.65 / ask 169.69 (half-spread 0.02, inventory -9, sentiment +0.22 shifts centre to 169.65)"
+behavior-mm-lossaverse-on,144,2026-12-03 17:26:46.781,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0061 | turnover 36752/1144 | stop=on
+behavior-mm-lossaverse-on,144,2026-12-03 17:26:46.781,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0061 | turnover 43741/1142 | stop=on
+behavior-mm-lossaverse-on,144,2026-12-03 17:26:46.781,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-lossaverse-on,144,2026-12-03 17:26:46.782,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-lossaverse-on,144,2026-12-03 17:26:46.782,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.04 / ask 169.08 (half-spread 0.02, inventory -9, sentiment +0.20 shifts centre to 169.04)"
+behavior-mm-lossaverse-on,145,2026-12-03 17:26:46.782,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0044 | turnover 36752/1154 | stop=on
+behavior-mm-lossaverse-on,145,2026-12-03 17:26:46.782,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0044 | turnover 43741/1152 | stop=on
+behavior-mm-lossaverse-on,145,2026-12-03 17:26:46.782,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0044 < -0.004
+behavior-mm-lossaverse-on,145,2026-12-03 17:26:46.783,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0044 < -0.004
+behavior-mm-lossaverse-on,145,2026-12-03 17:26:46.783,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.66 / ask 167.70 (half-spread 0.02, inventory -9, sentiment +0.18 shifts centre to 167.66)"
+behavior-mm-lossaverse-on,146,2026-12-03 17:26:46.783,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0043 | turnover 36752/1164 | stop=on
+behavior-mm-lossaverse-on,146,2026-12-03 17:26:46.783,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0043 | turnover 43741/1162 | stop=on
+behavior-mm-lossaverse-on,146,2026-12-03 17:26:46.783,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0043 < -0.004
+behavior-mm-lossaverse-on,146,2026-12-03 17:26:46.784,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0043 < -0.004
+behavior-mm-lossaverse-on,146,2026-12-03 17:26:46.784,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.46 / ask 167.50 (half-spread 0.02, inventory -9, sentiment +0.16 shifts centre to 167.46)"
+behavior-mm-lossaverse-on,147,2026-12-03 17:26:46.784,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0134 | turnover 36752/1174 | stop=on
+behavior-mm-lossaverse-on,147,2026-12-03 17:26:46.785,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0134 | turnover 43741/1172 | stop=on
+behavior-mm-lossaverse-on,147,2026-12-03 17:26:46.785,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0134 < -0.004
+behavior-mm-lossaverse-on,147,2026-12-03 17:26:46.785,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0134 < -0.004
+behavior-mm-lossaverse-on,147,2026-12-03 17:26:46.785,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.59 / ask 167.63 (half-spread 0.02, inventory -9, sentiment +0.15 shifts centre to 167.59)"
+behavior-mm-lossaverse-on,148,2026-12-03 17:26:46.786,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0132 | turnover 36752/1184 | stop=on
+behavior-mm-lossaverse-on,148,2026-12-03 17:26:46.786,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0132 | turnover 43741/1182 | stop=on
+behavior-mm-lossaverse-on,148,2026-12-03 17:26:46.786,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0132 < -0.004
+behavior-mm-lossaverse-on,148,2026-12-03 17:26:46.786,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0132 < -0.004
+behavior-mm-lossaverse-on,148,2026-12-03 17:26:46.786,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.21 / ask 167.25 (half-spread 0.02, inventory -9, sentiment +0.13 shifts centre to 167.21)"
+behavior-mm-lossaverse-on,149,2026-12-03 17:26:46.787,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0103 | turnover 36752/1194 | stop=on
+behavior-mm-lossaverse-on,149,2026-12-03 17:26:46.787,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0103 | turnover 43741/1192 | stop=on
+behavior-mm-lossaverse-on,149,2026-12-03 17:26:46.787,lossaverse#3,SELL,3,0.65,trim: combinedSignal=-0.0103 < -0.004
+behavior-mm-lossaverse-on,149,2026-12-03 17:26:46.787,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0103 < -0.004
+behavior-mm-lossaverse-on,149,2026-12-03 17:26:46.788,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.54 / ask 163.58 (half-spread 0.02, inventory -9, sentiment +0.12 shifts centre to 163.55)"
+behavior-mm-lossaverse-on,160,2026-12-03 17:26:46.792,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 36752/1204 | stop=on
+behavior-mm-lossaverse-on,160,2026-12-03 17:26:46.793,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 43741/1202 | stop=on
+behavior-mm-lossaverse-on,160,2026-12-03 17:26:46.793,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 56918/1200 | stop=off
+behavior-mm-lossaverse-on,160,2026-12-03 17:26:46.793,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 118091/1197 | stop=off
+behavior-mm-lossaverse-on,160,2026-12-03 17:26:46.794,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.93 / ask 159.97 (half-spread 0.02, inventory 0, sentiment +0.04 shifts centre to 159.95)"
+behavior-mm-lossaverse-on,161,2026-12-03 17:26:46.794,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 36752/1214 | stop=on
+behavior-mm-lossaverse-on,161,2026-12-03 17:26:46.794,lossaverse#2,SELL,20,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-lossaverse-on,161,2026-12-03 17:26:46.794,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 56918/1210 | stop=off
+behavior-mm-lossaverse-on,161,2026-12-03 17:26:46.795,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 118091/1207 | stop=off
+behavior-mm-lossaverse-on,161,2026-12-03 17:26:46.795,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.42 / ask 158.46 (half-spread 0.02, inventory -20, sentiment +0.03 shifts centre to 158.40)"
+behavior-mm-lossaverse-on,162,2026-12-03 17:26:46.796,lossaverse#1,SELL,25,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-lossaverse-on,162,2026-12-03 17:26:46.796,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0054 | turnover 46909/1222 | stop=on
+behavior-mm-lossaverse-on,162,2026-12-03 17:26:46.796,lossaverse#3,SELL,25,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-lossaverse-on,162,2026-12-03 17:26:46.797,lossaverse#4,SELL,3,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-lossaverse-on,162,2026-12-03 17:26:46.797,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.31 / ask 156.35 (half-spread 0.02, inventory -40, sentiment +0.03 shifts centre to 156.25)"
+behavior-mm-lossaverse-on,163,2026-12-03 17:26:46.798,lossaverse#1,SELL,6,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-lossaverse-on,163,2026-12-03 17:26:46.798,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-lossaverse-on,163,2026-12-03 17:26:46.798,lossaverse#3,SELL,6,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-lossaverse-on,163,2026-12-03 17:26:46.799,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0053 | turnover 118560/1227 | stop=off
+behavior-mm-lossaverse-on,163,2026-12-03 17:26:46.799,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.25 / ask 154.29 (half-spread 0.02, inventory -37, sentiment +0.03 shifts centre to 154.20)"
+behavior-mm-lossaverse-on,164,2026-12-03 17:26:46.800,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 41583/1243 | stop=on
+behavior-mm-lossaverse-on,164,2026-12-03 17:26:46.800,lossaverse#2,SELL,6,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-lossaverse-on,164,2026-12-03 17:26:46.800,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 61749/1239 | stop=off
+behavior-mm-lossaverse-on,164,2026-12-03 17:26:46.800,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-lossaverse-on,164,2026-12-03 17:26:46.801,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.53 / ask 156.57 (half-spread 0.02, inventory -57, sentiment +0.02 shifts centre to 156.44)"
+behavior-mm-lossaverse-on,165,2026-12-03 17:26:46.801,lossaverse#1,SELL,25,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-lossaverse-on,165,2026-12-03 17:26:46.802,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0071 | turnover 51702/1250 | stop=on
+behavior-mm-lossaverse-on,165,2026-12-03 17:26:46.802,lossaverse#3,SELL,25,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-lossaverse-on,165,2026-12-03 17:26:46.802,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-lossaverse-on,165,2026-12-03 17:26:46.803,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.58 / ask 157.62 (half-spread 0.02, inventory -77, sentiment +0.02 shifts centre to 157.45)"
+behavior-mm-lossaverse-on,166,2026-12-03 17:26:46.803,lossaverse#1,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,166,2026-12-03 17:26:46.803,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,166,2026-12-03 17:26:46.803,lossaverse#3,SELL,14,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,166,2026-12-03 17:26:46.803,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,166,2026-12-03 17:26:46.804,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.25 / ask 157.29 (half-spread 0.02, inventory -57, sentiment +0.02 shifts centre to 157.16)"
+behavior-mm-lossaverse-on,167,2026-12-03 17:26:46.805,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0080 | turnover 46462/1273 | stop=on
+behavior-mm-lossaverse-on,167,2026-12-03 17:26:46.805,lossaverse#2,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-lossaverse-on,167,2026-12-03 17:26:46.806,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0080 | turnover 67885/1269 | stop=off
+behavior-mm-lossaverse-on,167,2026-12-03 17:26:46.806,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0080 | turnover 124358/1268 | stop=off
+behavior-mm-lossaverse-on,167,2026-12-03 17:26:46.806,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.26 / ask 159.30 (half-spread 0.02, inventory -57, sentiment +0.02 shifts centre to 159.17)"
+behavior-mm-lossaverse-on,168,2026-12-03 17:26:46.806,lossaverse#1,SELL,24,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-mm-lossaverse-on,168,2026-12-03 17:26:46.807,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 56586/1280 | stop=on
+behavior-mm-lossaverse-on,168,2026-12-03 17:26:46.807,lossaverse#3,SELL,20,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-mm-lossaverse-on,168,2026-12-03 17:26:46.808,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 124358/1278 | stop=off
+behavior-mm-lossaverse-on,168,2026-12-03 17:26:46.808,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.75 / ask 160.79 (half-spread 0.02, inventory -71, sentiment +0.02 shifts centre to 160.62)"
+behavior-mm-lossaverse-on,169,2026-12-03 17:26:46.808,lossaverse#1,SELL,11,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,169,2026-12-03 17:26:46.810,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,169,2026-12-03 17:26:46.810,lossaverse#3,SELL,20,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,169,2026-12-03 17:26:46.810,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-lossaverse-on,169,2026-12-03 17:26:46.811,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.13 / ask 158.17 (half-spread 0.02, inventory -51, sentiment +0.01 shifts centre to 158.04)"
+behavior-mm-lossaverse-on,170,2026-12-03 17:26:46.811,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 52056/1304 | stop=on
+behavior-mm-lossaverse-on,170,2026-12-03 17:26:46.812,lossaverse#2,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,170,2026-12-03 17:26:46.812,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 74258/1299 | stop=off
+behavior-mm-lossaverse-on,170,2026-12-03 17:26:46.813,lossaverse#4,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,170,2026-12-03 17:26:46.813,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.25 / ask 157.29 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 157.18)"
+behavior-mm-lossaverse-on,171,2026-12-03 17:26:46.813,lossaverse#1,SELL,25,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-mm-lossaverse-on,171,2026-12-03 17:26:46.814,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0075 | turnover 61480/1309 | stop=on
+behavior-mm-lossaverse-on,171,2026-12-03 17:26:46.814,lossaverse#3,SELL,25,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-mm-lossaverse-on,171,2026-12-03 17:26:46.814,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0075 | turnover 129252/1308 | stop=off
+behavior-mm-lossaverse-on,171,2026-12-03 17:26:46.815,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.38 / ask 158.42 (half-spread 0.02, inventory -63, sentiment +0.01 shifts centre to 158.27)"
+behavior-mm-lossaverse-on,172,2026-12-03 17:26:46.815,lossaverse#1,SELL,6,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-lossaverse-on,172,2026-12-03 17:26:46.816,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-lossaverse-on,172,2026-12-03 17:26:46.816,lossaverse#3,SELL,6,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-lossaverse-on,172,2026-12-03 17:26:46.816,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-lossaverse-on,172,2026-12-03 17:26:46.816,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.74 / ask 155.78 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 155.67)"
+behavior-mm-lossaverse-on,173,2026-12-03 17:26:46.817,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 56946/1334 | stop=on
+behavior-mm-lossaverse-on,173,2026-12-03 17:26:46.817,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 65372/1329 | stop=on
+behavior-mm-lossaverse-on,173,2026-12-03 17:26:46.817,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 79149/1329 | stop=off
+behavior-mm-lossaverse-on,173,2026-12-03 17:26:46.818,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 133144/1327 | stop=off
+behavior-mm-lossaverse-on,173,2026-12-03 17:26:46.818,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.79 / ask 155.83 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 155.72)"
+behavior-mm-lossaverse-on,174,2026-12-03 17:26:46.818,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 56946/1345 | stop=on
+behavior-mm-lossaverse-on,174,2026-12-03 17:26:46.819,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 65372/1339 | stop=on
+behavior-mm-lossaverse-on,174,2026-12-03 17:26:46.819,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 79149/1339 | stop=off
+behavior-mm-lossaverse-on,174,2026-12-03 17:26:46.819,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 133144/1337 | stop=off
+behavior-mm-lossaverse-on,174,2026-12-03 17:26:46.819,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.70 / ask 157.74 (half-spread 0.02, inventory -63, sentiment +0.01 shifts centre to 157.59)"
+behavior-mm-lossaverse-on,175,2026-12-03 17:26:46.820,lossaverse#1,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,175,2026-12-03 17:26:46.820,lossaverse#2,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,175,2026-12-03 17:26:46.821,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 79149/1349 | stop=off
+behavior-mm-lossaverse-on,175,2026-12-03 17:26:46.821,lossaverse#4,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-lossaverse-on,175,2026-12-03 17:26:46.821,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.17 / ask 157.21 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 157.10)"
+behavior-mm-lossaverse-on,176,2026-12-03 17:26:46.822,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 60874/1365 | stop=on
+behavior-mm-lossaverse-on,176,2026-12-03 17:26:46.822,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 69299/1358 | stop=on
+behavior-mm-lossaverse-on,176,2026-12-03 17:26:46.822,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 79149/1359 | stop=off
+behavior-mm-lossaverse-on,176,2026-12-03 17:26:46.822,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 137072/1357 | stop=off
+behavior-mm-lossaverse-on,176,2026-12-03 17:26:46.822,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.91 / ask 157.95 (half-spread 0.02, inventory -63, sentiment +0.01 shifts centre to 157.80)"
+behavior-mm-lossaverse-on,187,2026-12-03 17:26:46.824,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 60874/1370 | stop=on
+behavior-mm-lossaverse-on,187,2026-12-03 17:26:46.824,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 69299/1366 | stop=on
+behavior-mm-lossaverse-on,187,2026-12-03 17:26:46.825,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 79149/1363 | stop=off
+behavior-mm-lossaverse-on,187,2026-12-03 17:26:46.825,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 137072/1358 | stop=off
+behavior-mm-lossaverse-on,187,2026-12-03 17:26:46.825,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.33 / ask 141.37 (half-spread 0.02, inventory -43, sentiment -0.41 shifts centre to 141.27)"
+behavior-mm-lossaverse-on,188,2026-12-03 17:26:46.825,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 60874/1385 | stop=on
+behavior-mm-lossaverse-on,188,2026-12-03 17:26:46.826,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 69299/1375 | stop=on
+behavior-mm-lossaverse-on,188,2026-12-03 17:26:46.826,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 79149/1377 | stop=off
+behavior-mm-lossaverse-on,188,2026-12-03 17:26:46.827,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 137072/1365 | stop=off
+behavior-mm-lossaverse-on,188,2026-12-03 17:26:46.827,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.17 / ask 140.21 (half-spread 0.02, inventory -63, sentiment -0.37 shifts centre to 140.07)"
+behavior-mm-lossaverse-on,189,2026-12-03 17:26:46.828,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 60874/1394 | stop=on
+behavior-mm-lossaverse-on,189,2026-12-03 17:26:46.828,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 69299/1387 | stop=on
+behavior-mm-lossaverse-on,189,2026-12-03 17:26:46.829,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 79149/1384 | stop=off
+behavior-mm-lossaverse-on,189,2026-12-03 17:26:46.829,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 137072/1374 | stop=off
+behavior-mm-lossaverse-on,189,2026-12-03 17:26:46.829,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.24 / ask 139.28 (half-spread 0.02, inventory -83, sentiment -0.33 shifts centre to 139.09)"
+behavior-mm-lossaverse-on,190,2026-12-03 17:26:46.830,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 60874/1407 | stop=on
+behavior-mm-lossaverse-on,190,2026-12-03 17:26:46.830,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 69299/1393 | stop=on
+behavior-mm-lossaverse-on,190,2026-12-03 17:26:46.830,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 79149/1389 | stop=off
+behavior-mm-lossaverse-on,190,2026-12-03 17:26:46.830,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 137072/1381 | stop=off
+behavior-mm-lossaverse-on,190,2026-12-03 17:26:46.831,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.62 / ask 136.66 (half-spread 0.02, inventory -103, sentiment -0.30 shifts centre to 136.43)"
+behavior-mm-lossaverse-on,191,2026-12-03 17:26:46.831,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0051 | turnover 60874/1417 | stop=on
+behavior-mm-lossaverse-on,191,2026-12-03 17:26:46.831,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0051 | turnover 69299/1405 | stop=on
+behavior-mm-lossaverse-on,191,2026-12-03 17:26:46.832,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0051 | turnover 79149/1399 | stop=off
+behavior-mm-lossaverse-on,191,2026-12-03 17:26:46.832,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0051 | turnover 137072/1391 | stop=off
+behavior-mm-lossaverse-on,191,2026-12-03 17:26:46.832,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.52 / ask 136.56 (half-spread 0.02, inventory -123, sentiment -0.27 shifts centre to 136.29)"
+behavior-mm-lossaverse-on,192,2026-12-03 17:26:46.832,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 60874/1427 | stop=on
+behavior-mm-lossaverse-on,192,2026-12-03 17:26:46.833,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 69299/1415 | stop=on
+behavior-mm-lossaverse-on,192,2026-12-03 17:26:46.833,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 79149/1410 | stop=off
+behavior-mm-lossaverse-on,192,2026-12-03 17:26:46.833,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 137072/1402 | stop=off
+behavior-mm-lossaverse-on,192,2026-12-03 17:26:46.834,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.35 / ask 138.39 (half-spread 0.02, inventory -143, sentiment -0.24 shifts centre to 138.09)"
+behavior-mm-lossaverse-on,193,2026-12-03 17:26:46.834,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 60874/1437 | stop=on
+behavior-mm-lossaverse-on,193,2026-12-03 17:26:46.834,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 69299/1423 | stop=on
+behavior-mm-lossaverse-on,193,2026-12-03 17:26:46.834,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 79149/1419 | stop=off
+behavior-mm-lossaverse-on,193,2026-12-03 17:26:46.834,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 137072/1411 | stop=off
+behavior-mm-lossaverse-on,193,2026-12-03 17:26:46.835,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.81 / ask 136.85 (half-spread 0.02, inventory -163, sentiment -0.22 shifts centre to 136.50)"
+behavior-mm-lossaverse-on,194,2026-12-03 17:26:46.835,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 60874/1447 | stop=on
+behavior-mm-lossaverse-on,194,2026-12-03 17:26:46.835,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 69299/1435 | stop=on
+behavior-mm-lossaverse-on,194,2026-12-03 17:26:46.835,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 79149/1431 | stop=off
+behavior-mm-lossaverse-on,194,2026-12-03 17:26:46.836,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 137072/1423 | stop=off
+behavior-mm-lossaverse-on,194,2026-12-03 17:26:46.836,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.34 / ask 139.38 (half-spread 0.02, inventory -183, sentiment -0.20 shifts centre to 138.99)"
+behavior-mm-lossaverse-on,195,2026-12-03 17:26:46.837,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0088 | turnover 60874/1457 | stop=on
+behavior-mm-lossaverse-on,195,2026-12-03 17:26:46.837,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0088 | turnover 69299/1448 | stop=on
+behavior-mm-lossaverse-on,195,2026-12-03 17:26:46.837,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0088 | turnover 79149/1443 | stop=off
+behavior-mm-lossaverse-on,195,2026-12-03 17:26:46.837,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0088 | turnover 137072/1435 | stop=off
+behavior-mm-lossaverse-on,195,2026-12-03 17:26:46.838,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.07 / ask 143.11 (half-spread 0.02, inventory -203, sentiment +0.23 shifts centre to 142.68)"
+behavior-mm-lossaverse-on,196,2026-12-03 17:26:46.838,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0082 | turnover 60874/1470 | stop=on
+behavior-mm-lossaverse-on,196,2026-12-03 17:26:46.838,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0082 | turnover 69299/1459 | stop=on
+behavior-mm-lossaverse-on,196,2026-12-03 17:26:46.840,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0082 | turnover 79149/1453 | stop=off
+behavior-mm-lossaverse-on,196,2026-12-03 17:26:46.840,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0082 | turnover 137072/1445 | stop=off
+behavior-mm-lossaverse-on,196,2026-12-03 17:26:46.841,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.07 / ask 144.11 (half-spread 0.02, inventory -183, sentiment +0.21 shifts centre to 143.72)"
+behavior-mm-lossaverse-on,197,2026-12-03 17:26:46.841,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 60874/1479 | stop=on
+behavior-mm-lossaverse-on,197,2026-12-03 17:26:46.841,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 69299/1468 | stop=on
+behavior-mm-lossaverse-on,197,2026-12-03 17:26:46.841,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 79149/1463 | stop=off
+behavior-mm-lossaverse-on,197,2026-12-03 17:26:46.841,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 137072/1454 | stop=off
+behavior-mm-lossaverse-on,197,2026-12-03 17:26:46.842,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.52 / ask 142.56 (half-spread 0.02, inventory -163, sentiment +0.19 shifts centre to 142.22)"
+behavior-mm-lossaverse-on,198,2026-12-03 17:26:46.842,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0091 | turnover 60874/1489 | stop=on
+behavior-mm-lossaverse-on,198,2026-12-03 17:26:46.842,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0091 | turnover 69299/1478 | stop=on
+behavior-mm-lossaverse-on,198,2026-12-03 17:26:46.843,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0091 | turnover 79149/1473 | stop=off
+behavior-mm-lossaverse-on,198,2026-12-03 17:26:46.843,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0091 | turnover 137072/1464 | stop=off
+behavior-mm-lossaverse-on,198,2026-12-03 17:26:46.843,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.27 / ask 142.31 (half-spread 0.02, inventory -143, sentiment +0.17 shifts centre to 142.00)"
+behavior-mm-lossaverse-on,199,2026-12-03 17:26:46.843,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0094 | turnover 60874/1498 | stop=on
+behavior-mm-lossaverse-on,199,2026-12-03 17:26:46.844,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0094 | turnover 69299/1487 | stop=on
+behavior-mm-lossaverse-on,199,2026-12-03 17:26:46.844,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0094 | turnover 79149/1483 | stop=off
+behavior-mm-lossaverse-on,199,2026-12-03 17:26:46.844,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0094 | turnover 137072/1474 | stop=off
+behavior-mm-lossaverse-on,199,2026-12-03 17:26:46.844,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.80 / ask 141.84 (half-spread 0.02, inventory -143, sentiment +0.15 shifts centre to 141.54)"
+behavior-mm-lossaverse-on,200,2026-12-03 17:26:46.844,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 60874/1508 | stop=on
+behavior-mm-lossaverse-on,200,2026-12-03 17:26:46.845,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 69299/1496 | stop=on
+behavior-mm-lossaverse-on,200,2026-12-03 17:26:46.845,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 79149/1493 | stop=off
+behavior-mm-lossaverse-on,200,2026-12-03 17:26:46.845,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 137072/1483 | stop=off
+behavior-mm-lossaverse-on,200,2026-12-03 17:26:46.845,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.83 / ask 140.87 (half-spread 0.02, inventory -143, sentiment +0.14 shifts centre to 140.56)"
+behavior-mm-lossaverse-on,201,2026-12-03 17:26:46.849,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 60874/1517 | stop=on
+behavior-mm-lossaverse-on,201,2026-12-03 17:26:46.849,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 69299/1506 | stop=on
+behavior-mm-lossaverse-on,201,2026-12-03 17:26:46.849,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 79149/1502 | stop=off
+behavior-mm-lossaverse-on,201,2026-12-03 17:26:46.850,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 137072/1493 | stop=off
+behavior-mm-lossaverse-on,201,2026-12-03 17:26:46.850,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.99 / ask 140.03 (half-spread 0.02, inventory -163, sentiment +0.12 shifts centre to 139.69)"
+behavior-mm-lossaverse-on,202,2026-12-03 17:26:46.850,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0108 | turnover 60874/1526 | stop=on
+behavior-mm-lossaverse-on,202,2026-12-03 17:26:46.850,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0108 | turnover 69299/1515 | stop=on
+behavior-mm-lossaverse-on,202,2026-12-03 17:26:46.850,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0108 | turnover 79149/1512 | stop=off
+behavior-mm-lossaverse-on,202,2026-12-03 17:26:46.850,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0108 | turnover 137072/1501 | stop=off
+behavior-mm-lossaverse-on,202,2026-12-03 17:26:46.851,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.22 / ask 139.26 (half-spread 0.02, inventory -183, sentiment +0.11 shifts centre to 138.87)"
+behavior-mm-lossaverse-on,203,2026-12-03 17:26:46.852,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0115 | turnover 60874/1535 | stop=on
+behavior-mm-lossaverse-on,203,2026-12-03 17:26:46.852,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0115 | turnover 69299/1523 | stop=on
+behavior-mm-lossaverse-on,203,2026-12-03 17:26:46.852,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0115 | turnover 79149/1521 | stop=off
+behavior-mm-lossaverse-on,203,2026-12-03 17:26:46.852,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0115 | turnover 137072/1510 | stop=off
+behavior-mm-lossaverse-on,203,2026-12-03 17:26:46.853,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.82 / ask 137.86 (half-spread 0.02, inventory -203, sentiment +0.10 shifts centre to 137.43)"
+behavior-mm-lossaverse-on,204,2026-12-03 17:26:46.853,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 60874/1547 | stop=on
+behavior-mm-lossaverse-on,204,2026-12-03 17:26:46.854,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 69299/1535 | stop=on
+behavior-mm-lossaverse-on,204,2026-12-03 17:26:46.854,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 79149/1532 | stop=off
+behavior-mm-lossaverse-on,204,2026-12-03 17:26:46.854,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 137072/1522 | stop=off
+behavior-mm-lossaverse-on,204,2026-12-03 17:26:46.854,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.09 / ask 140.13 (half-spread 0.02, inventory -223, sentiment +0.09 shifts centre to 139.67)"
+behavior-mm-lossaverse-on,205,2026-12-03 17:26:46.855,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 60874/1558 | stop=on
+behavior-mm-lossaverse-on,205,2026-12-03 17:26:46.855,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 69299/1546 | stop=on
+behavior-mm-lossaverse-on,205,2026-12-03 17:26:46.855,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 79149/1542 | stop=off
+behavior-mm-lossaverse-on,205,2026-12-03 17:26:46.855,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 137072/1532 | stop=off
+behavior-mm-lossaverse-on,205,2026-12-03 17:26:46.856,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.79 / ask 140.83 (half-spread 0.02, inventory -223, sentiment +0.08 shifts centre to 140.36)"
+behavior-mm-lossaverse-on,206,2026-12-03 17:26:46.856,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 60874/1566 | stop=on
+behavior-mm-lossaverse-on,206,2026-12-03 17:26:46.856,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 69299/1553 | stop=on
+behavior-mm-lossaverse-on,206,2026-12-03 17:26:46.856,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 79149/1550 | stop=off
+behavior-mm-lossaverse-on,206,2026-12-03 17:26:46.856,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 137072/1539 | stop=off
+behavior-mm-lossaverse-on,206,2026-12-03 17:26:46.857,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.65 / ask 137.69 (half-spread 0.02, inventory -203, sentiment +0.07 shifts centre to 137.26)"
+behavior-mm-lossaverse-on,207,2026-12-03 17:26:46.857,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0081 | turnover 60874/1581 | stop=on
+behavior-mm-lossaverse-on,207,2026-12-03 17:26:46.858,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0081 | turnover 69299/1569 | stop=on
+behavior-mm-lossaverse-on,207,2026-12-03 17:26:46.858,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0081 | turnover 79149/1565 | stop=off
+behavior-mm-lossaverse-on,207,2026-12-03 17:26:46.858,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0081 | turnover 137072/1555 | stop=off
+behavior-mm-lossaverse-on,207,2026-12-03 17:26:46.858,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.56 / ask 144.60 (half-spread 0.02, inventory -223, sentiment +0.57 shifts centre to 144.13)"
+behavior-mm-lossaverse-on,208,2026-12-03 17:26:46.858,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 60874/1590 | stop=on
+behavior-mm-lossaverse-on,208,2026-12-03 17:26:46.860,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 69299/1578 | stop=on
+behavior-mm-lossaverse-on,208,2026-12-03 17:26:46.860,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 79149/1574 | stop=off
+behavior-mm-lossaverse-on,208,2026-12-03 17:26:46.860,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 137072/1564 | stop=off
+behavior-mm-lossaverse-on,208,2026-12-03 17:26:46.861,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.41 / ask 143.45 (half-spread 0.02, inventory -203, sentiment +0.51 shifts centre to 143.02)"
+behavior-mm-lossaverse-on,209,2026-12-03 17:26:46.861,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 60874/1600 | stop=on
+behavior-mm-lossaverse-on,209,2026-12-03 17:26:46.861,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 69299/1589 | stop=on
+behavior-mm-lossaverse-on,209,2026-12-03 17:26:46.861,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 79149/1585 | stop=off
+behavior-mm-lossaverse-on,209,2026-12-03 17:26:46.861,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 137072/1574 | stop=off
+behavior-mm-lossaverse-on,209,2026-12-03 17:26:46.862,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.04 / ask 144.08 (half-spread 0.02, inventory -183, sentiment +0.46 shifts centre to 143.70)"
+behavior-mm-lossaverse-on,210,2026-12-03 17:26:46.862,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0077 | turnover 60874/1610 | stop=on
+behavior-mm-lossaverse-on,210,2026-12-03 17:26:46.862,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0077 | turnover 69299/1599 | stop=on
+behavior-mm-lossaverse-on,210,2026-12-03 17:26:46.862,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0077 | turnover 79149/1596 | stop=off
+behavior-mm-lossaverse-on,210,2026-12-03 17:26:46.863,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0077 | turnover 137072/1585 | stop=off
+behavior-mm-lossaverse-on,210,2026-12-03 17:26:46.863,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.06 / ask 145.10 (half-spread 0.02, inventory -163, sentiment +0.41 shifts centre to 144.75)"
+behavior-mm-lossaverse-on,211,2026-12-03 17:26:46.864,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0064 | turnover 60874/1620 | stop=on
+behavior-mm-lossaverse-on,211,2026-12-03 17:26:46.864,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0064 | turnover 69299/1609 | stop=on
+behavior-mm-lossaverse-on,211,2026-12-03 17:26:46.865,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0064 | turnover 79149/1608 | stop=off
+behavior-mm-lossaverse-on,211,2026-12-03 17:26:46.865,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0064 | turnover 137072/1595 | stop=off
+behavior-mm-lossaverse-on,211,2026-12-03 17:26:46.865,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 147.46 / ask 147.50 (half-spread 0.02, inventory -143, sentiment +0.37 shifts centre to 147.19)"
+behavior-mm-lossaverse-on,212,2026-12-03 17:26:46.866,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0072 | turnover 60874/1631 | stop=on
+behavior-mm-lossaverse-on,212,2026-12-03 17:26:46.866,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0072 | turnover 69299/1620 | stop=on
+behavior-mm-lossaverse-on,212,2026-12-03 17:26:46.866,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0072 | turnover 79149/1617 | stop=off
+behavior-mm-lossaverse-on,212,2026-12-03 17:26:46.866,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0072 | turnover 137072/1605 | stop=off
+behavior-mm-lossaverse-on,212,2026-12-03 17:26:46.867,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.83 / ask 145.87 (half-spread 0.02, inventory -123, sentiment +0.33 shifts centre to 145.60)"
+behavior-mm-lossaverse-on,213,2026-12-03 17:26:46.867,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0074 | turnover 60874/1641 | stop=on
+behavior-mm-lossaverse-on,213,2026-12-03 17:26:46.867,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0074 | turnover 69299/1629 | stop=on
+behavior-mm-lossaverse-on,213,2026-12-03 17:26:46.867,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0074 | turnover 79149/1626 | stop=off
+behavior-mm-lossaverse-on,213,2026-12-03 17:26:46.867,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0074 | turnover 137072/1615 | stop=off
+behavior-mm-lossaverse-on,213,2026-12-03 17:26:46.868,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.41 / ask 145.45 (half-spread 0.02, inventory -103, sentiment +0.30 shifts centre to 145.22)"
+behavior-mm-lossaverse-on,214,2026-12-03 17:26:46.868,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 60874/1651 | stop=on
+behavior-mm-lossaverse-on,214,2026-12-03 17:26:46.869,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 69299/1638 | stop=on
+behavior-mm-lossaverse-on,214,2026-12-03 17:26:46.869,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 79149/1634 | stop=off
+behavior-mm-lossaverse-on,214,2026-12-03 17:26:46.869,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 137072/1624 | stop=off
+behavior-mm-lossaverse-on,214,2026-12-03 17:26:46.870,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.04 / ask 143.08 (half-spread 0.02, inventory -83, sentiment +0.27 shifts centre to 142.89)"
+behavior-mm-lossaverse-on,215,2026-12-03 17:26:46.870,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 60874/1661 | stop=on
+behavior-mm-lossaverse-on,215,2026-12-03 17:26:46.870,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 69299/1648 | stop=on
+behavior-mm-lossaverse-on,215,2026-12-03 17:26:46.870,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 79149/1644 | stop=off
+behavior-mm-lossaverse-on,215,2026-12-03 17:26:46.870,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 137072/1634 | stop=off
+behavior-mm-lossaverse-on,215,2026-12-03 17:26:46.871,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.15 / ask 143.19 (half-spread 0.02, inventory -103, sentiment +0.24 shifts centre to 142.96)"
+behavior-mm-lossaverse-on,216,2026-12-03 17:26:46.871,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 60874/1671 | stop=on
+behavior-mm-lossaverse-on,216,2026-12-03 17:26:46.872,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 69299/1657 | stop=on
+behavior-mm-lossaverse-on,216,2026-12-03 17:26:46.872,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 79149/1652 | stop=off
+behavior-mm-lossaverse-on,216,2026-12-03 17:26:46.872,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 137072/1641 | stop=off
+behavior-mm-lossaverse-on,216,2026-12-03 17:26:46.873,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.96 / ask 141.00 (half-spread 0.02, inventory -123, sentiment +0.22 shifts centre to 140.74)"
+behavior-mm-lossaverse-on,217,2026-12-03 17:26:46.873,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0016 | turnover 60874/1681 | stop=on
+behavior-mm-lossaverse-on,217,2026-12-03 17:26:46.873,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0016 | turnover 69299/1668 | stop=on
+behavior-mm-lossaverse-on,217,2026-12-03 17:26:46.874,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0016 | turnover 79149/1662 | stop=off
+behavior-mm-lossaverse-on,217,2026-12-03 17:26:46.874,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0016 | turnover 137072/1651 | stop=off
+behavior-mm-lossaverse-on,217,2026-12-03 17:26:46.874,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.27 / ask 141.31 (half-spread 0.02, inventory -143, sentiment +0.20 shifts centre to 141.00)"
+behavior-mm-lossaverse-on,218,2026-12-03 17:26:46.875,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 60874/1690 | stop=on
+behavior-mm-lossaverse-on,218,2026-12-03 17:26:46.875,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 69299/1678 | stop=on
+behavior-mm-lossaverse-on,218,2026-12-03 17:26:46.875,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 79149/1672 | stop=off
+behavior-mm-lossaverse-on,218,2026-12-03 17:26:46.875,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 137072/1661 | stop=off
+behavior-mm-lossaverse-on,218,2026-12-03 17:26:46.876,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.89 / ask 140.93 (half-spread 0.02, inventory -163, sentiment +0.18 shifts centre to 140.58)"
+behavior-mm-lossaverse-on,229,2026-12-03 17:26:46.877,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 60874/1695 | stop=on
+behavior-mm-lossaverse-on,229,2026-12-03 17:26:46.877,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 69299/1683 | stop=on
+behavior-mm-lossaverse-on,229,2026-12-03 17:26:46.877,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 79149/1677 | stop=off
+behavior-mm-lossaverse-on,229,2026-12-03 17:26:46.877,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 137072/1666 | stop=off
+behavior-mm-lossaverse-on,229,2026-12-03 17:26:46.878,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.91 / ask 135.95 (half-spread 0.02, inventory -163, sentiment -0.24 shifts centre to 135.61)"
+behavior-mm-lossaverse-on,230,2026-12-03 17:26:46.878,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 60874/1708 | stop=on
+behavior-mm-lossaverse-on,230,2026-12-03 17:26:46.878,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 69299/1694 | stop=on
+behavior-mm-lossaverse-on,230,2026-12-03 17:26:46.880,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 79149/1687 | stop=off
+behavior-mm-lossaverse-on,230,2026-12-03 17:26:46.880,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 137072/1676 | stop=off
+behavior-mm-lossaverse-on,230,2026-12-03 17:26:46.880,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.95 / ask 135.99 (half-spread 0.02, inventory -183, sentiment -0.22 shifts centre to 135.61)"
+behavior-mm-lossaverse-on,231,2026-12-03 17:26:46.881,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 60874/1719 | stop=on
+behavior-mm-lossaverse-on,231,2026-12-03 17:26:46.881,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 69299/1705 | stop=on
+behavior-mm-lossaverse-on,231,2026-12-03 17:26:46.881,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 79149/1699 | stop=off
+behavior-mm-lossaverse-on,231,2026-12-03 17:26:46.881,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 137072/1687 | stop=off
+behavior-mm-lossaverse-on,231,2026-12-03 17:26:46.882,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.61 / ask 137.65 (half-spread 0.02, inventory -203, sentiment -0.19 shifts centre to 137.22)"
+behavior-mm-lossaverse-on,232,2026-12-03 17:26:46.882,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 60874/1731 | stop=on
+behavior-mm-lossaverse-on,232,2026-12-03 17:26:46.882,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 69299/1717 | stop=on
+behavior-mm-lossaverse-on,232,2026-12-03 17:26:46.882,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 79149/1711 | stop=off
+behavior-mm-lossaverse-on,232,2026-12-03 17:26:46.882,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 137072/1699 | stop=off
+behavior-mm-lossaverse-on,232,2026-12-03 17:26:46.883,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.82 / ask 139.86 (half-spread 0.02, inventory -223, sentiment -0.17 shifts centre to 139.40)"
+behavior-mm-lossaverse-on,233,2026-12-03 17:26:46.883,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 60874/1740 | stop=on
+behavior-mm-lossaverse-on,233,2026-12-03 17:26:46.883,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 69299/1727 | stop=on
+behavior-mm-lossaverse-on,233,2026-12-03 17:26:46.883,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 79149/1720 | stop=off
+behavior-mm-lossaverse-on,233,2026-12-03 17:26:46.883,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 137072/1709 | stop=off
+behavior-mm-lossaverse-on,233,2026-12-03 17:26:46.884,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.51 / ask 139.55 (half-spread 0.02, inventory -203, sentiment -0.16 shifts centre to 139.12)"
+behavior-mm-lossaverse-on,234,2026-12-03 17:26:46.884,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 60874/1751 | stop=on
+behavior-mm-lossaverse-on,234,2026-12-03 17:26:46.884,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 69299/1738 | stop=on
+behavior-mm-lossaverse-on,234,2026-12-03 17:26:46.885,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 79149/1731 | stop=off
+behavior-mm-lossaverse-on,234,2026-12-03 17:26:46.885,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 137072/1720 | stop=off
+behavior-mm-lossaverse-on,234,2026-12-03 17:26:46.885,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.52 / ask 140.56 (half-spread 0.02, inventory -203, sentiment -0.14 shifts centre to 140.14)"
+behavior-mm-lossaverse-on,235,2026-12-03 17:26:46.886,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 60874/1762 | stop=on
+behavior-mm-lossaverse-on,235,2026-12-03 17:26:46.886,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 69299/1748 | stop=on
+behavior-mm-lossaverse-on,235,2026-12-03 17:26:46.886,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 79149/1741 | stop=off
+behavior-mm-lossaverse-on,235,2026-12-03 17:26:46.886,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 137072/1730 | stop=off
+behavior-mm-lossaverse-on,235,2026-12-03 17:26:46.887,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.02 / ask 141.06 (half-spread 0.02, inventory -183, sentiment -0.13 shifts centre to 140.67)"
+behavior-mm-lossaverse-on,236,2026-12-03 17:26:46.887,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 60874/1769 | stop=on
+behavior-mm-lossaverse-on,236,2026-12-03 17:26:46.887,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 69299/1757 | stop=on
+behavior-mm-lossaverse-on,236,2026-12-03 17:26:46.888,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 79149/1749 | stop=off
+behavior-mm-lossaverse-on,236,2026-12-03 17:26:46.888,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 137072/1736 | stop=off
+behavior-mm-lossaverse-on,236,2026-12-03 17:26:46.888,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.07 / ask 137.11 (half-spread 0.02, inventory -163, sentiment -0.47 shifts centre to 136.77)"
+behavior-mm-lossaverse-on,237,2026-12-03 17:26:46.889,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 60874/1778 | stop=on
+behavior-mm-lossaverse-on,237,2026-12-03 17:26:46.889,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 69299/1767 | stop=on
+behavior-mm-lossaverse-on,237,2026-12-03 17:26:46.889,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 79149/1758 | stop=off
+behavior-mm-lossaverse-on,237,2026-12-03 17:26:46.889,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 137072/1746 | stop=off
+behavior-mm-lossaverse-on,237,2026-12-03 17:26:46.890,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.17 / ask 137.21 (half-spread 0.02, inventory -183, sentiment -0.43 shifts centre to 136.82)"
+behavior-mm-lossaverse-on,248,2026-12-03 17:26:46.890,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 60874/1793 | stop=on
+behavior-mm-lossaverse-on,248,2026-12-03 17:26:46.890,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 69299/1779 | stop=on
+behavior-mm-lossaverse-on,248,2026-12-03 17:26:46.890,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 79149/1772 | stop=off
+behavior-mm-lossaverse-on,248,2026-12-03 17:26:46.890,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 137072/1760 | stop=off
+behavior-mm-lossaverse-on,248,2026-12-03 17:26:46.890,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.37 / ask 141.41 (half-spread 0.02, inventory -203, sentiment -0.13 shifts centre to 140.98)"
+behavior-mm-lossaverse-on,249,2026-12-03 17:26:46.891,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 60874/1804 | stop=on
+behavior-mm-lossaverse-on,249,2026-12-03 17:26:46.891,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 69299/1789 | stop=on
+behavior-mm-lossaverse-on,249,2026-12-03 17:26:46.891,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 79149/1783 | stop=off
+behavior-mm-lossaverse-on,249,2026-12-03 17:26:46.891,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 137072/1771 | stop=off
+behavior-mm-lossaverse-on,249,2026-12-03 17:26:46.892,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.39 / ask 142.43 (half-spread 0.02, inventory -183, sentiment -0.12 shifts centre to 142.04)"
+behavior-mm-lossaverse-on,250,2026-12-03 17:26:46.892,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 60874/1811 | stop=on
+behavior-mm-lossaverse-on,250,2026-12-03 17:26:46.892,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 69299/1798 | stop=on
+behavior-mm-lossaverse-on,250,2026-12-03 17:26:46.892,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 79149/1790 | stop=off
+behavior-mm-lossaverse-on,250,2026-12-03 17:26:46.893,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 137072/1778 | stop=off
+behavior-mm-lossaverse-on,250,2026-12-03 17:26:46.893,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.97 / ask 140.01 (half-spread 0.02, inventory -163, sentiment -0.11 shifts centre to 139.67)"
+behavior-mm-lossaverse-on,251,2026-12-03 17:26:46.897,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 60874/1822 | stop=on
+behavior-mm-lossaverse-on,251,2026-12-03 17:26:46.897,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 69299/1808 | stop=on
+behavior-mm-lossaverse-on,251,2026-12-03 17:26:46.897,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 79149/1801 | stop=off
+behavior-mm-lossaverse-on,251,2026-12-03 17:26:46.897,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 137072/1789 | stop=off
+behavior-mm-lossaverse-on,251,2026-12-03 17:26:46.897,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.83 / ask 140.87 (half-spread 0.02, inventory -183, sentiment -0.10 shifts centre to 140.48)"
+behavior-mm-lossaverse-on,252,2026-12-03 17:26:46.898,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 60874/1831 | stop=on
+behavior-mm-lossaverse-on,252,2026-12-03 17:26:46.898,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 69299/1818 | stop=on
+behavior-mm-lossaverse-on,252,2026-12-03 17:26:46.898,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 79149/1810 | stop=off
+behavior-mm-lossaverse-on,252,2026-12-03 17:26:46.898,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 137072/1798 | stop=off
+behavior-mm-lossaverse-on,252,2026-12-03 17:26:46.898,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.53 / ask 139.57 (half-spread 0.02, inventory -183, sentiment -0.09 shifts centre to 139.18)"
+behavior-mm-lossaverse-on,253,2026-12-03 17:26:46.900,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 60874/1843 | stop=on
+behavior-mm-lossaverse-on,253,2026-12-03 17:26:46.900,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 69299/1829 | stop=on
+behavior-mm-lossaverse-on,253,2026-12-03 17:26:46.900,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 79149/1821 | stop=off
+behavior-mm-lossaverse-on,253,2026-12-03 17:26:46.900,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 137072/1809 | stop=off
+behavior-mm-lossaverse-on,253,2026-12-03 17:26:46.901,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.21 / ask 141.25 (half-spread 0.02, inventory -203, sentiment -0.08 shifts centre to 140.83)"
+behavior-mm-lossaverse-on,254,2026-12-03 17:26:46.901,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0084 | turnover 60874/1854 | stop=on
+behavior-mm-lossaverse-on,254,2026-12-03 17:26:46.901,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0084 | turnover 69299/1839 | stop=on
+behavior-mm-lossaverse-on,254,2026-12-03 17:26:46.901,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0084 | turnover 79149/1832 | stop=off
+behavior-mm-lossaverse-on,254,2026-12-03 17:26:46.902,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0084 | turnover 137072/1820 | stop=off
+behavior-mm-lossaverse-on,254,2026-12-03 17:26:46.902,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.77 / ask 141.81 (half-spread 0.02, inventory -203, sentiment -0.07 shifts centre to 141.39)"
+behavior-mm-lossaverse-on,265,2026-12-03 17:26:46.902,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 60874/1848 | stop=on
+behavior-mm-lossaverse-on,265,2026-12-03 17:26:46.903,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 69299/1840 | stop=on
+behavior-mm-lossaverse-on,265,2026-12-03 17:26:46.903,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 79149/1827 | stop=off
+behavior-mm-lossaverse-on,265,2026-12-03 17:26:46.903,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 137072/1820 | stop=off
+behavior-mm-lossaverse-on,265,2026-12-03 17:26:46.903,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.25 / ask 127.29 (half-spread 0.02, inventory -183, sentiment -0.20 shifts centre to 126.90)"
+behavior-mm-lossaverse-on,266,2026-12-03 17:26:46.903,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0104 | turnover 60874/1857 | stop=on
+behavior-mm-lossaverse-on,266,2026-12-03 17:26:46.904,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0104 | turnover 69299/1850 | stop=on
+behavior-mm-lossaverse-on,266,2026-12-03 17:26:46.904,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0104 | turnover 79149/1836 | stop=off
+behavior-mm-lossaverse-on,266,2026-12-03 17:26:46.904,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0104 | turnover 137072/1829 | stop=off
+behavior-mm-lossaverse-on,266,2026-12-03 17:26:46.904,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.53 / ask 126.57 (half-spread 0.02, inventory -183, sentiment -0.18 shifts centre to 126.19)"
+behavior-mm-lossaverse-on,267,2026-12-03 17:26:46.905,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0109 | turnover 60874/1866 | stop=on
+behavior-mm-lossaverse-on,267,2026-12-03 17:26:46.905,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0109 | turnover 69299/1859 | stop=on
+behavior-mm-lossaverse-on,267,2026-12-03 17:26:46.905,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0109 | turnover 79149/1845 | stop=off
+behavior-mm-lossaverse-on,267,2026-12-03 17:26:46.905,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0109 | turnover 137072/1838 | stop=off
+behavior-mm-lossaverse-on,267,2026-12-03 17:26:46.906,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.56 / ask 125.60 (half-spread 0.02, inventory -183, sentiment -0.16 shifts centre to 125.21)"
+behavior-mm-lossaverse-on,268,2026-12-03 17:26:46.906,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 60874/1878 | stop=on
+behavior-mm-lossaverse-on,268,2026-12-03 17:26:46.906,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 69299/1871 | stop=on
+behavior-mm-lossaverse-on,268,2026-12-03 17:26:46.906,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 79149/1857 | stop=off
+behavior-mm-lossaverse-on,268,2026-12-03 17:26:46.906,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 137072/1850 | stop=off
+behavior-mm-lossaverse-on,268,2026-12-03 17:26:46.907,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.62 / ask 127.66 (half-spread 0.02, inventory -183, sentiment -0.14 shifts centre to 127.28)"
+behavior-mm-lossaverse-on,269,2026-12-03 17:26:46.907,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 60874/1890 | stop=on
+behavior-mm-lossaverse-on,269,2026-12-03 17:26:46.907,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 69299/1881 | stop=on
+behavior-mm-lossaverse-on,269,2026-12-03 17:26:46.907,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 79149/1868 | stop=off
+behavior-mm-lossaverse-on,269,2026-12-03 17:26:46.907,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 137072/1860 | stop=off
+behavior-mm-lossaverse-on,269,2026-12-03 17:26:46.908,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.65 / ask 128.69 (half-spread 0.02, inventory -183, sentiment -0.13 shifts centre to 128.30)"
+behavior-mm-lossaverse-on,270,2026-12-03 17:26:46.908,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0097 | turnover 60874/1899 | stop=on
+behavior-mm-lossaverse-on,270,2026-12-03 17:26:46.908,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0097 | turnover 69299/1891 | stop=on
+behavior-mm-lossaverse-on,270,2026-12-03 17:26:46.908,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0097 | turnover 79149/1877 | stop=off
+behavior-mm-lossaverse-on,270,2026-12-03 17:26:46.909,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0097 | turnover 137072/1870 | stop=off
+behavior-mm-lossaverse-on,270,2026-12-03 17:26:46.909,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.95 / ask 127.99 (half-spread 0.02, inventory -183, sentiment -0.12 shifts centre to 127.61)"
+behavior-mm-lossaverse-on,271,2026-12-03 17:26:46.909,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0092 | turnover 60874/1910 | stop=on
+behavior-mm-lossaverse-on,271,2026-12-03 17:26:46.909,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0092 | turnover 69299/1901 | stop=on
+behavior-mm-lossaverse-on,271,2026-12-03 17:26:46.909,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0092 | turnover 79149/1887 | stop=off
+behavior-mm-lossaverse-on,271,2026-12-03 17:26:46.910,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0092 | turnover 137072/1880 | stop=off
+behavior-mm-lossaverse-on,271,2026-12-03 17:26:46.910,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.77 / ask 128.81 (half-spread 0.02, inventory -183, sentiment -0.10 shifts centre to 128.43)"
+behavior-mm-lossaverse-on,272,2026-12-03 17:26:46.910,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 60874/1918 | stop=on
+behavior-mm-lossaverse-on,272,2026-12-03 17:26:46.910,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 69299/1910 | stop=on
+behavior-mm-lossaverse-on,272,2026-12-03 17:26:46.910,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 79149/1896 | stop=off
+behavior-mm-lossaverse-on,272,2026-12-03 17:26:46.910,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 137072/1889 | stop=off
+behavior-mm-lossaverse-on,272,2026-12-03 17:26:46.910,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.68 / ask 127.72 (half-spread 0.02, inventory -183, sentiment -0.09 shifts centre to 127.33)"
+behavior-mm-lossaverse-on,273,2026-12-03 17:26:46.911,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 60874/1928 | stop=on
+behavior-mm-lossaverse-on,273,2026-12-03 17:26:46.911,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 69299/1920 | stop=on
+behavior-mm-lossaverse-on,273,2026-12-03 17:26:46.911,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 79149/1906 | stop=off
+behavior-mm-lossaverse-on,273,2026-12-03 17:26:46.911,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 137072/1899 | stop=off
+behavior-mm-lossaverse-on,273,2026-12-03 17:26:46.911,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.19 / ask 127.23 (half-spread 0.02, inventory -183, sentiment -0.08 shifts centre to 126.84)"
+behavior-mm-lossaverse-on,274,2026-12-03 17:26:46.912,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0163 | turnover 60874/1940 | stop=on
+behavior-mm-lossaverse-on,274,2026-12-03 17:26:46.912,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0163 | turnover 69299/1931 | stop=on
+behavior-mm-lossaverse-on,274,2026-12-03 17:26:46.912,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0163 | turnover 79149/1917 | stop=off
+behavior-mm-lossaverse-on,274,2026-12-03 17:26:46.912,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0163 | turnover 137072/1909 | stop=off
+behavior-mm-lossaverse-on,274,2026-12-03 17:26:46.913,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.66 / ask 128.70 (half-spread 0.02, inventory -183, sentiment -0.08 shifts centre to 128.32)"
+behavior-mm-lossaverse-on,275,2026-12-03 17:26:46.913,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 60874/1948 | stop=on
+behavior-mm-lossaverse-on,275,2026-12-03 17:26:46.913,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 69299/1940 | stop=on
+behavior-mm-lossaverse-on,275,2026-12-03 17:26:46.913,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 79149/1925 | stop=off
+behavior-mm-lossaverse-on,275,2026-12-03 17:26:46.914,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 137072/1918 | stop=off
+behavior-mm-lossaverse-on,275,2026-12-03 17:26:46.914,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.24 / ask 127.28 (half-spread 0.02, inventory -183, sentiment -0.07 shifts centre to 126.89)"
+behavior-mm-lossaverse-on,276,2026-12-03 17:26:46.914,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0173 | turnover 60874/1957 | stop=on
+behavior-mm-lossaverse-on,276,2026-12-03 17:26:46.914,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0173 | turnover 69299/1950 | stop=on
+behavior-mm-lossaverse-on,276,2026-12-03 17:26:46.914,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0173 | turnover 79149/1935 | stop=off
+behavior-mm-lossaverse-on,276,2026-12-03 17:26:46.915,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0173 | turnover 137072/1928 | stop=off
+behavior-mm-lossaverse-on,276,2026-12-03 17:26:46.915,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.78 / ask 126.82 (half-spread 0.02, inventory -183, sentiment -0.06 shifts centre to 126.43)"
+behavior-mm-lossaverse-on,277,2026-12-03 17:26:46.915,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0174 | turnover 60874/1967 | stop=on
+behavior-mm-lossaverse-on,277,2026-12-03 17:26:46.915,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0174 | turnover 69299/1959 | stop=on
+behavior-mm-lossaverse-on,277,2026-12-03 17:26:46.916,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0174 | turnover 79149/1944 | stop=off
+behavior-mm-lossaverse-on,277,2026-12-03 17:26:46.916,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0174 | turnover 137072/1937 | stop=off
+behavior-mm-lossaverse-on,277,2026-12-03 17:26:46.916,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.50 / ask 126.54 (half-spread 0.02, inventory -183, sentiment -0.06 shifts centre to 126.15)"
+behavior-mm-lossaverse-on,278,2026-12-03 17:26:46.916,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 60874/1978 | stop=on
+behavior-mm-lossaverse-on,278,2026-12-03 17:26:46.916,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 69299/1970 | stop=on
+behavior-mm-lossaverse-on,278,2026-12-03 17:26:46.917,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 79149/1955 | stop=off
+behavior-mm-lossaverse-on,278,2026-12-03 17:26:46.917,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 137072/1948 | stop=off
+behavior-mm-lossaverse-on,278,2026-12-03 17:26:46.917,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.43 / ask 127.47 (half-spread 0.02, inventory -183, sentiment -0.05 shifts centre to 127.09)"
+behavior-mm-lossaverse-on,279,2026-12-03 17:26:46.917,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 60874/1987 | stop=on
+behavior-mm-lossaverse-on,279,2026-12-03 17:26:46.917,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 69299/1979 | stop=on
+behavior-mm-lossaverse-on,279,2026-12-03 17:26:46.918,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 79149/1964 | stop=off
+behavior-mm-lossaverse-on,279,2026-12-03 17:26:46.918,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 137072/1957 | stop=off
+behavior-mm-lossaverse-on,279,2026-12-03 17:26:46.918,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.18 / ask 126.22 (half-spread 0.02, inventory -183, sentiment -0.04 shifts centre to 125.84)"
+behavior-mm-lossaverse-on,280,2026-12-03 17:26:46.918,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 60874/1996 | stop=on
+behavior-mm-lossaverse-on,280,2026-12-03 17:26:46.918,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 69299/1989 | stop=on
+behavior-mm-lossaverse-on,280,2026-12-03 17:26:46.918,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 79149/1973 | stop=off
+behavior-mm-lossaverse-on,280,2026-12-03 17:26:46.920,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 137072/1966 | stop=off
+behavior-mm-lossaverse-on,280,2026-12-03 17:26:46.920,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.45 / ask 125.49 (half-spread 0.02, inventory -183, sentiment -0.04 shifts centre to 125.11)"
+behavior-mm-lossaverse-on,281,2026-12-03 17:26:46.920,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0095 | turnover 60874/2007 | stop=on
+behavior-mm-lossaverse-on,281,2026-12-03 17:26:46.920,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0095 | turnover 69299/1999 | stop=on
+behavior-mm-lossaverse-on,281,2026-12-03 17:26:46.921,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0095 | turnover 79149/1984 | stop=off
+behavior-mm-lossaverse-on,281,2026-12-03 17:26:46.921,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0095 | turnover 137072/1977 | stop=off
+behavior-mm-lossaverse-on,281,2026-12-03 17:26:46.921,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.49 / ask 126.53 (half-spread 0.02, inventory -183, sentiment -0.04 shifts centre to 126.14)"
+behavior-mm-lossaverse-on,282,2026-12-03 17:26:46.921,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 60874/2014 | stop=on
+behavior-mm-lossaverse-on,282,2026-12-03 17:26:46.921,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 69299/2008 | stop=on
+behavior-mm-lossaverse-on,282,2026-12-03 17:26:46.921,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 79149/1991 | stop=off
+behavior-mm-lossaverse-on,282,2026-12-03 17:26:46.921,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 137072/1985 | stop=off
+behavior-mm-lossaverse-on,282,2026-12-03 17:26:46.921,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.06 / ask 124.10 (half-spread 0.02, inventory -183, sentiment -0.03 shifts centre to 123.71)"
+behavior-mm-lossaverse-on,283,2026-12-03 17:26:46.922,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0110 | turnover 60874/2024 | stop=on
+behavior-mm-lossaverse-on,283,2026-12-03 17:26:46.922,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0110 | turnover 69299/2017 | stop=on
+behavior-mm-lossaverse-on,283,2026-12-03 17:26:46.922,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0110 | turnover 79149/2000 | stop=off
+behavior-mm-lossaverse-on,283,2026-12-03 17:26:46.922,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0110 | turnover 137072/1994 | stop=off
+behavior-mm-lossaverse-on,283,2026-12-03 17:26:46.922,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 123.62 / ask 123.66 (half-spread 0.02, inventory -183, sentiment -0.03 shifts centre to 123.27)"
+behavior-mm-lossaverse-on,284,2026-12-03 17:26:46.923,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0102 | turnover 60874/2035 | stop=on
+behavior-mm-lossaverse-on,284,2026-12-03 17:26:46.923,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0102 | turnover 69299/2028 | stop=on
+behavior-mm-lossaverse-on,284,2026-12-03 17:26:46.923,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0102 | turnover 79149/2012 | stop=off
+behavior-mm-lossaverse-on,284,2026-12-03 17:26:46.923,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0102 | turnover 137072/2005 | stop=off
+behavior-mm-lossaverse-on,284,2026-12-03 17:26:46.923,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.03 / ask 125.07 (half-spread 0.02, inventory -183, sentiment -0.03 shifts centre to 124.68)"
+behavior-mm-lossaverse-on,285,2026-12-03 17:26:46.924,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 60874/2044 | stop=on
+behavior-mm-lossaverse-on,285,2026-12-03 17:26:46.924,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 69299/2038 | stop=on
+behavior-mm-lossaverse-on,285,2026-12-03 17:26:46.924,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 79149/2021 | stop=off
+behavior-mm-lossaverse-on,285,2026-12-03 17:26:46.924,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 137072/2015 | stop=off
+behavior-mm-lossaverse-on,285,2026-12-03 17:26:46.924,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.44 / ask 124.48 (half-spread 0.02, inventory -183, sentiment -0.02 shifts centre to 124.09)"
+behavior-mm-lossaverse-on,286,2026-12-03 17:26:46.924,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 60874/2055 | stop=on
+behavior-mm-lossaverse-on,286,2026-12-03 17:26:46.925,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 69299/2048 | stop=on
+behavior-mm-lossaverse-on,286,2026-12-03 17:26:46.925,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 79149/2031 | stop=off
+behavior-mm-lossaverse-on,286,2026-12-03 17:26:46.925,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 137072/2024 | stop=off
+behavior-mm-lossaverse-on,286,2026-12-03 17:26:46.925,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.50 / ask 124.54 (half-spread 0.02, inventory -183, sentiment -0.02 shifts centre to 124.15)"
+behavior-mm-lossaverse-on,287,2026-12-03 17:26:46.925,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 60874/2067 | stop=on
+behavior-mm-lossaverse-on,287,2026-12-03 17:26:46.926,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 69299/2059 | stop=on
+behavior-mm-lossaverse-on,287,2026-12-03 17:26:46.926,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 79149/2043 | stop=off
+behavior-mm-lossaverse-on,287,2026-12-03 17:26:46.926,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 137072/2036 | stop=off
+behavior-mm-lossaverse-on,287,2026-12-03 17:26:46.926,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.26 / ask 126.30 (half-spread 0.02, inventory -183, sentiment -0.02 shifts centre to 125.91)"
+behavior-mm-lossaverse-on,288,2026-12-03 17:26:46.926,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 60874/2078 | stop=on
+behavior-mm-lossaverse-on,288,2026-12-03 17:26:46.927,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 69299/2070 | stop=on
+behavior-mm-lossaverse-on,288,2026-12-03 17:26:46.927,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 79149/2054 | stop=off
+behavior-mm-lossaverse-on,288,2026-12-03 17:26:46.927,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 137072/2046 | stop=off
+behavior-mm-lossaverse-on,288,2026-12-03 17:26:46.927,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.59 / ask 127.63 (half-spread 0.02, inventory -183, sentiment -0.02 shifts centre to 127.24)"
+behavior-mm-lossaverse-on,289,2026-12-03 17:26:46.927,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 60874/2086 | stop=on
+behavior-mm-lossaverse-on,289,2026-12-03 17:26:46.928,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 69299/2078 | stop=on
+behavior-mm-lossaverse-on,289,2026-12-03 17:26:46.928,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 79149/2062 | stop=off
+behavior-mm-lossaverse-on,289,2026-12-03 17:26:46.928,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 137072/2055 | stop=off
+behavior-mm-lossaverse-on,289,2026-12-03 17:26:46.928,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.77 / ask 125.81 (half-spread 0.02, inventory -183, sentiment -0.02 shifts centre to 125.43)"
+behavior-mm-lossaverse-on,290,2026-12-03 17:26:46.928,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 60874/2098 | stop=on
+behavior-mm-lossaverse-on,290,2026-12-03 17:26:46.928,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 69299/2089 | stop=on
+behavior-mm-lossaverse-on,290,2026-12-03 17:26:46.928,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 79149/2074 | stop=off
+behavior-mm-lossaverse-on,290,2026-12-03 17:26:46.928,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 137072/2066 | stop=off
+behavior-mm-lossaverse-on,290,2026-12-03 17:26:46.930,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.62 / ask 127.66 (half-spread 0.02, inventory -183, sentiment -0.01 shifts centre to 127.28)"
+behavior-mm-lossaverse-on,291,2026-12-03 17:26:46.930,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 60874/2106 | stop=on
+behavior-mm-lossaverse-on,291,2026-12-03 17:26:46.930,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 69299/2098 | stop=on
+behavior-mm-lossaverse-on,291,2026-12-03 17:26:46.930,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 79149/2081 | stop=off
+behavior-mm-lossaverse-on,291,2026-12-03 17:26:46.930,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 137072/2074 | stop=off
+behavior-mm-lossaverse-on,291,2026-12-03 17:26:46.931,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.67 / ask 125.71 (half-spread 0.02, inventory -183, sentiment -0.01 shifts centre to 125.33)"
+behavior-mm-lossaverse-on,292,2026-12-03 17:26:46.931,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0168 | turnover 60874/2118 | stop=on
+behavior-mm-lossaverse-on,292,2026-12-03 17:26:46.931,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0168 | turnover 69299/2109 | stop=on
+behavior-mm-lossaverse-on,292,2026-12-03 17:26:46.931,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0168 | turnover 79149/2094 | stop=off
+behavior-mm-lossaverse-on,292,2026-12-03 17:26:46.932,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0168 | turnover 137072/2086 | stop=off
+behavior-mm-lossaverse-on,292,2026-12-03 17:26:46.932,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.81 / ask 127.85 (half-spread 0.02, inventory -183, sentiment -0.01 shifts centre to 127.47)"
+behavior-mm-lossaverse-on,293,2026-12-03 17:26:46.932,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0131 | turnover 60874/2137 | stop=on
+behavior-mm-lossaverse-on,293,2026-12-03 17:26:46.932,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0131 | turnover 69299/2124 | stop=on
+behavior-mm-lossaverse-on,293,2026-12-03 17:26:46.933,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0131 | turnover 79149/2112 | stop=off
+behavior-mm-lossaverse-on,293,2026-12-03 17:26:46.933,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0131 | turnover 137072/2101 | stop=off
+behavior-mm-lossaverse-on,293,2026-12-03 17:26:46.933,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.83 / ask 134.87 (half-spread 0.02, inventory -183, sentiment +0.45 shifts centre to 134.49)"
+behavior-mm-lossaverse-on,294,2026-12-03 17:26:46.933,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0133 | turnover 60874/2146 | stop=on
+behavior-mm-lossaverse-on,294,2026-12-03 17:26:46.934,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0133 | turnover 69299/2134 | stop=on
+behavior-mm-lossaverse-on,294,2026-12-03 17:26:46.934,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0133 | turnover 79149/2121 | stop=off
+behavior-mm-lossaverse-on,294,2026-12-03 17:26:46.934,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0133 | turnover 137072/2111 | stop=off
+behavior-mm-lossaverse-on,294,2026-12-03 17:26:46.934,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.42 / ask 134.46 (half-spread 0.02, inventory -183, sentiment +0.41 shifts centre to 134.07)"
+behavior-mm-lossaverse-on,295,2026-12-03 17:26:46.934,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 60874/2160 | stop=on
+behavior-mm-lossaverse-on,295,2026-12-03 17:26:46.935,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 69299/2146 | stop=on
+behavior-mm-lossaverse-on,295,2026-12-03 17:26:46.935,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 79149/2135 | stop=off
+behavior-mm-lossaverse-on,295,2026-12-03 17:26:46.935,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 137072/2123 | stop=off
+behavior-mm-lossaverse-on,295,2026-12-03 17:26:46.935,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.56 / ask 137.60 (half-spread 0.02, inventory -183, sentiment +0.37 shifts centre to 137.21)"
+behavior-mm-lossaverse-on,296,2026-12-03 17:26:46.936,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0106 | turnover 60874/2171 | stop=on
+behavior-mm-lossaverse-on,296,2026-12-03 17:26:46.936,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0106 | turnover 69299/2156 | stop=on
+behavior-mm-lossaverse-on,296,2026-12-03 17:26:46.936,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0106 | turnover 79149/2145 | stop=off
+behavior-mm-lossaverse-on,296,2026-12-03 17:26:46.936,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0106 | turnover 137072/2133 | stop=off
+behavior-mm-lossaverse-on,296,2026-12-03 17:26:46.937,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.56 / ask 137.60 (half-spread 0.02, inventory -163, sentiment +0.33 shifts centre to 137.25)"
+behavior-mm-lossaverse-on,297,2026-12-03 17:26:46.937,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0141 | turnover 60874/2178 | stop=on
+behavior-mm-lossaverse-on,297,2026-12-03 17:26:46.937,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0141 | turnover 69299/2163 | stop=on
+behavior-mm-lossaverse-on,297,2026-12-03 17:26:46.938,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0141 | turnover 79149/2149 | stop=off
+behavior-mm-lossaverse-on,297,2026-12-03 17:26:46.938,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0141 | turnover 137072/2139 | stop=off
+behavior-mm-lossaverse-on,297,2026-12-03 17:26:46.938,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 132.63 / ask 132.67 (half-spread 0.02, inventory -143, sentiment -0.15 shifts centre to 132.36)"
+behavior-mm-lossaverse-on,298,2026-12-03 17:26:46.938,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0129 | turnover 60874/2189 | stop=on
+behavior-mm-lossaverse-on,298,2026-12-03 17:26:46.938,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0129 | turnover 69299/2174 | stop=on
+behavior-mm-lossaverse-on,298,2026-12-03 17:26:46.939,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0129 | turnover 79149/2162 | stop=off
+behavior-mm-lossaverse-on,298,2026-12-03 17:26:46.939,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0129 | turnover 137072/2151 | stop=off
+behavior-mm-lossaverse-on,298,2026-12-03 17:26:46.939,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.01 / ask 135.05 (half-spread 0.02, inventory -143, sentiment -0.14 shifts centre to 134.75)"
+behavior-mm-lossaverse-on,299,2026-12-03 17:26:46.939,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0127 | turnover 60874/2199 | stop=on
+behavior-mm-lossaverse-on,299,2026-12-03 17:26:46.939,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0127 | turnover 69299/2185 | stop=on
+behavior-mm-lossaverse-on,299,2026-12-03 17:26:46.940,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0127 | turnover 79149/2173 | stop=off
+behavior-mm-lossaverse-on,299,2026-12-03 17:26:46.940,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0127 | turnover 137072/2161 | stop=off
+behavior-mm-lossaverse-on,299,2026-12-03 17:26:46.940,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.47 / ask 135.51 (half-spread 0.02, inventory -143, sentiment -0.12 shifts centre to 135.20)"
+behavior-mm-lossaverse-on,300,2026-12-03 17:26:46.940,lossaverse#1,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0125 | turnover 60874/2209 | stop=on
+behavior-mm-lossaverse-on,300,2026-12-03 17:26:46.941,lossaverse#2,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0125 | turnover 69299/2195 | stop=on
+behavior-mm-lossaverse-on,300,2026-12-03 17:26:46.941,lossaverse#3,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0125 | turnover 79149/2183 | stop=off
+behavior-mm-lossaverse-on,300,2026-12-03 17:26:46.941,lossaverse#4,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0125 | turnover 137072/2171 | stop=off
+behavior-mm-lossaverse-on,300,2026-12-03 17:26:46.941,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.68 / ask 135.72 (half-spread 0.02, inventory -143, sentiment -0.11 shifts centre to 135.42)"

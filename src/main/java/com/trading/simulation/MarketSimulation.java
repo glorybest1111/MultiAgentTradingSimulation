@@ -47,7 +47,6 @@ import java.util.concurrent.ConcurrentHashMap;
  * <p>多股票支持：价格 / 历史 / 涨跌停参考价 / 熔断器按标的分别维护，
  * 撮合引擎按订单标的撮合（见 {@link MatchingEngine}），账户持仓按标的记账（见 {@link Account}）。
  * 无参兼容 API（{@link #getPrice()} 等）与旧版一样以「主标的」（{@code config.symbols[0]}）为准，
- * 默认单标的配置下离线实验行为与旧版逐比特一致。
  *
  * <p>Agent 与标的的绑定：普通策略 Agent 注册时绑定固定标的；{@link UserTerminalAgent}
  * 以 null 绑定，每期按其当前选中的股票动态决定交易标的（GUI 选股联动）。
@@ -151,7 +150,7 @@ public class MarketSimulation {
     private final Map<String, Account> accounts = new LinkedHashMap<>();
     private final PerformanceTracker tracker = new PerformanceTracker();
     private final DecisionLog log;
-    private final List<AgentBinding> agentBindings = new ArrayList<>();
+    private final Map<String, AgentBinding> agentBindings = new LinkedHashMap<>();
     private final Map<String, List<Decision>> decisionsByAgent = new LinkedHashMap<>();
     private final List<Trade> lastTrades = new ArrayList<>();
 
@@ -162,6 +161,7 @@ public class MarketSimulation {
     private final java.util.List<java.util.function.Consumer<Trade>> tradeListeners =
             new java.util.concurrent.CopyOnWriteArrayList<>();
 
+    private final Map<String, Double> symbolMoods = new HashMap<>();
     private double mood;
     private NewsItem lastNews;
     /** v2.0 单标的新闻：symbol → 该标的最新一条新闻（symbolScopedNews 开启时使用） */
@@ -234,7 +234,7 @@ public class MarketSimulation {
      *                    （仅 {@link UserTerminalAgent} 的 GUI 选股场景使用）
      */
     public void addAgent(TraderAgent agent, String fixedSymbol) {
-        agentBindings.add(new AgentBinding(agent, fixedSymbol));
+        agentBindings.put(agent.getName(), new AgentBinding(agent, fixedSymbol));
         Account account = new Account(agent.getName(), config.initialCash);
         account.setInitialMarginRate(config.initialMarginRate);
         account.setMaintenanceMarginRate(config.maintenanceMarginRate);
@@ -302,7 +302,7 @@ public class MarketSimulation {
         NewsItem item = news.injectNews(headline, impact, symbol);
         if (item != null) {
             newsBySymbol.put(symbol, item);
-            mood = clamp(mood * config.moodDecay + item.getImpact() * 0.5);
+            updateMood(item);
             lastNews = item;
         }
         return item;
@@ -315,8 +315,13 @@ public class MarketSimulation {
 
     // ---------------- 结果 ----------------
 
+    public String archiveSummary() {
+        return log.summary();
+    }
+
     public Result run() {
         start();
+        System.out.println(archiveSummary());
         return buildResult();
     }
 
@@ -327,8 +332,9 @@ public class MarketSimulation {
         long nowMillis = System.currentTimeMillis();
 
         // 1) 新闻与情绪（newsProbability=0 即关闭新闻）
-        if (config.newsProbability > 0) {
-            NewsItem generated;
+        NewsItem generated = null;
+        symbolMoods.replaceAll((symbol, value) -> value * config.moodDecay);
+        if (news.getProbability() > 0) {
             if (config.symbolScopedNews && config.symbols.length > 0) {
                 // v2.0：自动新闻按标的生成——每条只冲击一只股票，各 AI 只对自己标的的新闻做反应
                 String target = config.symbols[rng.nextInt(config.symbols.length)];
@@ -342,9 +348,10 @@ public class MarketSimulation {
             if (generated != null) {
                 applyNewsImpact(generated);
                 lastNews = generated;
-            } else {
-                mood *= config.moodDecay;
             }
+        }
+        if (generated == null) {
+            mood *= config.moodDecay;
         }
 
         // 2) 各标的价格随机游走（按 0.01 最小变动价位取整）+ 涨跌停参考价滚动更新 + 熔断采样
@@ -373,7 +380,7 @@ public class MarketSimulation {
             } else {
                 price = prices.get(symbol);
                 price = Math.max(1, price * (1 + config.drift
-                        + mood * config.moodScale
+                        + strategyMood(symbol) * config.moodScale
                         + config.volatility * rng.nextGaussian()));
             }
             price = Math.round(price * 100) / 100.0;
@@ -440,7 +447,7 @@ public class MarketSimulation {
         }
 
         // 6) Agent 决策与交易（本标的熔断暂停期间该 Agent 不下单）
-        for (AgentBinding binding : agentBindings) {
+        for (AgentBinding binding : agentBindings.values()) {
             String symbol = binding.symbolFor(this);
             if (!tradable.containsKey(symbol)) {
                 continue;
@@ -453,7 +460,7 @@ public class MarketSimulation {
             if (decision != null) {
                 // 回填决策时的市价，供后续胜率与用户画像计算
                 decision.setDecisionPrice(prices.get(symbol));
-                log.logDecision(t, decision);
+                log.logDecision(t, decision, snapshot);
                 decisionsByAgent.get(agent.getName()).add(decision);
             }
         }
@@ -473,18 +480,34 @@ public class MarketSimulation {
 
     private void applyNewsImpact(NewsItem item) {
         for (String symbol : config.symbols) {
-            if (externalPrices.containsKey(symbol)) {
+            if ((item.getSymbol() != null && !symbol.equals(item.getSymbol())) || externalPrices.containsKey(symbol)) {
                 continue; // 真实行情标的：新闻只影响情绪与 AI 判断，不改变真实报价
             }
             prices.put(symbol, prices.get(symbol) * (1 + item.getImpact() * config.newsShockScale));
         }
-        mood = clamp(mood * config.moodDecay + item.getImpact() * 0.5);
+        updateMood(item);
+    }
+
+    private void updateMood(NewsItem item) {
+        double impulse = item.getImpact() * 0.5;
+        mood = clamp(mood * config.moodDecay + impulse);
+        if (config.symbolScopedNews) {
+            for (String symbol : config.symbols) {
+                if (item.getSymbol() == null || symbol.equals(item.getSymbol())) {
+                    symbolMoods.compute(symbol, (key, old) -> clamp((old == null ? 0 : old) + impulse));
+                }
+            }
+        }
+    }
+
+    private double strategyMood(String symbol) {
+        return config.symbolScopedNews ? symbolMoods.getOrDefault(symbol, 0.0) : mood;
     }
 
     private MarketSnapshot buildSnapshot(int t, Account account, double spread, String symbol) {
         NewsItem symbolNews = config.symbolScopedNews ? newsBySymbol.get(symbol) : lastNews;
         return new MarketSnapshot(
-                symbol, t, prices.get(symbol), mood, config.sentimentAffectsStrategies,
+                symbol, t, prices.get(symbol), strategyMood(symbol), config.sentimentAffectsStrategies, config.fearSizingEnabled,
                 bestPrice(Side.BUY, symbol), bestPrice(Side.SELL, symbol), spread,
                 histories.get(symbol),
                 account.getCash(), account.getPosition(symbol), account.getAvgCost(symbol),
@@ -510,6 +533,10 @@ public class MarketSimulation {
         }
         totalVolume += trade.getQuantity();
         log.logTrade(currentTick, trade);
+        AgentBinding buyAgent = agentBindings.get(trade.getBuyTrader());
+        AgentBinding sellAgent = agentBindings.get(trade.getSellTrader());
+        if (buyAgent != null) buyAgent.agent.onFill(trade);
+        if (sellAgent != null && sellAgent != buyAgent) sellAgent.agent.onFill(trade);
         lastTrades.add(trade);
         if (lastTrades.size() > 10) {
             lastTrades.remove(0);
@@ -756,11 +783,14 @@ public class MarketSimulation {
     /** 市场重置：清空各标的新闻记忆 */
     public void clearSymbolNews() {
         newsBySymbol.clear();
+        symbolMoods.clear();
+        mood = 0;
+        lastNews = null;
     }
 
     /** 市场重置：让全部交易者清空策略内部状态（止损单引用、新闻记忆、硬负面待办等） */
     public void resetAgents() {
-        for (AgentBinding binding : agentBindings) {
+        for (AgentBinding binding : agentBindings.values()) {
             try {
                 binding.agent.reset();
             } catch (RuntimeException ignored) {
@@ -813,7 +843,7 @@ public class MarketSimulation {
     /** 注册的交易者列表 */
     public List<TraderAgent> getAgents() {
         List<TraderAgent> result = new ArrayList<>();
-        for (AgentBinding binding : agentBindings) {
+        for (AgentBinding binding : agentBindings.values()) {
             result.add(binding.agent);
         }
         return Collections.unmodifiableList(result);

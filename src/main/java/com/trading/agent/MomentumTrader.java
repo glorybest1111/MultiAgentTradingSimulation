@@ -55,7 +55,7 @@ public class MomentumTrader implements TraderAgent {
                         "uptrend ignored: sentiment %.2f below %.2f (news too bearish to chase)", bias, PANIC_MOOD));
             }
             double confidence = clamp(Math.min(0.9, 0.55 + momentum * 10) + 0.15 * bias);
-            int quantity = (int) (BASE_QUANTITY * (1 + confidence) * (1 + 0.3 * bias));
+            int quantity = (int) (BASE_QUANTITY * (1 + confidence) * snapshot.buyBudgetFactor());
             quantity = (int) Math.min(quantity, snapshot.getCash() / snapshot.getPrice());
             if (quantity <= 0) {
                 return Decision.hold(getName(), "uptrend but insufficient cash");

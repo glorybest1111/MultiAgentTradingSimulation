@@ -39,10 +39,10 @@ public class BearAgent {
         }
 
         // 情绪证据
-        if (snapshot.getMarketMood() < -0.15) {
+        if (snapshot.getSentimentBias() < -0.15) {
             confidence += 0.15;
             reasons.add("negative market sentiment");
-        } else if (snapshot.getMarketMood() > 0.15) {
+        } else if (snapshot.getSentimentBias() > 0.15) {
             confidence -= 0.15;
             reasons.add("positive market sentiment");
         }

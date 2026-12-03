@@ -44,7 +44,7 @@ public class HighFrequencyTrader implements TraderAgent {
         double adjustedZ = zScore - bias * SENTIMENT_SHIFT;
 
         if (adjustedZ < -Z_THRESHOLD) {
-            int quantity = (int) Math.min(SCALP_QUANTITY, snapshot.getCash() / snapshot.getPrice());
+            int quantity = (int) Math.min(SCALP_QUANTITY * snapshot.buyBudgetFactor(), snapshot.getCash() / snapshot.getPrice());
             if (quantity <= 0) {
                 return Decision.hold(getName(), "dip signal but insufficient cash");
             }

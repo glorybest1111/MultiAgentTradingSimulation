@@ -157,12 +157,11 @@ public class ConservativeAgent implements TraderAgent {
                 && breakout && volumeOk
                 && newsClass != PersonalityUtils.NewsClass.HARD_NEGATIVE;
         if (confirmed && canBuy) {
-            int byValue = (int) (equity * PER_ORDER_PCT / price);
-            int byCap = (int) ((equity * MAX_POSITION_PCT - positionValue) / price);
-            int byCashFloor = (int) ((s.getCash() - 0.30 * equity) / price);  // 现金≥30%
-            int quantity = Math.max(1, Math.min(Math.min(Math.min(byValue, byCap),
-                    (int) (s.getCash() / price)), byCashFloor));
             double buyPrice = PersonalityUtils.round2(price * 1.004);
+            int quantity = s.sizedLimitBuy(buyPrice, PER_ORDER_PCT, MAX_POSITION_PCT, 0.30);
+            if (quantity == 0) {
+                return Decision.hold(name, "买入预算、现金或仓位余量不足一股");
+            }
             api.placeOrder(new Order(symbol, Side.BUY, OrderType.LIMIT, buyPrice, quantity, name));
             if (stopOrder != null) {
                 api.cancelOrder(stopOrder);
@@ -206,12 +205,8 @@ public class ConservativeAgent implements TraderAgent {
         double bidPrice = PersonalityUtils.round2(fairValue - price * 0.0025);
         double askPrice = PersonalityUtils.round2(fairValue + price * (eager ? 0.0015 : 0.0035));
         double equity = s.getCash() + s.getPosition() * price;
-        double positionValue = s.getPosition() * price;
         // 报价也是真实挂单：买单受「单票≤10%」「现金≥30%」双约束，卖单以持仓为限
-        int bidQty = Math.min((int) (equity * PER_ORDER_PCT / bidPrice),
-                (int) (s.getCash() / bidPrice));
-        bidQty = Math.min(bidQty, (int) ((equity * MAX_POSITION_PCT - positionValue) / bidPrice));
-        bidQty = Math.min(bidQty, (int) ((s.getCash() - 0.30 * equity) / bidPrice));
+        int bidQty = s.sizedLimitBuy(bidPrice, PER_ORDER_PCT, MAX_POSITION_PCT, 0.30);
         if (bidQty > 0) {
             api.placeOrder(new Order(symbol, Side.BUY, OrderType.LIMIT, bidPrice, bidQty, name));
         }

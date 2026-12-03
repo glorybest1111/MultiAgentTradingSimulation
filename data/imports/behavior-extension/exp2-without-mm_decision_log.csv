@@ -1,0 +1,1321 @@
+experiment,tick,time,agent,action,quantity,confidence,reason
+exp2-without-mm,1,2026-12-03 17:27:45.933,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,1,2026-12-03 17:27:45.933,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,1,2026-12-03 17:27:45.933,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,1,2026-12-03 17:27:45.934,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,1,2026-12-03 17:27:45.934,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,2,2026-12-03 17:27:45.934,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,1,2026-12-03 17:27:45.934,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,2,2026-12-03 17:27:45.935,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,2,2026-12-03 17:27:45.936,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,2,2026-12-03 17:27:45.936,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,2,2026-12-03 17:27:45.936,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,3,2026-12-03 17:27:45.936,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,2,2026-12-03 17:27:45.936,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,3,2026-12-03 17:27:45.937,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,3,2026-12-03 17:27:45.937,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,3,2026-12-03 17:27:45.937,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,3,2026-12-03 17:27:45.937,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,4,2026-12-03 17:27:45.937,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,3,2026-12-03 17:27:45.937,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,4,2026-12-03 17:27:45.938,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,4,2026-12-03 17:27:45.938,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,4,2026-12-03 17:27:45.938,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,4,2026-12-03 17:27:45.938,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,5,2026-12-03 17:27:45.938,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,4,2026-12-03 17:27:45.938,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,5,2026-12-03 17:27:45.939,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,5,2026-12-03 17:27:45.939,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,5,2026-12-03 17:27:45.939,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,5,2026-12-03 17:27:45.939,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,6,2026-12-03 17:27:45.940,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,5,2026-12-03 17:27:45.940,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,6,2026-12-03 17:27:45.940,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,6,2026-12-03 17:27:45.940,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,6,2026-12-03 17:27:45.941,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,6,2026-12-03 17:27:45.941,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,6,2026-12-03 17:27:45.942,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,7,2026-12-03 17:27:45.942,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,7,2026-12-03 17:27:45.942,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,7,2026-12-03 17:27:45.942,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,7,2026-12-03 17:27:45.942,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,7,2026-12-03 17:27:45.943,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,7,2026-12-03 17:27:45.943,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,8,2026-12-03 17:27:45.943,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,8,2026-12-03 17:27:45.943,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,8,2026-12-03 17:27:45.943,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,8,2026-12-03 17:27:45.944,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,8,2026-12-03 17:27:45.944,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,8,2026-12-03 17:27:45.944,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,9,2026-12-03 17:27:45.944,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,9,2026-12-03 17:27:45.944,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,9,2026-12-03 17:27:45.945,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,9,2026-12-03 17:27:45.945,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,9,2026-12-03 17:27:45.945,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,9,2026-12-03 17:27:45.945,HFTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,10,2026-12-03 17:27:45.945,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,10,2026-12-03 17:27:45.946,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,10,2026-12-03 17:27:45.946,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,10,2026-12-03 17:27:45.946,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,10,2026-12-03 17:27:45.946,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,10,2026-12-03 17:27:45.947,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,11,2026-12-03 17:27:45.947,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,11,2026-12-03 17:27:45.947,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,11,2026-12-03 17:27:45.947,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,11,2026-12-03 17:27:45.947,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,11,2026-12-03 17:27:45.948,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,11,2026-12-03 17:27:45.948,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,12,2026-12-03 17:27:45.948,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,12,2026-12-03 17:27:45.948,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,12,2026-12-03 17:27:45.948,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,12,2026-12-03 17:27:45.948,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,12,2026-12-03 17:27:45.948,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,12,2026-12-03 17:27:45.948,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,13,2026-12-03 17:27:45.950,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,13,2026-12-03 17:27:45.950,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,13,2026-12-03 17:27:45.950,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,13,2026-12-03 17:27:45.950,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,13,2026-12-03 17:27:45.950,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,13,2026-12-03 17:27:45.951,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,14,2026-12-03 17:27:45.951,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,14,2026-12-03 17:27:45.951,MomentumTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,14,2026-12-03 17:27:45.951,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,14,2026-12-03 17:27:45.951,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,14,2026-12-03 17:27:45.952,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,14,2026-12-03 17:27:45.952,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,15,2026-12-03 17:27:45.953,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 156.67 > long SMA 153.29, momentum +6.20%, sentiment +0.00 (stop-loss placed at 154.60)"
+exp2-without-mm,15,2026-12-03 17:27:45.953,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,15,2026-12-03 17:27:45.954,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,15,2026-12-03 17:27:45.954,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 156.67 > long SMA 153.29, momentum +6.20%, sentiment +0.00 (stop-loss placed at 154.60)"
+exp2-without-mm,15,2026-12-03 17:27:45.955,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,16,2026-12-03 17:27:45.955,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 158.02 > long SMA 153.85, momentum +5.04%, sentiment +0.00 (stop-loss placed at 155.33)"
+exp2-without-mm,15,2026-12-03 17:27:45.955,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,16,2026-12-03 17:27:45.955,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,16,2026-12-03 17:27:45.956,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,16,2026-12-03 17:27:45.957,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 158.02 > long SMA 153.85, momentum +5.04%, sentiment +0.00 (stop-loss placed at 155.33)"
+exp2-without-mm,17,2026-12-03 17:27:45.957,MomentumTrader,BUY,17,0.77,"uptrend: short SMA 158.31 > long SMA 154.29, momentum +2.20%, sentiment +0.00 (stop-loss placed at 151.79)"
+exp2-without-mm,16,2026-12-03 17:27:45.957,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,17,2026-12-03 17:27:45.958,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,16,2026-12-03 17:27:45.958,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,17,2026-12-03 17:27:45.958,HFTrader,BUY,5,0.60,"short-term dip: price -2.18 below 3-period mean by 1.11 sigma (sentiment +0.00 → adjusted 1.11 sigma), scalping the bounce"
+exp2-without-mm,17,2026-12-03 17:27:45.959,MomentumTrader,BUY,17,0.77,"uptrend: short SMA 158.31 > long SMA 154.29, momentum +2.20%, sentiment +0.00 (stop-loss placed at 151.79)"
+exp2-without-mm,17,2026-12-03 17:27:45.959,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,18,2026-12-03 17:27:45.960,MomentumTrader,BUY,17,0.75,"uptrend: short SMA 157.56 > long SMA 154.50, momentum +2.05%, sentiment +0.00 (stop-loss placed at 149.53)"
+exp2-without-mm,18,2026-12-03 17:27:45.960,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,17,2026-12-03 17:27:45.960,HFTrader,BUY,5,0.60,"short-term dip: price -2.18 below 3-period mean by 1.11 sigma (sentiment +0.00 → adjusted 1.11 sigma), scalping the bounce"
+exp2-without-mm,18,2026-12-03 17:27:45.961,HFTrader,BUY,5,0.60,"short-term dip: price -2.77 below 3-period mean by 1.41 sigma (sentiment +0.00 → adjusted 1.41 sigma), scalping the bounce"
+exp2-without-mm,18,2026-12-03 17:27:45.961,MomentumTrader,BUY,17,0.75,"uptrend: short SMA 157.56 > long SMA 154.50, momentum +2.05%, sentiment +0.00 (stop-loss placed at 149.53)"
+exp2-without-mm,18,2026-12-03 17:27:45.962,ValueTrader,HOLD,0,0.00,collecting price history
+exp2-without-mm,19,2026-12-03 17:27:45.962,MomentumTrader,BUY,17,0.73,"uptrend: short SMA 156.95 > long SMA 154.76, momentum +1.80%, sentiment +0.00 (stop-loss placed at 149.95)"
+exp2-without-mm,19,2026-12-03 17:27:45.962,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.56%, sentiment-adjusted +0.56%)"
+exp2-without-mm,19,2026-12-03 17:27:45.963,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,18,2026-12-03 17:27:45.963,HFTrader,BUY,5,0.60,"short-term dip: price -2.77 below 3-period mean by 1.41 sigma (sentiment +0.00 → adjusted 1.41 sigma), scalping the bounce"
+exp2-without-mm,20,2026-12-03 17:27:45.963,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,20,2026-12-03 17:27:45.963,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.12%, sentiment-adjusted +0.12%)"
+exp2-without-mm,20,2026-12-03 17:27:45.964,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,19,2026-12-03 17:27:45.964,MomentumTrader,BUY,17,0.73,"uptrend: short SMA 156.95 > long SMA 154.76, momentum +1.80%, sentiment +0.00 (stop-loss placed at 149.95)"
+exp2-without-mm,19,2026-12-03 17:27:45.965,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.56%, sentiment-adjusted +0.56%)"
+exp2-without-mm,21,2026-12-03 17:27:45.965,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 154.50 < long SMA 155.07, sentiment +0.00 (protective stop cancelled)"
+exp2-without-mm,19,2026-12-03 17:27:45.965,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,21,2026-12-03 17:27:45.965,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.56%, sentiment-adjusted -0.56%)"
+exp2-without-mm,20,2026-12-03 17:27:45.965,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,21,2026-12-03 17:27:45.965,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,20,2026-12-03 17:27:45.966,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.12%, sentiment-adjusted +0.12%)"
+exp2-without-mm,20,2026-12-03 17:27:45.966,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,32,2026-12-03 17:27:45.967,MomentumTrader,BUY,17,0.73,"uptrend: short SMA 150.78 > long SMA 150.48, momentum +1.84%, sentiment +0.00 (stop-loss placed at 149.97)"
+exp2-without-mm,21,2026-12-03 17:27:45.967,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 154.50 < long SMA 155.07, sentiment +0.00 (protective stop cancelled)"
+exp2-without-mm,32,2026-12-03 17:27:45.967,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.43%, sentiment-adjusted +1.43%)"
+exp2-without-mm,21,2026-12-03 17:27:45.968,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.56%, sentiment-adjusted -0.56%)"
+exp2-without-mm,21,2026-12-03 17:27:45.968,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,32,2026-12-03 17:27:45.968,HFTrader,SELL,5,0.60,"short-term spike: price 2.50 above 3-period mean by 1.19 sigma (sentiment +0.00 → adjusted 1.19 sigma), taking profit"
+exp2-without-mm,32,2026-12-03 17:27:45.970,MomentumTrader,BUY,17,0.73,"uptrend: short SMA 150.78 > long SMA 150.48, momentum +1.84%, sentiment +0.00 (stop-loss placed at 149.97)"
+exp2-without-mm,32,2026-12-03 17:27:45.970,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.43%, sentiment-adjusted +1.43%)"
+exp2-without-mm,33,2026-12-03 17:27:45.970,MomentumTrader,BUY,17,0.76,"uptrend: short SMA 152.05 > long SMA 150.48, momentum +2.07%, sentiment +0.00 (stop-loss placed at 149.63)"
+exp2-without-mm,33,2026-12-03 17:27:45.970,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.32%, sentiment-adjusted +1.32%)"
+exp2-without-mm,33,2026-12-03 17:27:45.971,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,32,2026-12-03 17:27:45.971,HFTrader,SELL,5,0.60,"short-term spike: price 2.50 above 3-period mean by 1.19 sigma (sentiment +0.00 → adjusted 1.19 sigma), taking profit"
+exp2-without-mm,34,2026-12-03 17:27:45.972,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 153.63 > long SMA 150.68, momentum +7.12%, sentiment +0.00 (stop-loss placed at 152.84)"
+exp2-without-mm,33,2026-12-03 17:27:45.972,MomentumTrader,BUY,17,0.76,"uptrend: short SMA 152.05 > long SMA 150.48, momentum +2.07%, sentiment +0.00 (stop-loss placed at 149.63)"
+exp2-without-mm,34,2026-12-03 17:27:45.972,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,33,2026-12-03 17:27:45.973,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.32%, sentiment-adjusted +1.32%)"
+exp2-without-mm,33,2026-12-03 17:27:45.973,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,34,2026-12-03 17:27:45.973,HFTrader,SELL,3,0.60,"short-term spike: price 2.09 above 3-period mean by 1.23 sigma (sentiment +0.00 → adjusted 1.23 sigma), taking profit"
+exp2-without-mm,34,2026-12-03 17:27:45.974,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 153.63 > long SMA 150.68, momentum +7.12%, sentiment +0.00 (stop-loss placed at 152.84)"
+exp2-without-mm,35,2026-12-03 17:27:45.975,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 154.68 > long SMA 150.78, momentum +7.73%, sentiment +0.00 (stop-loss placed at 150.96)"
+exp2-without-mm,34,2026-12-03 17:27:45.975,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,35,2026-12-03 17:27:45.975,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,34,2026-12-03 17:27:45.975,HFTrader,SELL,3,0.60,"short-term spike: price 2.09 above 3-period mean by 1.23 sigma (sentiment +0.00 → adjusted 1.23 sigma), taking profit"
+exp2-without-mm,35,2026-12-03 17:27:45.975,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,35,2026-12-03 17:27:45.977,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 154.68 > long SMA 150.78, momentum +7.73%, sentiment +0.00 (stop-loss placed at 150.96)"
+exp2-without-mm,36,2026-12-03 17:27:45.977,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 156.03 > long SMA 151.11, momentum +8.65%, sentiment +0.00 (stop-loss placed at 153.32)"
+exp2-without-mm,36,2026-12-03 17:27:45.977,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,35,2026-12-03 17:27:45.977,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,36,2026-12-03 17:27:45.977,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,35,2026-12-03 17:27:45.978,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,37,2026-12-03 17:27:45.978,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 156.74 > long SMA 151.53, momentum +7.42%, sentiment +0.00 (stop-loss placed at 153.42)"
+exp2-without-mm,36,2026-12-03 17:27:45.978,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 156.03 > long SMA 151.11, momentum +8.65%, sentiment +0.00 (stop-loss placed at 153.32)"
+exp2-without-mm,37,2026-12-03 17:27:45.979,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,36,2026-12-03 17:27:45.979,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,37,2026-12-03 17:27:45.979,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,36,2026-12-03 17:27:45.979,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,37,2026-12-03 17:27:45.980,MomentumTrader,BUY,19,0.90,"uptrend: short SMA 156.74 > long SMA 151.53, momentum +7.42%, sentiment +0.00 (stop-loss placed at 153.42)"
+exp2-without-mm,38,2026-12-03 17:27:45.980,MomentumTrader,BUY,14,0.71,"uptrend: short SMA 156.16 > long SMA 151.55, momentum +2.32%, sentiment -0.46 (stop-loss placed at 146.81)"
+exp2-without-mm,37,2026-12-03 17:27:45.980,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,38,2026-12-03 17:27:45.981,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.36%, sentiment-adjusted +0.10%)"
+exp2-without-mm,37,2026-12-03 17:27:45.981,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,38,2026-12-03 17:27:45.981,HFTrader,BUY,5,0.60,"short-term dip: price -4.51 below 3-period mean by 1.59 sigma (sentiment -0.46 → adjusted 1.36 sigma), scalping the bounce"
+exp2-without-mm,38,2026-12-03 17:27:45.982,MomentumTrader,BUY,14,0.71,"uptrend: short SMA 156.16 > long SMA 151.55, momentum +2.32%, sentiment -0.46 (stop-loss placed at 146.81)"
+exp2-without-mm,39,2026-12-03 17:27:45.982,MomentumTrader,BUY,13,0.54,"uptrend: short SMA 154.71 > long SMA 151.76, momentum +0.47%, sentiment -0.41 (stop-loss placed at 145.85)"
+exp2-without-mm,38,2026-12-03 17:27:45.982,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.36%, sentiment-adjusted +0.10%)"
+exp2-without-mm,39,2026-12-03 17:27:45.983,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.88%, sentiment-adjusted -0.46%)"
+exp2-without-mm,39,2026-12-03 17:27:45.983,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,38,2026-12-03 17:27:45.983,HFTrader,BUY,5,0.60,"short-term dip: price -4.51 below 3-period mean by 1.59 sigma (sentiment -0.46 → adjusted 1.36 sigma), scalping the bounce"
+exp2-without-mm,40,2026-12-03 17:27:45.984,MomentumTrader,BUY,14,0.58,"uptrend: short SMA 153.91 > long SMA 152.24, momentum +0.83%, sentiment -0.37 (stop-loss placed at 147.08)"
+exp2-without-mm,39,2026-12-03 17:27:45.984,MomentumTrader,BUY,13,0.54,"uptrend: short SMA 154.71 > long SMA 151.76, momentum +0.47%, sentiment -0.41 (stop-loss placed at 145.85)"
+exp2-without-mm,40,2026-12-03 17:27:45.985,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.04%, sentiment-adjusted +0.42%)"
+exp2-without-mm,39,2026-12-03 17:27:45.985,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.88%, sentiment-adjusted -0.46%)"
+exp2-without-mm,40,2026-12-03 17:27:45.985,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,39,2026-12-03 17:27:45.985,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,41,2026-12-03 17:27:45.986,MomentumTrader,SELL,10,0.50,"downtrend: short SMA 152.55 < long SMA 152.63, sentiment -0.34 (protective stop cancelled)"
+exp2-without-mm,40,2026-12-03 17:27:45.987,MomentumTrader,BUY,14,0.58,"uptrend: short SMA 153.91 > long SMA 152.24, momentum +0.83%, sentiment -0.37 (stop-loss placed at 147.08)"
+exp2-without-mm,41,2026-12-03 17:27:45.987,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.16%, sentiment-adjusted +0.18%)"
+exp2-without-mm,40,2026-12-03 17:27:45.987,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.04%, sentiment-adjusted +0.42%)"
+exp2-without-mm,41,2026-12-03 17:27:45.987,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,40,2026-12-03 17:27:45.987,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,42,2026-12-03 17:27:45.988,MomentumTrader,SELL,10,0.50,"downtrend: short SMA 151.43 < long SMA 152.98, sentiment -0.30 (protective stop cancelled)"
+exp2-without-mm,41,2026-12-03 17:27:45.988,MomentumTrader,SELL,10,0.50,"downtrend: short SMA 152.55 < long SMA 152.63, sentiment -0.34 (protective stop cancelled)"
+exp2-without-mm,42,2026-12-03 17:27:45.988,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.71%, sentiment-adjusted +1.02%)"
+exp2-without-mm,41,2026-12-03 17:27:45.988,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.16%, sentiment-adjusted +0.18%)"
+exp2-without-mm,42,2026-12-03 17:27:45.989,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,41,2026-12-03 17:27:45.989,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,43,2026-12-03 17:27:45.989,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 151.78 < long SMA 153.33, sentiment -0.27 (protective stop cancelled)"
+exp2-without-mm,42,2026-12-03 17:27:45.990,MomentumTrader,SELL,10,0.50,"downtrend: short SMA 151.43 < long SMA 152.98, sentiment -0.30 (protective stop cancelled)"
+exp2-without-mm,43,2026-12-03 17:27:45.990,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.97%, sentiment-adjusted +1.24%)"
+exp2-without-mm,42,2026-12-03 17:27:45.990,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.71%, sentiment-adjusted +1.02%)"
+exp2-without-mm,43,2026-12-03 17:27:45.990,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,42,2026-12-03 17:27:45.991,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,44,2026-12-03 17:27:45.991,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 152.27 < long SMA 153.54, sentiment -0.24 (protective stop cancelled)"
+exp2-without-mm,44,2026-12-03 17:27:45.991,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.61%, sentiment-adjusted +0.86%)"
+exp2-without-mm,44,2026-12-03 17:27:45.992,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,45,2026-12-03 17:27:45.992,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 152.49 < long SMA 153.70, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,45,2026-12-03 17:27:45.992,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.29%, sentiment-adjusted +0.51%)"
+exp2-without-mm,43,2026-12-03 17:27:45.993,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 151.78 < long SMA 153.33, sentiment -0.27 (protective stop cancelled)"
+exp2-without-mm,45,2026-12-03 17:27:45.993,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,43,2026-12-03 17:27:45.993,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.97%, sentiment-adjusted +1.24%)"
+exp2-without-mm,43,2026-12-03 17:27:45.993,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,46,2026-12-03 17:27:45.994,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 152.85 < long SMA 153.81, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,44,2026-12-03 17:27:45.994,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 152.27 < long SMA 153.54, sentiment -0.24 (protective stop cancelled)"
+exp2-without-mm,46,2026-12-03 17:27:45.994,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.23%, sentiment-adjusted +0.43%)"
+exp2-without-mm,44,2026-12-03 17:27:45.995,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.61%, sentiment-adjusted +0.86%)"
+exp2-without-mm,46,2026-12-03 17:27:45.995,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,44,2026-12-03 17:27:45.995,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,47,2026-12-03 17:27:45.996,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 152.39 < long SMA 153.52, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,45,2026-12-03 17:27:45.996,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 152.49 < long SMA 153.70, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,45,2026-12-03 17:27:45.996,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.29%, sentiment-adjusted +0.51%)"
+exp2-without-mm,47,2026-12-03 17:27:45.996,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.68%, sentiment-adjusted -1.50%)"
+exp2-without-mm,47,2026-12-03 17:27:45.997,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,45,2026-12-03 17:27:45.997,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,48,2026-12-03 17:27:45.997,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 151.99 < long SMA 153.31, sentiment -0.16 (protective stop cancelled)"
+exp2-without-mm,46,2026-12-03 17:27:45.998,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 152.85 < long SMA 153.81, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,48,2026-12-03 17:27:45.998,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.25%, sentiment-adjusted -1.09%)"
+exp2-without-mm,46,2026-12-03 17:27:45.998,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.23%, sentiment-adjusted +0.43%)"
+exp2-without-mm,48,2026-12-03 17:27:45.998,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,46,2026-12-03 17:27:45.998,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,49,2026-12-03 17:27:45.999,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 151.58 < long SMA 152.85, sentiment -0.14 (protective stop cancelled)"
+exp2-without-mm,47,2026-12-03 17:27:45.999,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 152.39 < long SMA 153.52, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,49,2026-12-03 17:27:45.999,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.50%, sentiment-adjusted -1.35%)"
+exp2-without-mm,47,2026-12-03 17:27:45.999,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.68%, sentiment-adjusted -1.50%)"
+exp2-without-mm,49,2026-12-03 17:27:46.000,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,47,2026-12-03 17:27:46.000,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,48,2026-12-03 17:27:46.000,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 151.99 < long SMA 153.31, sentiment -0.16 (protective stop cancelled)"
+exp2-without-mm,48,2026-12-03 17:27:46.001,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.25%, sentiment-adjusted -1.09%)"
+exp2-without-mm,48,2026-12-03 17:27:46.001,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,49,2026-12-03 17:27:46.001,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 151.58 < long SMA 152.85, sentiment -0.14 (protective stop cancelled)"
+exp2-without-mm,49,2026-12-03 17:27:46.002,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.50%, sentiment-adjusted -1.35%)"
+exp2-without-mm,49,2026-12-03 17:27:46.002,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,60,2026-12-03 17:27:46.004,MomentumTrader,BUY,17,0.87,"uptrend: short SMA 147.42 > long SMA 145.90, momentum +6.22%, sentiment -0.22 (stop-loss placed at 144.64)"
+exp2-without-mm,60,2026-12-03 17:27:46.004,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.06%, sentiment-adjusted +1.28%)"
+exp2-without-mm,60,2026-12-03 17:27:46.005,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,61,2026-12-03 17:27:46.005,MomentumTrader,BUY,17,0.87,"uptrend: short SMA 148.48 > long SMA 145.70, momentum +9.02%, sentiment -0.20 (stop-loss placed at 145.58)"
+exp2-without-mm,61,2026-12-03 17:27:46.006,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.75%, sentiment-adjusted +1.95%)"
+exp2-without-mm,61,2026-12-03 17:27:46.006,HFTrader,SELL,5,0.60,"short-term spike: price 0.85 above 3-period mean by 1.08 sigma (sentiment -0.20 → adjusted 1.18 sigma), taking profit"
+exp2-without-mm,60,2026-12-03 17:27:46.007,MomentumTrader,BUY,17,0.87,"uptrend: short SMA 147.42 > long SMA 145.90, momentum +6.22%, sentiment -0.22 (stop-loss placed at 144.64)"
+exp2-without-mm,60,2026-12-03 17:27:46.007,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.06%, sentiment-adjusted +1.28%)"
+exp2-without-mm,60,2026-12-03 17:27:46.007,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,61,2026-12-03 17:27:46.008,MomentumTrader,BUY,17,0.87,"uptrend: short SMA 148.48 > long SMA 145.70, momentum +9.02%, sentiment -0.20 (stop-loss placed at 145.58)"
+exp2-without-mm,61,2026-12-03 17:27:46.009,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.75%, sentiment-adjusted +1.95%)"
+exp2-without-mm,62,2026-12-03 17:27:46.009,MomentumTrader,BUY,17,0.87,"uptrend: short SMA 149.29 > long SMA 145.78, momentum +8.50%, sentiment -0.18 (stop-loss placed at 146.83)"
+exp2-without-mm,62,2026-12-03 17:27:46.009,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,61,2026-12-03 17:27:46.010,HFTrader,SELL,5,0.60,"short-term spike: price 0.85 above 3-period mean by 1.08 sigma (sentiment -0.20 → adjusted 1.18 sigma), taking profit"
+exp2-without-mm,62,2026-12-03 17:27:46.010,HFTrader,SELL,4,0.60,"short-term spike: price 1.18 above 3-period mean by 1.58 sigma (sentiment -0.18 → adjusted 1.67 sigma), taking profit"
+exp2-without-mm,62,2026-12-03 17:27:46.011,MomentumTrader,BUY,17,0.87,"uptrend: short SMA 149.29 > long SMA 145.78, momentum +8.50%, sentiment -0.18 (stop-loss placed at 146.83)"
+exp2-without-mm,62,2026-12-03 17:27:46.011,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,63,2026-12-03 17:27:46.011,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 150.76 > long SMA 146.02, momentum +9.21%, sentiment -0.16 (stop-loss placed at 150.08)"
+exp2-without-mm,63,2026-12-03 17:27:46.011,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,62,2026-12-03 17:27:46.012,HFTrader,SELL,4,0.60,"short-term spike: price 1.18 above 3-period mean by 1.58 sigma (sentiment -0.18 → adjusted 1.67 sigma), taking profit"
+exp2-without-mm,63,2026-12-03 17:27:46.012,HFTrader,SELL,1,0.60,"short-term spike: price 2.66 above 3-period mean by 2.82 sigma (sentiment -0.16 → adjusted 2.90 sigma), taking profit"
+exp2-without-mm,63,2026-12-03 17:27:46.013,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 150.76 > long SMA 146.02, momentum +9.21%, sentiment -0.16 (stop-loss placed at 150.08)"
+exp2-without-mm,64,2026-12-03 17:27:46.013,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 152.26 > long SMA 146.37, momentum +8.91%, sentiment -0.14 (stop-loss placed at 151.32)"
+exp2-without-mm,63,2026-12-03 17:27:46.013,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,64,2026-12-03 17:27:46.014,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,64,2026-12-03 17:27:46.014,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,63,2026-12-03 17:27:46.014,HFTrader,SELL,1,0.60,"short-term spike: price 2.66 above 3-period mean by 2.82 sigma (sentiment -0.16 → adjusted 2.90 sigma), taking profit"
+exp2-without-mm,65,2026-12-03 17:27:46.015,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 153.81 > long SMA 147.47, momentum +9.05%, sentiment -0.13 (stop-loss placed at 152.15)"
+exp2-without-mm,64,2026-12-03 17:27:46.015,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 152.26 > long SMA 146.37, momentum +8.91%, sentiment -0.14 (stop-loss placed at 151.32)"
+exp2-without-mm,65,2026-12-03 17:27:46.015,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,64,2026-12-03 17:27:46.015,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,65,2026-12-03 17:27:46.015,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,64,2026-12-03 17:27:46.016,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,66,2026-12-03 17:27:46.017,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 154.55 > long SMA 148.54, momentum +6.24%, sentiment -0.12 (stop-loss placed at 149.18)"
+exp2-without-mm,65,2026-12-03 17:27:46.017,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 153.81 > long SMA 147.47, momentum +9.05%, sentiment -0.13 (stop-loss placed at 152.15)"
+exp2-without-mm,66,2026-12-03 17:27:46.017,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,65,2026-12-03 17:27:46.017,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,66,2026-12-03 17:27:46.018,HFTrader,BUY,5,0.60,"short-term dip: price -1.76 below 3-period mean by 1.08 sigma (sentiment -0.12 → adjusted 1.02 sigma), scalping the bounce"
+exp2-without-mm,65,2026-12-03 17:27:46.018,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,67,2026-12-03 17:27:46.018,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 155.31 > long SMA 149.59, momentum +5.33%, sentiment -0.11 (stop-loss placed at 150.51)"
+exp2-without-mm,66,2026-12-03 17:27:46.018,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 154.55 > long SMA 148.54, momentum +6.24%, sentiment -0.12 (stop-loss placed at 149.18)"
+exp2-without-mm,67,2026-12-03 17:27:46.018,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,66,2026-12-03 17:27:46.018,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,67,2026-12-03 17:27:46.020,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,66,2026-12-03 17:27:46.021,HFTrader,BUY,5,0.60,"short-term dip: price -1.76 below 3-period mean by 1.08 sigma (sentiment -0.12 → adjusted 1.02 sigma), scalping the bounce"
+exp2-without-mm,68,2026-12-03 17:27:46.021,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 155.34 > long SMA 150.47, momentum +5.07%, sentiment -0.09 (stop-loss placed at 150.22)"
+exp2-without-mm,68,2026-12-03 17:27:46.022,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,68,2026-12-03 17:27:46.022,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,67,2026-12-03 17:27:46.022,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 155.31 > long SMA 149.59, momentum +5.33%, sentiment -0.11 (stop-loss placed at 150.51)"
+exp2-without-mm,67,2026-12-03 17:27:46.022,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,67,2026-12-03 17:27:46.023,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,69,2026-12-03 17:27:46.023,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 155.08 > long SMA 151.23, momentum +4.17%, sentiment -0.09 (stop-loss placed at 150.06)"
+exp2-without-mm,69,2026-12-03 17:27:46.023,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,69,2026-12-03 17:27:46.024,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,68,2026-12-03 17:27:46.024,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 155.34 > long SMA 150.47, momentum +5.07%, sentiment -0.09 (stop-loss placed at 150.22)"
+exp2-without-mm,68,2026-12-03 17:27:46.024,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,68,2026-12-03 17:27:46.025,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,70,2026-12-03 17:27:46.025,MomentumTrader,BUY,18,0.85,"uptrend: short SMA 154.45 > long SMA 151.89, momentum +3.11%, sentiment -0.08 (stop-loss placed at 149.14)"
+exp2-without-mm,70,2026-12-03 17:27:46.025,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,70,2026-12-03 17:27:46.025,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,69,2026-12-03 17:27:46.026,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 155.08 > long SMA 151.23, momentum +4.17%, sentiment -0.09 (stop-loss placed at 150.06)"
+exp2-without-mm,69,2026-12-03 17:27:46.026,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,69,2026-12-03 17:27:46.026,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,71,2026-12-03 17:27:46.027,MomentumTrader,BUY,16,0.72,"uptrend: short SMA 154.24 > long SMA 152.42, momentum +1.77%, sentiment -0.07 (stop-loss placed at 148.16)"
+exp2-without-mm,71,2026-12-03 17:27:46.027,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.85%, sentiment-adjusted +1.92%)"
+exp2-without-mm,70,2026-12-03 17:27:46.027,MomentumTrader,BUY,18,0.85,"uptrend: short SMA 154.45 > long SMA 151.89, momentum +3.11%, sentiment -0.08 (stop-loss placed at 149.14)"
+exp2-without-mm,71,2026-12-03 17:27:46.027,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,70,2026-12-03 17:27:46.028,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,70,2026-12-03 17:27:46.028,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,72,2026-12-03 17:27:46.029,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 154.58 > long SMA 153.06, momentum +3.60%, sentiment -0.06 (stop-loss placed at 152.12)"
+exp2-without-mm,72,2026-12-03 17:27:46.029,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,71,2026-12-03 17:27:46.029,MomentumTrader,BUY,16,0.72,"uptrend: short SMA 154.24 > long SMA 152.42, momentum +1.77%, sentiment -0.07 (stop-loss placed at 148.16)"
+exp2-without-mm,71,2026-12-03 17:27:46.030,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.85%, sentiment-adjusted +1.92%)"
+exp2-without-mm,72,2026-12-03 17:27:46.030,HFTrader,SELL,2,0.60,"short-term spike: price 2.38 above 3-period mean by 1.18 sigma (sentiment -0.06 → adjusted 1.21 sigma), taking profit"
+exp2-without-mm,71,2026-12-03 17:27:46.030,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,73,2026-12-03 17:27:46.030,MomentumTrader,BUY,16,0.72,"uptrend: short SMA 155.10 > long SMA 153.73, momentum +1.80%, sentiment -0.06 (stop-loss placed at 152.78)"
+exp2-without-mm,72,2026-12-03 17:27:46.031,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 154.58 > long SMA 153.06, momentum +3.60%, sentiment -0.06 (stop-loss placed at 152.12)"
+exp2-without-mm,73,2026-12-03 17:27:46.031,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,72,2026-12-03 17:27:46.031,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,73,2026-12-03 17:27:46.031,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,72,2026-12-03 17:27:46.032,HFTrader,SELL,2,0.60,"short-term spike: price 2.38 above 3-period mean by 1.18 sigma (sentiment -0.06 → adjusted 1.21 sigma), taking profit"
+exp2-without-mm,74,2026-12-03 17:27:46.032,MomentumTrader,BUY,17,0.73,"uptrend: short SMA 155.94 > long SMA 154.42, momentum +1.85%, sentiment -0.05 (stop-loss placed at 154.12)"
+exp2-without-mm,73,2026-12-03 17:27:46.033,MomentumTrader,BUY,16,0.72,"uptrend: short SMA 155.10 > long SMA 153.73, momentum +1.80%, sentiment -0.06 (stop-loss placed at 152.78)"
+exp2-without-mm,74,2026-12-03 17:27:46.033,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,73,2026-12-03 17:27:46.033,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,74,2026-12-03 17:27:46.033,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,73,2026-12-03 17:27:46.034,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,75,2026-12-03 17:27:46.034,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,75,2026-12-03 17:27:46.034,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.46%, sentiment-adjusted +1.50%)"
+exp2-without-mm,75,2026-12-03 17:27:46.035,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,74,2026-12-03 17:27:46.035,MomentumTrader,BUY,17,0.73,"uptrend: short SMA 155.94 > long SMA 154.42, momentum +1.85%, sentiment -0.05 (stop-loss placed at 154.12)"
+exp2-without-mm,74,2026-12-03 17:27:46.036,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,74,2026-12-03 17:27:46.036,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,76,2026-12-03 17:27:46.036,MomentumTrader,BUY,16,0.65,"uptrend: short SMA 156.76 > long SMA 155.18, momentum +1.01%, sentiment -0.04 (stop-loss placed at 150.69)"
+exp2-without-mm,76,2026-12-03 17:27:46.036,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.20%, sentiment-adjusted +1.24%)"
+exp2-without-mm,75,2026-12-03 17:27:46.036,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,76,2026-12-03 17:27:46.037,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,75,2026-12-03 17:27:46.037,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.46%, sentiment-adjusted +1.50%)"
+exp2-without-mm,75,2026-12-03 17:27:46.037,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,77,2026-12-03 17:27:46.038,MomentumTrader,BUY,15,0.58,"uptrend: short SMA 156.52 > long SMA 155.47, momentum +0.32%, sentiment -0.04 (stop-loss placed at 150.98)"
+exp2-without-mm,77,2026-12-03 17:27:46.038,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.12%, sentiment-adjusted +1.16%)"
+exp2-without-mm,76,2026-12-03 17:27:46.038,MomentumTrader,BUY,16,0.65,"uptrend: short SMA 156.76 > long SMA 155.18, momentum +1.01%, sentiment -0.04 (stop-loss placed at 150.69)"
+exp2-without-mm,77,2026-12-03 17:27:46.038,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,76,2026-12-03 17:27:46.038,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.20%, sentiment-adjusted +1.24%)"
+exp2-without-mm,78,2026-12-03 17:27:46.038,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,76,2026-12-03 17:27:46.038,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,78,2026-12-03 17:27:46.040,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.12%, sentiment-adjusted -0.08%)"
+exp2-without-mm,78,2026-12-03 17:27:46.040,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,77,2026-12-03 17:27:46.040,MomentumTrader,BUY,15,0.58,"uptrend: short SMA 156.52 > long SMA 155.47, momentum +0.32%, sentiment -0.04 (stop-loss placed at 150.98)"
+exp2-without-mm,79,2026-12-03 17:27:46.041,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 155.04 < long SMA 155.35, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,77,2026-12-03 17:27:46.041,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.12%, sentiment-adjusted +1.16%)"
+exp2-without-mm,79,2026-12-03 17:27:46.041,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.22%, sentiment-adjusted +0.25%)"
+exp2-without-mm,77,2026-12-03 17:27:46.041,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,79,2026-12-03 17:27:46.042,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,78,2026-12-03 17:27:46.042,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,78,2026-12-03 17:27:46.042,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.12%, sentiment-adjusted -0.08%)"
+exp2-without-mm,78,2026-12-03 17:27:46.042,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,80,2026-12-03 17:27:46.042,MomentumTrader,BUY,17,0.79,"uptrend: short SMA 155.49 > long SMA 155.39, momentum +2.39%, sentiment -0.03 (stop-loss placed at 152.71)"
+exp2-without-mm,80,2026-12-03 17:27:46.043,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.57%, sentiment-adjusted +1.60%)"
+exp2-without-mm,79,2026-12-03 17:27:46.043,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 155.04 < long SMA 155.35, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,80,2026-12-03 17:27:46.043,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,79,2026-12-03 17:27:46.043,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.22%, sentiment-adjusted +0.25%)"
+exp2-without-mm,79,2026-12-03 17:27:46.043,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,81,2026-12-03 17:27:46.044,MomentumTrader,BUY,18,0.90,"uptrend: short SMA 156.18 > long SMA 155.73, momentum +3.97%, sentiment -0.02 (stop-loss placed at 154.05)"
+exp2-without-mm,81,2026-12-03 17:27:46.045,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,80,2026-12-03 17:27:46.045,MomentumTrader,BUY,17,0.79,"uptrend: short SMA 155.49 > long SMA 155.39, momentum +2.39%, sentiment -0.03 (stop-loss placed at 152.71)"
+exp2-without-mm,81,2026-12-03 17:27:46.045,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,80,2026-12-03 17:27:46.045,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.57%, sentiment-adjusted +1.60%)"
+exp2-without-mm,80,2026-12-03 17:27:46.045,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,82,2026-12-03 17:27:46.046,MomentumTrader,BUY,16,0.64,"uptrend: short SMA 156.72 > long SMA 155.94, momentum +0.98%, sentiment -0.02 (stop-loss placed at 153.60)"
+exp2-without-mm,81,2026-12-03 17:27:46.046,MomentumTrader,BUY,18,0.90,"uptrend: short SMA 156.18 > long SMA 155.73, momentum +3.97%, sentiment -0.02 (stop-loss placed at 154.05)"
+exp2-without-mm,82,2026-12-03 17:27:46.047,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.65%, sentiment-adjusted +1.67%)"
+exp2-without-mm,81,2026-12-03 17:27:46.047,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,82,2026-12-03 17:27:46.047,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,81,2026-12-03 17:27:46.047,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,83,2026-12-03 17:27:46.048,MomentumTrader,BUY,17,0.78,"uptrend: short SMA 158.14 > long SMA 156.36, momentum +2.32%, sentiment -0.02 (stop-loss placed at 156.33)"
+exp2-without-mm,82,2026-12-03 17:27:46.048,MomentumTrader,BUY,16,0.64,"uptrend: short SMA 156.72 > long SMA 155.94, momentum +0.98%, sentiment -0.02 (stop-loss placed at 153.60)"
+exp2-without-mm,83,2026-12-03 17:27:46.048,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,82,2026-12-03 17:27:46.048,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.65%, sentiment-adjusted +1.67%)"
+exp2-without-mm,83,2026-12-03 17:27:46.050,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,82,2026-12-03 17:27:46.050,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,83,2026-12-03 17:27:46.051,MomentumTrader,BUY,17,0.78,"uptrend: short SMA 158.14 > long SMA 156.36, momentum +2.32%, sentiment -0.02 (stop-loss placed at 156.33)"
+exp2-without-mm,84,2026-12-03 17:27:46.051,MomentumTrader,BUY,18,0.83,"uptrend: short SMA 159.82 > long SMA 156.94, momentum +2.81%, sentiment -0.02 (stop-loss placed at 158.46)"
+exp2-without-mm,83,2026-12-03 17:27:46.051,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,83,2026-12-03 17:27:46.052,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,84,2026-12-03 17:27:46.051,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,84,2026-12-03 17:27:46.052,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,84,2026-12-03 17:27:46.053,MomentumTrader,BUY,18,0.83,"uptrend: short SMA 159.82 > long SMA 156.94, momentum +2.81%, sentiment -0.02 (stop-loss placed at 158.46)"
+exp2-without-mm,84,2026-12-03 17:27:46.053,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,85,2026-12-03 17:27:46.053,MomentumTrader,BUY,18,0.90,"uptrend: short SMA 161.16 > long SMA 157.63, momentum +5.72%, sentiment -0.02 (stop-loss placed at 159.17)"
+exp2-without-mm,84,2026-12-03 17:27:46.054,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,85,2026-12-03 17:27:46.054,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,85,2026-12-03 17:27:46.054,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,86,2026-12-03 17:27:46.054,MomentumTrader,BUY,18,0.90,"uptrend: short SMA 162.67 > long SMA 158.53, momentum +7.09%, sentiment -0.01 (stop-loss placed at 161.38)"
+exp2-without-mm,85,2026-12-03 17:27:46.055,MomentumTrader,BUY,18,0.90,"uptrend: short SMA 161.16 > long SMA 157.63, momentum +5.72%, sentiment -0.02 (stop-loss placed at 159.17)"
+exp2-without-mm,86,2026-12-03 17:27:46.055,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,85,2026-12-03 17:27:46.055,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,86,2026-12-03 17:27:46.055,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,85,2026-12-03 17:27:46.055,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,86,2026-12-03 17:27:46.056,MomentumTrader,BUY,18,0.90,"uptrend: short SMA 162.67 > long SMA 158.53, momentum +7.09%, sentiment -0.01 (stop-loss placed at 161.38)"
+exp2-without-mm,86,2026-12-03 17:27:46.056,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,86,2026-12-03 17:27:46.056,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,87,2026-12-03 17:27:46.056,MomentumTrader,BUY,15,0.84,"uptrend: short SMA 163.32 > long SMA 158.85, momentum +3.82%, sentiment -0.43 (stop-loss placed at 156.75)"
+exp2-without-mm,87,2026-12-03 17:27:46.057,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,87,2026-12-03 17:27:46.057,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,87,2026-12-03 17:27:46.057,MomentumTrader,BUY,15,0.84,"uptrend: short SMA 163.32 > long SMA 158.85, momentum +3.82%, sentiment -0.43 (stop-loss placed at 156.75)"
+exp2-without-mm,87,2026-12-03 17:27:46.058,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,87,2026-12-03 17:27:46.058,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,88,2026-12-03 17:27:46.058,MomentumTrader,BUY,16,0.84,"uptrend: short SMA 163.71 > long SMA 159.23, momentum +5.86%, sentiment -0.39 (stop-loss placed at 158.22)"
+exp2-without-mm,88,2026-12-03 17:27:46.059,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,88,2026-12-03 17:27:46.059,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,88,2026-12-03 17:27:46.059,MomentumTrader,BUY,16,0.84,"uptrend: short SMA 163.71 > long SMA 159.23, momentum +5.86%, sentiment -0.39 (stop-loss placed at 158.22)"
+exp2-without-mm,88,2026-12-03 17:27:46.059,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,88,2026-12-03 17:27:46.060,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,89,2026-12-03 17:27:46.060,MomentumTrader,BUY,16,0.85,"uptrend: short SMA 163.64 > long SMA 159.50, momentum +5.23%, sentiment -0.35 (stop-loss placed at 158.13)"
+exp2-without-mm,89,2026-12-03 17:27:46.060,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,89,2026-12-03 17:27:46.060,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,89,2026-12-03 17:27:46.061,MomentumTrader,BUY,16,0.85,"uptrend: short SMA 163.64 > long SMA 159.50, momentum +5.23%, sentiment -0.35 (stop-loss placed at 158.13)"
+exp2-without-mm,89,2026-12-03 17:27:46.061,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,89,2026-12-03 17:27:46.061,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,90,2026-12-03 17:27:46.062,MomentumTrader,BUY,16,0.85,"uptrend: short SMA 163.58 > long SMA 160.07, momentum +4.05%, sentiment -0.31 (stop-loss placed at 158.89)"
+exp2-without-mm,90,2026-12-03 17:27:46.062,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,90,2026-12-03 17:27:46.062,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,90,2026-12-03 17:27:46.062,MomentumTrader,BUY,16,0.85,"uptrend: short SMA 163.58 > long SMA 160.07, momentum +4.05%, sentiment -0.31 (stop-loss placed at 158.89)"
+exp2-without-mm,90,2026-12-03 17:27:46.063,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,90,2026-12-03 17:27:46.063,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,91,2026-12-03 17:27:46.064,MomentumTrader,BUY,16,0.78,"uptrend: short SMA 162.94 > long SMA 160.60, momentum +2.76%, sentiment -0.28 (stop-loss placed at 158.29)"
+exp2-without-mm,91,2026-12-03 17:27:46.064,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,91,2026-12-03 17:27:46.064,MomentumTrader,BUY,16,0.78,"uptrend: short SMA 162.94 > long SMA 160.60, momentum +2.76%, sentiment -0.28 (stop-loss placed at 158.29)"
+exp2-without-mm,91,2026-12-03 17:27:46.064,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,91,2026-12-03 17:27:46.064,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,91,2026-12-03 17:27:46.065,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,92,2026-12-03 17:27:46.065,MomentumTrader,BUY,16,0.81,"uptrend: short SMA 163.25 > long SMA 161.09, momentum +3.01%, sentiment -0.25 (stop-loss placed at 158.23)"
+exp2-without-mm,92,2026-12-03 17:27:46.066,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,92,2026-12-03 17:27:46.066,MomentumTrader,BUY,16,0.81,"uptrend: short SMA 163.25 > long SMA 161.09, momentum +3.01%, sentiment -0.25 (stop-loss placed at 158.23)"
+exp2-without-mm,92,2026-12-03 17:27:46.066,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,92,2026-12-03 17:27:46.066,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,93,2026-12-03 17:27:46.066,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,92,2026-12-03 17:27:46.067,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,93,2026-12-03 17:27:46.067,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.30%, sentiment-adjusted +0.52%)"
+exp2-without-mm,93,2026-12-03 17:27:46.067,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,93,2026-12-03 17:27:46.067,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,93,2026-12-03 17:27:46.068,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.30%, sentiment-adjusted +0.52%)"
+exp2-without-mm,94,2026-12-03 17:27:46.068,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,93,2026-12-03 17:27:46.068,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,94,2026-12-03 17:27:46.068,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.04%, sentiment-adjusted +0.16%)"
+exp2-without-mm,94,2026-12-03 17:27:46.068,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,94,2026-12-03 17:27:46.068,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,94,2026-12-03 17:27:46.068,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.04%, sentiment-adjusted +0.16%)"
+exp2-without-mm,94,2026-12-03 17:27:46.068,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,95,2026-12-03 17:27:46.069,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 161.86 < long SMA 162.20, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,95,2026-12-03 17:27:46.069,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.10%, sentiment-adjusted +1.29%)"
+exp2-without-mm,95,2026-12-03 17:27:46.069,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 161.86 < long SMA 162.20, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,95,2026-12-03 17:27:46.069,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,95,2026-12-03 17:27:46.070,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.10%, sentiment-adjusted +1.29%)"
+exp2-without-mm,96,2026-12-03 17:27:46.070,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 162.14 < long SMA 162.58, sentiment -0.17 (protective stop cancelled)"
+exp2-without-mm,95,2026-12-03 17:27:46.070,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,96,2026-12-03 17:27:46.071,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,96,2026-12-03 17:27:46.071,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,96,2026-12-03 17:27:46.071,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 162.14 < long SMA 162.58, sentiment -0.17 (protective stop cancelled)"
+exp2-without-mm,97,2026-12-03 17:27:46.072,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 162.88 < long SMA 163.15, sentiment -0.15 (protective stop cancelled)"
+exp2-without-mm,96,2026-12-03 17:27:46.072,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,97,2026-12-03 17:27:46.072,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,96,2026-12-03 17:27:46.072,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,97,2026-12-03 17:27:46.072,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,97,2026-12-03 17:27:46.072,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 162.88 < long SMA 163.15, sentiment -0.15 (protective stop cancelled)"
+exp2-without-mm,98,2026-12-03 17:27:46.073,MomentumTrader,BUY,16,0.69,"uptrend: short SMA 163.91 > long SMA 163.45, momentum +1.62%, sentiment -0.13 (stop-loss placed at 160.78)"
+exp2-without-mm,97,2026-12-03 17:27:46.073,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,98,2026-12-03 17:27:46.073,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,97,2026-12-03 17:27:46.073,HFTrader,HOLD,0,0.00,spike signal but no position to sell
+exp2-without-mm,98,2026-12-03 17:27:46.073,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,98,2026-12-03 17:27:46.073,MomentumTrader,BUY,16,0.69,"uptrend: short SMA 163.91 > long SMA 163.45, momentum +1.62%, sentiment -0.13 (stop-loss placed at 160.78)"
+exp2-without-mm,99,2026-12-03 17:27:46.074,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,98,2026-12-03 17:27:46.074,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,99,2026-12-03 17:27:46.074,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.92%, sentiment-adjusted -0.80%)"
+exp2-without-mm,98,2026-12-03 17:27:46.074,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,99,2026-12-03 17:27:46.074,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,99,2026-12-03 17:27:46.075,HFTrader,BUY,5,0.60,"short-term dip: price -3.57 below 3-period mean by 1.65 sigma (sentiment -0.12 → adjusted 1.59 sigma), scalping the bounce"
+exp2-without-mm,99,2026-12-03 17:27:46.075,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.92%, sentiment-adjusted -0.80%)"
+exp2-without-mm,100,2026-12-03 17:27:46.075,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 165.82 > long SMA 163.75, momentum +4.41%, sentiment +0.39 (stop-loss placed at 165.89)"
+exp2-without-mm,100,2026-12-03 17:27:46.075,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,99,2026-12-03 17:27:46.076,HFTrader,BUY,5,0.60,"short-term dip: price -3.57 below 3-period mean by 1.65 sigma (sentiment -0.12 → adjusted 1.59 sigma), scalping the bounce"
+exp2-without-mm,100,2026-12-03 17:27:46.076,HFTrader,SELL,5,0.60,"short-term spike: price 5.12 above 3-period mean by 1.32 sigma (sentiment +0.39 → adjusted 1.13 sigma), taking profit"
+exp2-without-mm,100,2026-12-03 17:27:46.076,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 165.82 > long SMA 163.75, momentum +4.41%, sentiment +0.39 (stop-loss placed at 165.89)"
+exp2-without-mm,100,2026-12-03 17:27:46.076,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,100,2026-12-03 17:27:46.077,HFTrader,SELL,5,0.60,"short-term spike: price 5.12 above 3-period mean by 1.32 sigma (sentiment +0.39 → adjusted 1.13 sigma), taking profit"
+exp2-without-mm,101,2026-12-03 17:27:46.079,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 167.23 > long SMA 164.10, momentum +5.18%, sentiment +0.35 (stop-loss placed at 166.49)"
+exp2-without-mm,101,2026-12-03 17:27:46.081,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,101,2026-12-03 17:27:46.081,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,101,2026-12-03 17:27:46.081,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 167.23 > long SMA 164.10, momentum +5.18%, sentiment +0.35 (stop-loss placed at 166.49)"
+exp2-without-mm,102,2026-12-03 17:27:46.081,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 168.20 > long SMA 164.78, momentum +5.25%, sentiment +0.32 (stop-loss placed at 166.53)"
+exp2-without-mm,101,2026-12-03 17:27:46.081,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,102,2026-12-03 17:27:46.082,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,101,2026-12-03 17:27:46.082,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,102,2026-12-03 17:27:46.082,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,102,2026-12-03 17:27:46.082,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 168.20 > long SMA 164.78, momentum +5.25%, sentiment +0.32 (stop-loss placed at 166.53)"
+exp2-without-mm,103,2026-12-03 17:27:46.082,MomentumTrader,BUY,21,0.94,"uptrend: short SMA 169.45 > long SMA 165.37, momentum +7.10%, sentiment +0.29 (stop-loss placed at 166.82)"
+exp2-without-mm,102,2026-12-03 17:27:46.082,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,103,2026-12-03 17:27:46.083,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,102,2026-12-03 17:27:46.083,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,103,2026-12-03 17:27:46.083,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,103,2026-12-03 17:27:46.083,MomentumTrader,BUY,21,0.94,"uptrend: short SMA 169.45 > long SMA 165.37, momentum +7.10%, sentiment +0.29 (stop-loss placed at 166.82)"
+exp2-without-mm,104,2026-12-03 17:27:46.083,MomentumTrader,BUY,20,0.94,"uptrend: short SMA 171.83 > long SMA 166.02, momentum +7.96%, sentiment +0.26 (stop-loss placed at 167.66)"
+exp2-without-mm,103,2026-12-03 17:27:46.083,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,104,2026-12-03 17:27:46.084,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,103,2026-12-03 17:27:46.084,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,104,2026-12-03 17:27:46.084,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,104,2026-12-03 17:27:46.084,MomentumTrader,BUY,20,0.94,"uptrend: short SMA 171.83 > long SMA 166.02, momentum +7.96%, sentiment +0.26 (stop-loss placed at 167.66)"
+exp2-without-mm,105,2026-12-03 17:27:46.084,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 171.94 > long SMA 166.54, momentum +5.71%, sentiment +0.23 (stop-loss placed at 166.41)"
+exp2-without-mm,104,2026-12-03 17:27:46.085,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,105,2026-12-03 17:27:46.085,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,104,2026-12-03 17:27:46.085,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,105,2026-12-03 17:27:46.085,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,105,2026-12-03 17:27:46.085,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 171.94 > long SMA 166.54, momentum +5.71%, sentiment +0.23 (stop-loss placed at 166.41)"
+exp2-without-mm,106,2026-12-03 17:27:46.086,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 172.07 > long SMA 167.14, momentum +4.65%, sentiment +0.21 (stop-loss placed at 167.09)"
+exp2-without-mm,105,2026-12-03 17:27:46.086,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,106,2026-12-03 17:27:46.086,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,105,2026-12-03 17:27:46.086,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,106,2026-12-03 17:27:46.086,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,106,2026-12-03 17:27:46.086,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 172.07 > long SMA 167.14, momentum +4.65%, sentiment +0.21 (stop-loss placed at 167.09)"
+exp2-without-mm,107,2026-12-03 17:27:46.087,MomentumTrader,BUY,19,0.88,"uptrend: short SMA 172.09 > long SMA 167.72, momentum +3.00%, sentiment +0.19 (stop-loss placed at 166.66)"
+exp2-without-mm,106,2026-12-03 17:27:46.087,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,107,2026-12-03 17:27:46.087,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,106,2026-12-03 17:27:46.087,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,107,2026-12-03 17:27:46.087,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,107,2026-12-03 17:27:46.087,MomentumTrader,BUY,19,0.88,"uptrend: short SMA 172.09 > long SMA 167.72, momentum +3.00%, sentiment +0.19 (stop-loss placed at 166.66)"
+exp2-without-mm,108,2026-12-03 17:27:46.088,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 172.11 > long SMA 168.49, momentum +3.81%, sentiment +0.17 (stop-loss placed at 166.90)"
+exp2-without-mm,107,2026-12-03 17:27:46.088,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,108,2026-12-03 17:27:46.088,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,107,2026-12-03 17:27:46.088,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,108,2026-12-03 17:27:46.088,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,108,2026-12-03 17:27:46.089,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 172.11 > long SMA 168.49, momentum +3.81%, sentiment +0.17 (stop-loss placed at 166.90)"
+exp2-without-mm,109,2026-12-03 17:27:46.089,MomentumTrader,BUY,20,0.92,"uptrend: short SMA 171.87 > long SMA 169.26, momentum +6.66%, sentiment +0.15 (stop-loss placed at 166.50)"
+exp2-without-mm,108,2026-12-03 17:27:46.089,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,109,2026-12-03 17:27:46.089,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,108,2026-12-03 17:27:46.089,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,109,2026-12-03 17:27:46.089,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,109,2026-12-03 17:27:46.090,MomentumTrader,BUY,20,0.92,"uptrend: short SMA 171.87 > long SMA 169.26, momentum +6.66%, sentiment +0.15 (stop-loss placed at 166.50)"
+exp2-without-mm,110,2026-12-03 17:27:46.090,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,109,2026-12-03 17:27:46.090,ValueTrader,HOLD,0,0.00,overvalued but no position to sell
+exp2-without-mm,110,2026-12-03 17:27:46.090,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.23%, sentiment-adjusted +0.10%)"
+exp2-without-mm,109,2026-12-03 17:27:46.090,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,110,2026-12-03 17:27:46.090,HFTrader,BUY,5,0.60,"short-term dip: price -2.51 below 3-period mean by 2.02 sigma (sentiment +0.14 → adjusted 2.09 sigma), scalping the bounce"
+exp2-without-mm,110,2026-12-03 17:27:46.090,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,111,2026-12-03 17:27:46.091,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,110,2026-12-03 17:27:46.091,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.23%, sentiment-adjusted +0.10%)"
+exp2-without-mm,111,2026-12-03 17:27:46.091,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.66%, sentiment-adjusted -1.78%)"
+exp2-without-mm,110,2026-12-03 17:27:46.091,HFTrader,BUY,5,0.60,"short-term dip: price -2.51 below 3-period mean by 2.02 sigma (sentiment +0.14 → adjusted 2.09 sigma), scalping the bounce"
+exp2-without-mm,111,2026-12-03 17:27:46.091,HFTrader,BUY,5,0.60,"short-term dip: price -3.24 below 3-period mean by 2.25 sigma (sentiment +0.12 → adjusted 2.32 sigma), scalping the bounce"
+exp2-without-mm,111,2026-12-03 17:27:46.092,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,112,2026-12-03 17:27:46.092,MomentumTrader,SELL,10,0.57,"downtrend: short SMA 168.44 < long SMA 169.58, sentiment +0.11 (protective stop cancelled)"
+exp2-without-mm,111,2026-12-03 17:27:46.092,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.66%, sentiment-adjusted -1.78%)"
+exp2-without-mm,112,2026-12-03 17:27:46.092,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.49%, sentiment-adjusted -1.60%)"
+exp2-without-mm,111,2026-12-03 17:27:46.092,HFTrader,BUY,5,0.60,"short-term dip: price -3.24 below 3-period mean by 2.25 sigma (sentiment +0.12 → adjusted 2.32 sigma), scalping the bounce"
+exp2-without-mm,112,2026-12-03 17:27:46.092,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,112,2026-12-03 17:27:46.093,MomentumTrader,SELL,10,0.57,"downtrend: short SMA 168.44 < long SMA 169.58, sentiment +0.11 (protective stop cancelled)"
+exp2-without-mm,113,2026-12-03 17:27:46.093,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 167.16 < long SMA 169.57, sentiment +0.10 (protective stop cancelled)"
+exp2-without-mm,112,2026-12-03 17:27:46.093,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.49%, sentiment-adjusted -1.60%)"
+exp2-without-mm,113,2026-12-03 17:27:46.093,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.49%, sentiment-adjusted -1.58%)"
+exp2-without-mm,112,2026-12-03 17:27:46.093,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,113,2026-12-03 17:27:46.093,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,113,2026-12-03 17:27:46.093,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 167.16 < long SMA 169.57, sentiment +0.10 (protective stop cancelled)"
+exp2-without-mm,114,2026-12-03 17:27:46.094,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 166.02 < long SMA 169.91, sentiment +0.09 (protective stop cancelled)"
+exp2-without-mm,113,2026-12-03 17:27:46.094,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.49%, sentiment-adjusted -1.58%)"
+exp2-without-mm,114,2026-12-03 17:27:46.094,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.48%, sentiment-adjusted -1.57%)"
+exp2-without-mm,113,2026-12-03 17:27:46.094,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,114,2026-12-03 17:27:46.094,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,114,2026-12-03 17:27:46.095,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 166.02 < long SMA 169.91, sentiment +0.09 (protective stop cancelled)"
+exp2-without-mm,114,2026-12-03 17:27:46.095,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.48%, sentiment-adjusted -1.57%)"
+exp2-without-mm,125,2026-12-03 17:27:46.095,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 162.33 < long SMA 164.39, sentiment +0.17 (protective stop cancelled)"
+exp2-without-mm,114,2026-12-03 17:27:46.095,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,125,2026-12-03 17:27:46.095,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.23%, sentiment-adjusted -1.40%)"
+exp2-without-mm,125,2026-12-03 17:27:46.096,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,125,2026-12-03 17:27:46.096,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 162.33 < long SMA 164.39, sentiment +0.17 (protective stop cancelled)"
+exp2-without-mm,125,2026-12-03 17:27:46.096,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.23%, sentiment-adjusted -1.40%)"
+exp2-without-mm,126,2026-12-03 17:27:46.096,MomentumTrader,SELL,10,0.57,"downtrend: short SMA 162.00 < long SMA 164.25, sentiment +0.15 (protective stop cancelled)"
+exp2-without-mm,125,2026-12-03 17:27:46.097,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,126,2026-12-03 17:27:46.097,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.67%, sentiment-adjusted -1.82%)"
+exp2-without-mm,126,2026-12-03 17:27:46.097,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,126,2026-12-03 17:27:46.097,MomentumTrader,SELL,10,0.57,"downtrend: short SMA 162.00 < long SMA 164.25, sentiment +0.15 (protective stop cancelled)"
+exp2-without-mm,126,2026-12-03 17:27:46.098,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.67%, sentiment-adjusted -1.82%)"
+exp2-without-mm,127,2026-12-03 17:27:46.098,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 161.38 < long SMA 163.81, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,126,2026-12-03 17:27:46.098,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,127,2026-12-03 17:27:46.099,ValueTrader,BUY,26,0.80,"undervalued: price 3.70% below 20-period average (sentiment -0.22 tilts threshold by -0.22%), betting on mean reversion"
+exp2-without-mm,127,2026-12-03 17:27:46.099,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 161.38 < long SMA 163.81, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,127,2026-12-03 17:27:46.099,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,127,2026-12-03 17:27:46.099,ValueTrader,BUY,26,0.80,"undervalued: price 3.70% below 20-period average (sentiment -0.22 tilts threshold by -0.22%), betting on mean reversion"
+exp2-without-mm,128,2026-12-03 17:27:46.100,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 161.80 < long SMA 163.31, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,127,2026-12-03 17:27:46.100,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,128,2026-12-03 17:27:46.100,ValueTrader,BUY,27,0.81,"undervalued: price 3.73% below 20-period average (sentiment -0.20 tilts threshold by -0.20%), betting on mean reversion"
+exp2-without-mm,128,2026-12-03 17:27:46.100,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 161.80 < long SMA 163.31, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,128,2026-12-03 17:27:46.101,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,128,2026-12-03 17:27:46.101,ValueTrader,BUY,27,0.81,"undervalued: price 3.73% below 20-period average (sentiment -0.20 tilts threshold by -0.20%), betting on mean reversion"
+exp2-without-mm,129,2026-12-03 17:27:46.101,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 160.42 < long SMA 162.79, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,128,2026-12-03 17:27:46.101,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,129,2026-12-03 17:27:46.102,ValueTrader,BUY,25,0.73,"undervalued: price 3.31% below 20-period average (sentiment -0.18 tilts threshold by -0.18%), betting on mean reversion"
+exp2-without-mm,129,2026-12-03 17:27:46.102,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 160.42 < long SMA 162.79, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,129,2026-12-03 17:27:46.102,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,129,2026-12-03 17:27:46.103,ValueTrader,BUY,25,0.73,"undervalued: price 3.31% below 20-period average (sentiment -0.18 tilts threshold by -0.18%), betting on mean reversion"
+exp2-without-mm,130,2026-12-03 17:27:46.103,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 159.16 < long SMA 162.41, sentiment -0.16 (protective stop cancelled)"
+exp2-without-mm,129,2026-12-03 17:27:46.103,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,130,2026-12-03 17:27:46.104,ValueTrader,BUY,25,0.72,"undervalued: price 3.28% below 20-period average (sentiment -0.16 tilts threshold by -0.16%), betting on mean reversion"
+exp2-without-mm,130,2026-12-03 17:27:46.104,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 159.16 < long SMA 162.41, sentiment -0.16 (protective stop cancelled)"
+exp2-without-mm,130,2026-12-03 17:27:46.104,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,130,2026-12-03 17:27:46.104,ValueTrader,BUY,25,0.72,"undervalued: price 3.28% below 20-period average (sentiment -0.16 tilts threshold by -0.16%), betting on mean reversion"
+exp2-without-mm,131,2026-12-03 17:27:46.105,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 158.48 < long SMA 161.93, sentiment -0.14 (protective stop cancelled)"
+exp2-without-mm,130,2026-12-03 17:27:46.105,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,131,2026-12-03 17:27:46.105,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -2.06%, sentiment-adjusted -1.91%)"
+exp2-without-mm,131,2026-12-03 17:27:46.105,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,131,2026-12-03 17:27:46.105,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 158.48 < long SMA 161.93, sentiment -0.14 (protective stop cancelled)"
+exp2-without-mm,131,2026-12-03 17:27:46.106,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -2.06%, sentiment-adjusted -1.91%)"
+exp2-without-mm,132,2026-12-03 17:27:46.106,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 158.98 < long SMA 161.54, sentiment -0.13 (protective stop cancelled)"
+exp2-without-mm,131,2026-12-03 17:27:46.106,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,132,2026-12-03 17:27:46.106,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.76%, sentiment-adjusted -0.63%)"
+exp2-without-mm,132,2026-12-03 17:27:46.107,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,132,2026-12-03 17:27:46.107,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 158.98 < long SMA 161.54, sentiment -0.13 (protective stop cancelled)"
+exp2-without-mm,132,2026-12-03 17:27:46.107,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.76%, sentiment-adjusted -0.63%)"
+exp2-without-mm,133,2026-12-03 17:27:46.107,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 159.25 < long SMA 161.15, sentiment -0.12 (protective stop cancelled)"
+exp2-without-mm,132,2026-12-03 17:27:46.107,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,133,2026-12-03 17:27:46.107,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.72%, sentiment-adjusted -1.60%)"
+exp2-without-mm,133,2026-12-03 17:27:46.108,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,133,2026-12-03 17:27:46.108,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 159.25 < long SMA 161.15, sentiment -0.12 (protective stop cancelled)"
+exp2-without-mm,133,2026-12-03 17:27:46.108,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.72%, sentiment-adjusted -1.60%)"
+exp2-without-mm,134,2026-12-03 17:27:46.108,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 159.46 < long SMA 160.80, sentiment -0.11 (protective stop cancelled)"
+exp2-without-mm,133,2026-12-03 17:27:46.109,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,134,2026-12-03 17:27:46.109,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.67%, sentiment-adjusted -1.56%)"
+exp2-without-mm,134,2026-12-03 17:27:46.109,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,134,2026-12-03 17:27:46.109,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 159.46 < long SMA 160.80, sentiment -0.11 (protective stop cancelled)"
+exp2-without-mm,134,2026-12-03 17:27:46.110,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.67%, sentiment-adjusted -1.56%)"
+exp2-without-mm,135,2026-12-03 17:27:46.110,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 160.10 < long SMA 160.53, sentiment -0.10 (protective stop cancelled)"
+exp2-without-mm,134,2026-12-03 17:27:46.110,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,135,2026-12-03 17:27:46.110,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.57%, sentiment-adjusted -0.47%)"
+exp2-without-mm,135,2026-12-03 17:27:46.110,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,135,2026-12-03 17:27:46.110,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 160.10 < long SMA 160.53, sentiment -0.10 (protective stop cancelled)"
+exp2-without-mm,136,2026-12-03 17:27:46.110,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,135,2026-12-03 17:27:46.110,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.57%, sentiment-adjusted -0.47%)"
+exp2-without-mm,136,2026-12-03 17:27:46.111,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.32%, sentiment-adjusted -0.23%)"
+exp2-without-mm,135,2026-12-03 17:27:46.111,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,136,2026-12-03 17:27:46.111,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,136,2026-12-03 17:27:46.111,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,136,2026-12-03 17:27:46.112,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.32%, sentiment-adjusted -0.23%)"
+exp2-without-mm,137,2026-12-03 17:27:46.112,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 162.03 > long SMA 160.80, momentum +6.64%, sentiment +0.42 (stop-loss placed at 164.34)"
+exp2-without-mm,136,2026-12-03 17:27:46.112,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,137,2026-12-03 17:27:46.112,ValueTrader,SELL,15,0.90,"overvalued: price 4.80% above 20-period average (sentiment +0.42), taking profit"
+exp2-without-mm,137,2026-12-03 17:27:46.112,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 162.03 > long SMA 160.80, momentum +6.64%, sentiment +0.42 (stop-loss placed at 164.34)"
+exp2-without-mm,137,2026-12-03 17:27:46.112,HFTrader,SELL,5,0.60,"short-term spike: price 5.63 above 3-period mean by 2.05 sigma (sentiment +0.42 → adjusted 1.84 sigma), taking profit"
+exp2-without-mm,137,2026-12-03 17:27:46.113,ValueTrader,SELL,15,0.90,"overvalued: price 4.80% above 20-period average (sentiment +0.42), taking profit"
+exp2-without-mm,138,2026-12-03 17:27:46.113,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 164.12 > long SMA 161.72, momentum +7.49%, sentiment +0.38 (stop-loss placed at 164.89)"
+exp2-without-mm,137,2026-12-03 17:27:46.113,HFTrader,SELL,5,0.60,"short-term spike: price 5.63 above 3-period mean by 2.05 sigma (sentiment +0.42 → adjusted 1.84 sigma), taking profit"
+exp2-without-mm,138,2026-12-03 17:27:46.113,ValueTrader,SELL,15,0.90,"overvalued: price 5.00% above 20-period average (sentiment +0.38), taking profit"
+exp2-without-mm,138,2026-12-03 17:27:46.113,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 164.12 > long SMA 161.72, momentum +7.49%, sentiment +0.38 (stop-loss placed at 164.89)"
+exp2-without-mm,138,2026-12-03 17:27:46.113,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,138,2026-12-03 17:27:46.114,ValueTrader,SELL,15,0.90,"overvalued: price 5.00% above 20-period average (sentiment +0.38), taking profit"
+exp2-without-mm,139,2026-12-03 17:27:46.114,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 166.52 > long SMA 162.14, momentum +8.26%, sentiment +0.34 (stop-loss placed at 166.11)"
+exp2-without-mm,138,2026-12-03 17:27:46.114,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,139,2026-12-03 17:27:46.114,ValueTrader,SELL,15,0.90,"overvalued: price 5.56% above 20-period average (sentiment +0.34), taking profit"
+exp2-without-mm,139,2026-12-03 17:27:46.114,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 166.52 > long SMA 162.14, momentum +8.26%, sentiment +0.34 (stop-loss placed at 166.11)"
+exp2-without-mm,139,2026-12-03 17:27:46.115,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,139,2026-12-03 17:27:46.115,ValueTrader,SELL,15,0.90,"overvalued: price 5.56% above 20-period average (sentiment +0.34), taking profit"
+exp2-without-mm,140,2026-12-03 17:27:46.115,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 168.58 > long SMA 162.61, momentum +8.55%, sentiment +0.31 (stop-loss placed at 166.08)"
+exp2-without-mm,139,2026-12-03 17:27:46.115,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,140,2026-12-03 17:27:46.115,ValueTrader,SELL,15,0.90,"overvalued: price 5.34% above 20-period average (sentiment +0.31), taking profit"
+exp2-without-mm,140,2026-12-03 17:27:46.115,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 168.58 > long SMA 162.61, momentum +8.55%, sentiment +0.31 (stop-loss placed at 166.08)"
+exp2-without-mm,140,2026-12-03 17:27:46.116,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,140,2026-12-03 17:27:46.116,ValueTrader,SELL,15,0.90,"overvalued: price 5.34% above 20-period average (sentiment +0.31), taking profit"
+exp2-without-mm,141,2026-12-03 17:27:46.116,MomentumTrader,BUY,21,0.94,"uptrend: short SMA 170.80 > long SMA 163.23, momentum +7.93%, sentiment +0.28 (stop-loss placed at 166.95)"
+exp2-without-mm,140,2026-12-03 17:27:46.116,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,141,2026-12-03 17:27:46.117,ValueTrader,SELL,15,0.90,"overvalued: price 5.64% above 20-period average (sentiment +0.28), taking profit"
+exp2-without-mm,141,2026-12-03 17:27:46.117,MomentumTrader,BUY,21,0.94,"uptrend: short SMA 170.80 > long SMA 163.23, momentum +7.93%, sentiment +0.28 (stop-loss placed at 166.95)"
+exp2-without-mm,141,2026-12-03 17:27:46.117,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,141,2026-12-03 17:27:46.117,ValueTrader,SELL,15,0.90,"overvalued: price 5.64% above 20-period average (sentiment +0.28), taking profit"
+exp2-without-mm,142,2026-12-03 17:27:46.117,MomentumTrader,BUY,20,0.94,"uptrend: short SMA 171.21 > long SMA 164.07, momentum +6.27%, sentiment +0.25 (stop-loss placed at 166.34)"
+exp2-without-mm,141,2026-12-03 17:27:46.118,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,142,2026-12-03 17:27:46.118,ValueTrader,SELL,15,0.90,"overvalued: price 4.95% above 20-period average (sentiment +0.25), taking profit"
+exp2-without-mm,142,2026-12-03 17:27:46.118,MomentumTrader,BUY,20,0.94,"uptrend: short SMA 171.21 > long SMA 164.07, momentum +6.27%, sentiment +0.25 (stop-loss placed at 166.34)"
+exp2-without-mm,142,2026-12-03 17:27:46.118,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,142,2026-12-03 17:27:46.118,ValueTrader,SELL,15,0.90,"overvalued: price 4.95% above 20-period average (sentiment +0.25), taking profit"
+exp2-without-mm,143,2026-12-03 17:27:46.118,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 171.13 > long SMA 164.83, momentum +6.31%, sentiment +0.22 (stop-loss placed at 164.49)"
+exp2-without-mm,142,2026-12-03 17:27:46.118,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,143,2026-12-03 17:27:46.118,ValueTrader,SELL,15,0.73,"overvalued: price 3.36% above 20-period average (sentiment +0.22), taking profit"
+exp2-without-mm,143,2026-12-03 17:27:46.118,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 171.13 > long SMA 164.83, momentum +6.31%, sentiment +0.22 (stop-loss placed at 164.49)"
+exp2-without-mm,143,2026-12-03 17:27:46.118,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,143,2026-12-03 17:27:46.120,ValueTrader,SELL,15,0.73,"overvalued: price 3.36% above 20-period average (sentiment +0.22), taking profit"
+exp2-without-mm,144,2026-12-03 17:27:46.120,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 170.67 > long SMA 165.55, momentum +6.10%, sentiment +0.20 (stop-loss placed at 163.91)"
+exp2-without-mm,143,2026-12-03 17:27:46.120,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,144,2026-12-03 17:27:46.120,ValueTrader,SELL,15,0.63,"overvalued: price 2.87% above 20-period average (sentiment +0.20), taking profit"
+exp2-without-mm,144,2026-12-03 17:27:46.120,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 170.67 > long SMA 165.55, momentum +6.10%, sentiment +0.20 (stop-loss placed at 163.91)"
+exp2-without-mm,144,2026-12-03 17:27:46.120,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,144,2026-12-03 17:27:46.121,ValueTrader,SELL,15,0.63,"overvalued: price 2.87% above 20-period average (sentiment +0.20), taking profit"
+exp2-without-mm,145,2026-12-03 17:27:46.121,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 169.95 > long SMA 166.21, momentum +4.16%, sentiment +0.18 (stop-loss placed at 162.58)"
+exp2-without-mm,144,2026-12-03 17:27:46.121,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,145,2026-12-03 17:27:46.121,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.92%, sentiment-adjusted +1.74%)"
+exp2-without-mm,145,2026-12-03 17:27:46.121,MomentumTrader,BUY,20,0.93,"uptrend: short SMA 169.95 > long SMA 166.21, momentum +4.16%, sentiment +0.18 (stop-loss placed at 162.58)"
+exp2-without-mm,145,2026-12-03 17:27:46.121,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,145,2026-12-03 17:27:46.122,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.92%, sentiment-adjusted +1.74%)"
+exp2-without-mm,146,2026-12-03 17:27:46.122,MomentumTrader,BUY,20,0.92,"uptrend: short SMA 169.01 > long SMA 166.74, momentum +3.96%, sentiment +0.16 (stop-loss placed at 162.39)"
+exp2-without-mm,145,2026-12-03 17:27:46.122,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,146,2026-12-03 17:27:46.122,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.66%, sentiment-adjusted +1.50%)"
+exp2-without-mm,146,2026-12-03 17:27:46.122,MomentumTrader,BUY,20,0.92,"uptrend: short SMA 169.01 > long SMA 166.74, momentum +3.96%, sentiment +0.16 (stop-loss placed at 162.39)"
+exp2-without-mm,146,2026-12-03 17:27:46.122,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,146,2026-12-03 17:27:46.123,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.66%, sentiment-adjusted +1.50%)"
+exp2-without-mm,147,2026-12-03 17:27:46.123,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,146,2026-12-03 17:27:46.123,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,147,2026-12-03 17:27:46.123,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.48%, sentiment-adjusted +1.33%)"
+exp2-without-mm,147,2026-12-03 17:27:46.123,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,147,2026-12-03 17:27:46.123,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,147,2026-12-03 17:27:46.123,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.48%, sentiment-adjusted +1.33%)"
+exp2-without-mm,148,2026-12-03 17:27:46.124,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,147,2026-12-03 17:27:46.124,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,148,2026-12-03 17:27:46.124,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.97%, sentiment-adjusted +0.84%)"
+exp2-without-mm,148,2026-12-03 17:27:46.124,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,148,2026-12-03 17:27:46.124,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,148,2026-12-03 17:27:46.124,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.97%, sentiment-adjusted +0.84%)"
+exp2-without-mm,148,2026-12-03 17:27:46.125,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,149,2026-12-03 17:27:46.125,MomentumTrader,SELL,10,0.57,"downtrend: short SMA 166.65 < long SMA 167.95, sentiment +0.12 (protective stop cancelled)"
+exp2-without-mm,149,2026-12-03 17:27:46.125,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.40%, sentiment-adjusted -1.52%)"
+exp2-without-mm,149,2026-12-03 17:27:46.125,MomentumTrader,SELL,10,0.57,"downtrend: short SMA 166.65 < long SMA 167.95, sentiment +0.12 (protective stop cancelled)"
+exp2-without-mm,149,2026-12-03 17:27:46.126,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.40%, sentiment-adjusted -1.52%)"
+exp2-without-mm,149,2026-12-03 17:27:46.126,HFTrader,BUY,5,0.60,"short-term dip: price -2.57 below 3-period mean by 2.15 sigma (sentiment +0.12 → adjusted 2.21 sigma), scalping the bounce"
+exp2-without-mm,149,2026-12-03 17:27:46.127,HFTrader,BUY,5,0.60,"short-term dip: price -2.57 below 3-period mean by 2.15 sigma (sentiment +0.12 → adjusted 2.21 sigma), scalping the bounce"
+exp2-without-mm,160,2026-12-03 17:27:46.130,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 161.77 < long SMA 162.84, sentiment +0.04 (protective stop cancelled)"
+exp2-without-mm,160,2026-12-03 17:27:46.131,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 161.77 < long SMA 162.84, sentiment +0.04 (protective stop cancelled)"
+exp2-without-mm,160,2026-12-03 17:27:46.131,ValueTrader,BUY,20,0.68,"undervalued: price 2.84% below 20-period average (sentiment +0.04 tilts threshold by 0.04%), betting on mean reversion"
+exp2-without-mm,160,2026-12-03 17:27:46.131,ValueTrader,BUY,20,0.68,"undervalued: price 2.84% below 20-period average (sentiment +0.04 tilts threshold by 0.04%), betting on mean reversion"
+exp2-without-mm,160,2026-12-03 17:27:46.131,HFTrader,BUY,5,0.60,"short-term dip: price -1.98 below 3-period mean by 1.16 sigma (sentiment +0.04 → adjusted 1.17 sigma), scalping the bounce"
+exp2-without-mm,160,2026-12-03 17:27:46.132,HFTrader,BUY,5,0.60,"short-term dip: price -1.98 below 3-period mean by 1.16 sigma (sentiment +0.04 → adjusted 1.17 sigma), scalping the bounce"
+exp2-without-mm,161,2026-12-03 17:27:46.132,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 161.46 < long SMA 162.24, sentiment +0.03 (protective stop cancelled)"
+exp2-without-mm,161,2026-12-03 17:27:46.133,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 161.46 < long SMA 162.24, sentiment +0.03 (protective stop cancelled)"
+exp2-without-mm,161,2026-12-03 17:27:46.133,ValueTrader,BUY,10,0.78,"undervalued: price 3.38% below 20-period average (sentiment +0.03 tilts threshold by 0.03%), betting on mean reversion"
+exp2-without-mm,161,2026-12-03 17:27:46.133,HFTrader,BUY,5,0.60,"short-term dip: price -1.70 below 3-period mean by 1.00 sigma (sentiment +0.03 → adjusted 1.02 sigma), scalping the bounce"
+exp2-without-mm,161,2026-12-03 17:27:46.133,ValueTrader,BUY,10,0.78,"undervalued: price 3.38% below 20-period average (sentiment +0.03 tilts threshold by 0.03%), betting on mean reversion"
+exp2-without-mm,161,2026-12-03 17:27:46.134,HFTrader,BUY,5,0.60,"short-term dip: price -1.70 below 3-period mean by 1.00 sigma (sentiment +0.03 → adjusted 1.02 sigma), scalping the bounce"
+exp2-without-mm,162,2026-12-03 17:27:46.134,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 160.08 < long SMA 161.49, sentiment +0.03 (protective stop cancelled)"
+exp2-without-mm,162,2026-12-03 17:27:46.134,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,162,2026-12-03 17:27:46.135,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 160.08 < long SMA 161.49, sentiment +0.03 (protective stop cancelled)"
+exp2-without-mm,162,2026-12-03 17:27:46.135,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,162,2026-12-03 17:27:46.135,HFTrader,BUY,5,0.60,"short-term dip: price -1.95 below 3-period mean by 1.10 sigma (sentiment +0.03 → adjusted 1.12 sigma), scalping the bounce"
+exp2-without-mm,163,2026-12-03 17:27:46.136,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.14 < long SMA 160.62, sentiment +0.03 (protective stop cancelled)"
+exp2-without-mm,162,2026-12-03 17:27:46.136,HFTrader,BUY,5,0.60,"short-term dip: price -1.95 below 3-period mean by 1.10 sigma (sentiment +0.03 → adjusted 1.12 sigma), scalping the bounce"
+exp2-without-mm,163,2026-12-03 17:27:46.136,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,163,2026-12-03 17:27:46.136,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.14 < long SMA 160.62, sentiment +0.03 (protective stop cancelled)"
+exp2-without-mm,163,2026-12-03 17:27:46.136,HFTrader,BUY,5,0.60,"short-term dip: price -2.08 below 3-period mean by 1.23 sigma (sentiment +0.03 → adjusted 1.25 sigma), scalping the bounce"
+exp2-without-mm,163,2026-12-03 17:27:46.137,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,164,2026-12-03 17:27:46.137,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 157.04 < long SMA 160.15, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,163,2026-12-03 17:27:46.137,HFTrader,BUY,5,0.60,"short-term dip: price -2.08 below 3-period mean by 1.23 sigma (sentiment +0.03 → adjusted 1.25 sigma), scalping the bounce"
+exp2-without-mm,164,2026-12-03 17:27:46.137,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,164,2026-12-03 17:27:46.138,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,164,2026-12-03 17:27:46.138,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 157.04 < long SMA 160.15, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,164,2026-12-03 17:27:46.138,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,165,2026-12-03 17:27:46.139,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.54 < long SMA 159.99, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,164,2026-12-03 17:27:46.139,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,165,2026-12-03 17:27:46.139,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,165,2026-12-03 17:27:46.139,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,165,2026-12-03 17:27:46.140,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.54 < long SMA 159.99, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,165,2026-12-03 17:27:46.140,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,166,2026-12-03 17:27:46.140,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.29 < long SMA 159.72, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,165,2026-12-03 17:27:46.140,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,166,2026-12-03 17:27:46.140,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,166,2026-12-03 17:27:46.140,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,166,2026-12-03 17:27:46.140,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.29 < long SMA 159.72, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,166,2026-12-03 17:27:46.141,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,167,2026-12-03 17:27:46.141,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.87 < long SMA 159.59, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,166,2026-12-03 17:27:46.141,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,167,2026-12-03 17:27:46.141,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.73%, sentiment-adjusted -0.75%)"
+exp2-without-mm,167,2026-12-03 17:27:46.142,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,167,2026-12-03 17:27:46.142,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.87 < long SMA 159.59, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,167,2026-12-03 17:27:46.142,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.73%, sentiment-adjusted -0.75%)"
+exp2-without-mm,168,2026-12-03 17:27:46.142,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.16 < long SMA 159.47, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,167,2026-12-03 17:27:46.142,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,168,2026-12-03 17:27:46.142,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.38%, sentiment-adjusted +0.37%)"
+exp2-without-mm,168,2026-12-03 17:27:46.143,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,168,2026-12-03 17:27:46.143,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.16 < long SMA 159.47, sentiment +0.02 (protective stop cancelled)"
+exp2-without-mm,168,2026-12-03 17:27:46.143,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.38%, sentiment-adjusted +0.37%)"
+exp2-without-mm,169,2026-12-03 17:27:46.143,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.48 < long SMA 159.25, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,168,2026-12-03 17:27:46.144,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,169,2026-12-03 17:27:46.144,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.06%, sentiment-adjusted -1.08%)"
+exp2-without-mm,169,2026-12-03 17:27:46.144,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,169,2026-12-03 17:27:46.144,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.48 < long SMA 159.25, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,169,2026-12-03 17:27:46.145,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.06%, sentiment-adjusted -1.08%)"
+exp2-without-mm,170,2026-12-03 17:27:46.145,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.43 < long SMA 158.91, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,169,2026-12-03 17:27:46.145,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,170,2026-12-03 17:27:46.145,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.51%, sentiment-adjusted -1.53%)"
+exp2-without-mm,170,2026-12-03 17:27:46.146,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.43 < long SMA 158.91, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,170,2026-12-03 17:27:46.145,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,170,2026-12-03 17:27:46.146,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.51%, sentiment-adjusted -1.53%)"
+exp2-without-mm,170,2026-12-03 17:27:46.146,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,171,2026-12-03 17:27:46.146,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.65 < long SMA 158.80, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,171,2026-12-03 17:27:46.147,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.74%, sentiment-adjusted -0.75%)"
+exp2-without-mm,171,2026-12-03 17:27:46.147,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 158.65 < long SMA 158.80, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,171,2026-12-03 17:27:46.147,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,171,2026-12-03 17:27:46.147,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.74%, sentiment-adjusted -0.75%)"
+exp2-without-mm,171,2026-12-03 17:27:46.147,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,172,2026-12-03 17:27:46.148,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 157.96 < long SMA 158.30, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,172,2026-12-03 17:27:46.148,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 157.96 < long SMA 158.30, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,172,2026-12-03 17:27:46.148,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,172,2026-12-03 17:27:46.148,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,172,2026-12-03 17:27:46.148,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,172,2026-12-03 17:27:46.148,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,173,2026-12-03 17:27:46.150,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.98 < long SMA 157.76, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,173,2026-12-03 17:27:46.150,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.98 < long SMA 157.76, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,173,2026-12-03 17:27:46.150,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.97%, sentiment-adjusted -1.98%)"
+exp2-without-mm,173,2026-12-03 17:27:46.150,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.97%, sentiment-adjusted -1.98%)"
+exp2-without-mm,173,2026-12-03 17:27:46.150,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,173,2026-12-03 17:27:46.151,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,174,2026-12-03 17:27:46.151,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.89 < long SMA 157.47, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,174,2026-12-03 17:27:46.151,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.89 < long SMA 157.47, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,174,2026-12-03 17:27:46.151,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.67%, sentiment-adjusted -0.68%)"
+exp2-without-mm,174,2026-12-03 17:27:46.152,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.67%, sentiment-adjusted -0.68%)"
+exp2-without-mm,174,2026-12-03 17:27:46.152,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,174,2026-12-03 17:27:46.152,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,175,2026-12-03 17:27:46.153,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.87 < long SMA 157.28, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,175,2026-12-03 17:27:46.153,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.87 < long SMA 157.28, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,175,2026-12-03 17:27:46.153,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.82%, sentiment-adjusted -0.83%)"
+exp2-without-mm,175,2026-12-03 17:27:46.153,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.82%, sentiment-adjusted -0.83%)"
+exp2-without-mm,175,2026-12-03 17:27:46.153,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,175,2026-12-03 17:27:46.154,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,176,2026-12-03 17:27:46.154,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.78 < long SMA 157.24, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,176,2026-12-03 17:27:46.154,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 156.78 < long SMA 157.24, sentiment +0.01 (protective stop cancelled)"
+exp2-without-mm,176,2026-12-03 17:27:46.154,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.31%, sentiment-adjusted -0.32%)"
+exp2-without-mm,176,2026-12-03 17:27:46.155,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.31%, sentiment-adjusted -0.32%)"
+exp2-without-mm,176,2026-12-03 17:27:46.155,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,176,2026-12-03 17:27:46.155,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,187,2026-12-03 17:27:46.155,MomentumTrader,SELL,10,0.49,"downtrend: short SMA 142.31 < long SMA 148.22, sentiment -0.41 (protective stop cancelled)"
+exp2-without-mm,187,2026-12-03 17:27:46.155,MomentumTrader,SELL,10,0.49,"downtrend: short SMA 142.31 < long SMA 148.22, sentiment -0.41 (protective stop cancelled)"
+exp2-without-mm,187,2026-12-03 17:27:46.156,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,187,2026-12-03 17:27:46.156,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,187,2026-12-03 17:27:46.156,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,187,2026-12-03 17:27:46.156,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,188,2026-12-03 17:27:46.157,MomentumTrader,SELL,10,0.49,"downtrend: short SMA 141.75 < long SMA 147.19, sentiment -0.37 (protective stop cancelled)"
+exp2-without-mm,188,2026-12-03 17:27:46.157,MomentumTrader,SELL,10,0.49,"downtrend: short SMA 141.75 < long SMA 147.19, sentiment -0.37 (protective stop cancelled)"
+exp2-without-mm,188,2026-12-03 17:27:46.157,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,188,2026-12-03 17:27:46.157,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,188,2026-12-03 17:27:46.157,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,188,2026-12-03 17:27:46.157,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,189,2026-12-03 17:27:46.158,MomentumTrader,SELL,10,0.50,"downtrend: short SMA 140.93 < long SMA 145.96, sentiment -0.33 (protective stop cancelled)"
+exp2-without-mm,189,2026-12-03 17:27:46.158,MomentumTrader,SELL,10,0.50,"downtrend: short SMA 140.93 < long SMA 145.96, sentiment -0.33 (protective stop cancelled)"
+exp2-without-mm,189,2026-12-03 17:27:46.158,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,189,2026-12-03 17:27:46.158,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,189,2026-12-03 17:27:46.158,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,189,2026-12-03 17:27:46.159,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,190,2026-12-03 17:27:46.159,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 139.78 < long SMA 144.59, sentiment -0.30 (protective stop cancelled)"
+exp2-without-mm,190,2026-12-03 17:27:46.159,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 139.78 < long SMA 144.59, sentiment -0.30 (protective stop cancelled)"
+exp2-without-mm,190,2026-12-03 17:27:46.159,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,190,2026-12-03 17:27:46.159,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,190,2026-12-03 17:27:46.160,HFTrader,BUY,5,0.60,"short-term dip: price -2.11 below 3-period mean by 2.51 sigma (sentiment -0.30 → adjusted 2.36 sigma), scalping the bounce"
+exp2-without-mm,190,2026-12-03 17:27:46.161,HFTrader,BUY,5,0.60,"short-term dip: price -2.11 below 3-period mean by 2.51 sigma (sentiment -0.30 → adjusted 2.36 sigma), scalping the bounce"
+exp2-without-mm,191,2026-12-03 17:27:46.161,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 138.73 < long SMA 143.16, sentiment -0.27 (protective stop cancelled)"
+exp2-without-mm,191,2026-12-03 17:27:46.161,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 138.73 < long SMA 143.16, sentiment -0.27 (protective stop cancelled)"
+exp2-without-mm,191,2026-12-03 17:27:46.161,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,191,2026-12-03 17:27:46.161,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,191,2026-12-03 17:27:46.162,HFTrader,BUY,5,0.60,"short-term dip: price -0.99 below 3-period mean by 1.17 sigma (sentiment -0.27 → adjusted 1.04 sigma), scalping the bounce"
+exp2-without-mm,191,2026-12-03 17:27:46.162,HFTrader,BUY,5,0.60,"short-term dip: price -0.99 below 3-period mean by 1.17 sigma (sentiment -0.27 → adjusted 1.04 sigma), scalping the bounce"
+exp2-without-mm,192,2026-12-03 17:27:46.162,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 138.08 < long SMA 142.32, sentiment -0.24 (protective stop cancelled)"
+exp2-without-mm,192,2026-12-03 17:27:46.162,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 138.08 < long SMA 142.32, sentiment -0.24 (protective stop cancelled)"
+exp2-without-mm,192,2026-12-03 17:27:46.163,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,192,2026-12-03 17:27:46.163,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,192,2026-12-03 17:27:46.163,HFTrader,SELL,5,0.60,"short-term spike: price 1.14 above 3-period mean by 1.06 sigma (sentiment -0.24 → adjusted 1.18 sigma), taking profit"
+exp2-without-mm,192,2026-12-03 17:27:46.164,HFTrader,SELL,5,0.60,"short-term spike: price 1.14 above 3-period mean by 1.06 sigma (sentiment -0.24 → adjusted 1.18 sigma), taking profit"
+exp2-without-mm,193,2026-12-03 17:27:46.164,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 137.36 < long SMA 141.30, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,193,2026-12-03 17:27:46.164,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 137.36 < long SMA 141.30, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,193,2026-12-03 17:27:46.165,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,193,2026-12-03 17:27:46.165,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,193,2026-12-03 17:27:46.165,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,193,2026-12-03 17:27:46.165,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,194,2026-12-03 17:27:46.165,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 137.33 < long SMA 140.50, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,194,2026-12-03 17:27:46.166,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,194,2026-12-03 17:27:46.166,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 137.33 < long SMA 140.50, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,194,2026-12-03 17:27:46.166,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,194,2026-12-03 17:27:46.166,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,194,2026-12-03 17:27:46.167,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,195,2026-12-03 17:27:46.167,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 138.55 < long SMA 140.42, sentiment +0.23 (protective stop cancelled)"
+exp2-without-mm,195,2026-12-03 17:27:46.167,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 138.55 < long SMA 140.42, sentiment +0.23 (protective stop cancelled)"
+exp2-without-mm,195,2026-12-03 17:27:46.167,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.33%, sentiment-adjusted -0.56%)"
+exp2-without-mm,195,2026-12-03 17:27:46.168,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.33%, sentiment-adjusted -0.56%)"
+exp2-without-mm,195,2026-12-03 17:27:46.168,HFTrader,SELL,5,0.60,"short-term spike: price 3.20 above 3-period mean by 1.71 sigma (sentiment +0.23 → adjusted 1.59 sigma), taking profit"
+exp2-without-mm,195,2026-12-03 17:27:46.168,HFTrader,SELL,5,0.60,"short-term spike: price 3.20 above 3-period mean by 1.71 sigma (sentiment +0.23 → adjusted 1.59 sigma), taking profit"
+exp2-without-mm,196,2026-12-03 17:27:46.168,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 140.01 < long SMA 140.47, sentiment +0.21 (protective stop cancelled)"
+exp2-without-mm,196,2026-12-03 17:27:46.168,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 140.01 < long SMA 140.47, sentiment +0.21 (protective stop cancelled)"
+exp2-without-mm,196,2026-12-03 17:27:46.170,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.90%, sentiment-adjusted +0.70%)"
+exp2-without-mm,196,2026-12-03 17:27:46.170,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.90%, sentiment-adjusted +0.70%)"
+exp2-without-mm,196,2026-12-03 17:27:46.170,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,196,2026-12-03 17:27:46.170,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,197,2026-12-03 17:27:46.171,MomentumTrader,BUY,17,0.63,"uptrend: short SMA 140.81 > long SMA 140.40, momentum +0.54%, sentiment +0.19 (stop-loss placed at 137.90)"
+exp2-without-mm,197,2026-12-03 17:27:46.171,MomentumTrader,BUY,17,0.63,"uptrend: short SMA 140.81 > long SMA 140.40, momentum +0.54%, sentiment +0.19 (stop-loss placed at 137.90)"
+exp2-without-mm,197,2026-12-03 17:27:46.171,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.15%, sentiment-adjusted -0.04%)"
+exp2-without-mm,197,2026-12-03 17:27:46.172,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.15%, sentiment-adjusted -0.04%)"
+exp2-without-mm,197,2026-12-03 17:27:46.172,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,197,2026-12-03 17:27:46.172,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,198,2026-12-03 17:27:46.173,MomentumTrader,BUY,17,0.70,"uptrend: short SMA 141.89 > long SMA 140.33, momentum +1.26%, sentiment +0.17 (stop-loss placed at 137.69)"
+exp2-without-mm,198,2026-12-03 17:27:46.173,MomentumTrader,BUY,17,0.70,"uptrend: short SMA 141.89 > long SMA 140.33, momentum +1.26%, sentiment +0.17 (stop-loss placed at 137.69)"
+exp2-without-mm,198,2026-12-03 17:27:46.173,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.35%, sentiment-adjusted +0.19%)"
+exp2-without-mm,198,2026-12-03 17:27:46.173,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.35%, sentiment-adjusted +0.19%)"
+exp2-without-mm,198,2026-12-03 17:27:46.173,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,198,2026-12-03 17:27:46.174,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,199,2026-12-03 17:27:46.175,MomentumTrader,BUY,18,0.74,"uptrend: short SMA 142.37 > long SMA 140.21, momentum +1.65%, sentiment +0.15 (stop-loss placed at 137.25)"
+exp2-without-mm,199,2026-12-03 17:27:46.175,MomentumTrader,BUY,18,0.74,"uptrend: short SMA 142.37 > long SMA 140.21, momentum +1.65%, sentiment +0.15 (stop-loss placed at 137.25)"
+exp2-without-mm,199,2026-12-03 17:27:46.175,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.37%, sentiment-adjusted +0.22%)"
+exp2-without-mm,199,2026-12-03 17:27:46.175,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.37%, sentiment-adjusted +0.22%)"
+exp2-without-mm,199,2026-12-03 17:27:46.175,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,199,2026-12-03 17:27:46.176,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,200,2026-12-03 17:27:46.176,MomentumTrader,BUY,19,0.86,"uptrend: short SMA 141.96 > long SMA 140.10, momentum +2.93%, sentiment +0.14 (stop-loss placed at 136.30)"
+exp2-without-mm,200,2026-12-03 17:27:46.177,MomentumTrader,BUY,19,0.86,"uptrend: short SMA 141.96 > long SMA 140.10, momentum +2.93%, sentiment +0.14 (stop-loss placed at 136.30)"
+exp2-without-mm,200,2026-12-03 17:27:46.177,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.20%, sentiment-adjusted -0.34%)"
+exp2-without-mm,200,2026-12-03 17:27:46.177,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,200,2026-12-03 17:27:46.177,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.20%, sentiment-adjusted -0.34%)"
+exp2-without-mm,200,2026-12-03 17:27:46.178,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,201,2026-12-03 17:27:46.181,MomentumTrader,BUY,18,0.81,"uptrend: short SMA 141.15 > long SMA 139.96, momentum +2.41%, sentiment +0.12 (stop-loss placed at 135.46)"
+exp2-without-mm,201,2026-12-03 17:27:46.182,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.71%, sentiment-adjusted -0.83%)"
+exp2-without-mm,201,2026-12-03 17:27:46.182,MomentumTrader,BUY,18,0.81,"uptrend: short SMA 141.15 > long SMA 139.96, momentum +2.41%, sentiment +0.12 (stop-loss placed at 135.46)"
+exp2-without-mm,201,2026-12-03 17:27:46.182,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,201,2026-12-03 17:27:46.182,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.71%, sentiment-adjusted -0.83%)"
+exp2-without-mm,201,2026-12-03 17:27:46.183,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,202,2026-12-03 17:27:46.183,MomentumTrader,BUY,16,0.62,"uptrend: short SMA 140.49 > long SMA 139.79, momentum +0.49%, sentiment +0.11 (stop-loss placed at 134.67)"
+exp2-without-mm,202,2026-12-03 17:27:46.183,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.13%, sentiment-adjusted -1.24%)"
+exp2-without-mm,202,2026-12-03 17:27:46.184,MomentumTrader,BUY,16,0.62,"uptrend: short SMA 140.49 > long SMA 139.79, momentum +0.49%, sentiment +0.11 (stop-loss placed at 134.67)"
+exp2-without-mm,202,2026-12-03 17:27:46.184,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,202,2026-12-03 17:27:46.184,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.13%, sentiment-adjusted -1.24%)"
+exp2-without-mm,202,2026-12-03 17:27:46.184,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,203,2026-12-03 17:27:46.184,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 139.58 < long SMA 139.61, sentiment +0.10 (protective stop cancelled)"
+exp2-without-mm,203,2026-12-03 17:27:46.185,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,203,2026-12-03 17:27:46.185,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 139.58 < long SMA 139.61, sentiment +0.10 (protective stop cancelled)"
+exp2-without-mm,203,2026-12-03 17:27:46.185,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,203,2026-12-03 17:27:46.185,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,203,2026-12-03 17:27:46.186,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,204,2026-12-03 17:27:46.186,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 139.21 < long SMA 139.64, sentiment +0.09 (protective stop cancelled)"
+exp2-without-mm,204,2026-12-03 17:27:46.186,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.23%, sentiment-adjusted -0.32%)"
+exp2-without-mm,204,2026-12-03 17:27:46.186,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 139.21 < long SMA 139.64, sentiment +0.09 (protective stop cancelled)"
+exp2-without-mm,204,2026-12-03 17:27:46.186,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,204,2026-12-03 17:27:46.186,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.23%, sentiment-adjusted -0.32%)"
+exp2-without-mm,204,2026-12-03 17:27:46.187,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,205,2026-12-03 17:27:46.187,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 139.17 < long SMA 139.89, sentiment +0.08 (protective stop cancelled)"
+exp2-without-mm,205,2026-12-03 17:27:46.187,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.34%, sentiment-adjusted +0.26%)"
+exp2-without-mm,205,2026-12-03 17:27:46.187,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 139.17 < long SMA 139.89, sentiment +0.08 (protective stop cancelled)"
+exp2-without-mm,205,2026-12-03 17:27:46.188,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.34%, sentiment-adjusted +0.26%)"
+exp2-without-mm,205,2026-12-03 17:27:46.188,HFTrader,SELL,5,0.60,"short-term spike: price 1.21 above 3-period mean by 1.07 sigma (sentiment +0.08 → adjusted 1.03 sigma), taking profit"
+exp2-without-mm,205,2026-12-03 17:27:46.188,HFTrader,SELL,5,0.60,"short-term spike: price 1.21 above 3-period mean by 1.07 sigma (sentiment +0.08 → adjusted 1.03 sigma), taking profit"
+exp2-without-mm,206,2026-12-03 17:27:46.189,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 138.69 < long SMA 139.95, sentiment +0.07 (protective stop cancelled)"
+exp2-without-mm,206,2026-12-03 17:27:46.189,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.72%, sentiment-adjusted -1.80%)"
+exp2-without-mm,206,2026-12-03 17:27:46.189,MomentumTrader,SELL,10,0.56,"downtrend: short SMA 138.69 < long SMA 139.95, sentiment +0.07 (protective stop cancelled)"
+exp2-without-mm,206,2026-12-03 17:27:46.189,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.72%, sentiment-adjusted -1.80%)"
+exp2-without-mm,206,2026-12-03 17:27:46.190,HFTrader,BUY,5,0.60,"short-term dip: price -1.83 below 3-period mean by 1.37 sigma (sentiment +0.07 → adjusted 1.41 sigma), scalping the bounce"
+exp2-without-mm,206,2026-12-03 17:27:46.190,HFTrader,BUY,5,0.60,"short-term dip: price -1.83 below 3-period mean by 1.37 sigma (sentiment +0.07 → adjusted 1.41 sigma), scalping the bounce"
+exp2-without-mm,207,2026-12-03 17:27:46.190,MomentumTrader,SELL,10,0.63,"downtrend: short SMA 139.72 < long SMA 140.34, sentiment +0.57 (protective stop cancelled)"
+exp2-without-mm,207,2026-12-03 17:27:46.191,MomentumTrader,SELL,10,0.63,"downtrend: short SMA 139.72 < long SMA 140.34, sentiment +0.57 (protective stop cancelled)"
+exp2-without-mm,207,2026-12-03 17:27:46.191,ValueTrader,SELL,15,0.59,"overvalued: price 2.99% above 20-period average (sentiment +0.57), taking profit"
+exp2-without-mm,207,2026-12-03 17:27:46.191,HFTrader,SELL,5,0.60,"short-term spike: price 3.45 above 3-period mean by 1.33 sigma (sentiment +0.57 → adjusted 1.05 sigma), taking profit"
+exp2-without-mm,207,2026-12-03 17:27:46.191,ValueTrader,SELL,15,0.59,"overvalued: price 2.99% above 20-period average (sentiment +0.57), taking profit"
+exp2-without-mm,207,2026-12-03 17:27:46.192,HFTrader,SELL,5,0.60,"short-term spike: price 3.45 above 3-period mean by 1.33 sigma (sentiment +0.57 → adjusted 1.05 sigma), taking profit"
+exp2-without-mm,208,2026-12-03 17:27:46.193,MomentumTrader,BUY,19,0.69,"uptrend: short SMA 140.81 > long SMA 140.76, momentum +0.65%, sentiment +0.51 (stop-loss placed at 138.58)"
+exp2-without-mm,208,2026-12-03 17:27:46.193,MomentumTrader,BUY,19,0.69,"uptrend: short SMA 140.81 > long SMA 140.76, momentum +0.65%, sentiment +0.51 (stop-loss placed at 138.58)"
+exp2-without-mm,208,2026-12-03 17:27:46.193,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +2.12%, sentiment-adjusted +1.61%)"
+exp2-without-mm,208,2026-12-03 17:27:46.193,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +2.12%, sentiment-adjusted +1.61%)"
+exp2-without-mm,208,2026-12-03 17:27:46.193,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,208,2026-12-03 17:27:46.194,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,209,2026-12-03 17:27:46.194,MomentumTrader,BUY,20,0.76,"uptrend: short SMA 141.59 > long SMA 141.06, momentum +1.46%, sentiment +0.46 (stop-loss placed at 139.25)"
+exp2-without-mm,209,2026-12-03 17:27:46.195,MomentumTrader,BUY,20,0.76,"uptrend: short SMA 141.59 > long SMA 141.06, momentum +1.46%, sentiment +0.46 (stop-loss placed at 139.25)"
+exp2-without-mm,209,2026-12-03 17:27:46.195,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +2.45%, sentiment-adjusted +1.99%)"
+exp2-without-mm,209,2026-12-03 17:27:46.195,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +2.45%, sentiment-adjusted +1.99%)"
+exp2-without-mm,209,2026-12-03 17:27:46.195,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,209,2026-12-03 17:27:46.195,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,210,2026-12-03 17:27:46.196,MomentumTrader,BUY,21,0.90,"uptrend: short SMA 142.45 > long SMA 141.19, momentum +2.92%, sentiment +0.41 (stop-loss placed at 140.29)"
+exp2-without-mm,210,2026-12-03 17:27:46.196,MomentumTrader,BUY,21,0.90,"uptrend: short SMA 142.45 > long SMA 141.19, momentum +2.92%, sentiment +0.41 (stop-loss placed at 140.29)"
+exp2-without-mm,210,2026-12-03 17:27:46.196,ValueTrader,SELL,15,0.60,"overvalued: price 2.91% above 20-period average (sentiment +0.41), taking profit"
+exp2-without-mm,210,2026-12-03 17:27:46.196,ValueTrader,SELL,15,0.60,"overvalued: price 2.91% above 20-period average (sentiment +0.41), taking profit"
+exp2-without-mm,210,2026-12-03 17:27:46.197,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,210,2026-12-03 17:27:46.197,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,211,2026-12-03 17:27:46.197,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 144.42 > long SMA 141.42, momentum +5.32%, sentiment +0.37 (stop-loss placed at 142.67)"
+exp2-without-mm,211,2026-12-03 17:27:46.198,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 144.42 > long SMA 141.42, momentum +5.32%, sentiment +0.37 (stop-loss placed at 142.67)"
+exp2-without-mm,211,2026-12-03 17:27:46.198,ValueTrader,SELL,15,0.88,"overvalued: price 4.26% above 20-period average (sentiment +0.37), taking profit"
+exp2-without-mm,211,2026-12-03 17:27:46.198,ValueTrader,SELL,15,0.88,"overvalued: price 4.26% above 20-period average (sentiment +0.37), taking profit"
+exp2-without-mm,211,2026-12-03 17:27:46.198,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,211,2026-12-03 17:27:46.198,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,212,2026-12-03 17:27:46.199,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 144.73 > long SMA 141.64, momentum +4.80%, sentiment +0.33 (stop-loss placed at 141.14)"
+exp2-without-mm,212,2026-12-03 17:27:46.199,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 144.73 > long SMA 141.64, momentum +4.80%, sentiment +0.33 (stop-loss placed at 141.14)"
+exp2-without-mm,212,2026-12-03 17:27:46.199,ValueTrader,SELL,15,0.61,"overvalued: price 2.87% above 20-period average (sentiment +0.33), taking profit"
+exp2-without-mm,212,2026-12-03 17:27:46.199,ValueTrader,SELL,15,0.61,"overvalued: price 2.87% above 20-period average (sentiment +0.33), taking profit"
+exp2-without-mm,212,2026-12-03 17:27:46.200,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,212,2026-12-03 17:27:46.200,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,213,2026-12-03 17:27:46.201,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 145.18 > long SMA 141.86, momentum +5.63%, sentiment +0.30 (stop-loss placed at 140.78)"
+exp2-without-mm,213,2026-12-03 17:27:46.201,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 145.18 > long SMA 141.86, momentum +5.63%, sentiment +0.30 (stop-loss placed at 140.78)"
+exp2-without-mm,213,2026-12-03 17:27:46.201,ValueTrader,SELL,15,0.50,"overvalued: price 2.30% above 20-period average (sentiment +0.30), taking profit"
+exp2-without-mm,213,2026-12-03 17:27:46.201,ValueTrader,SELL,15,0.50,"overvalued: price 2.30% above 20-period average (sentiment +0.30), taking profit"
+exp2-without-mm,213,2026-12-03 17:27:46.202,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,213,2026-12-03 17:27:46.202,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,214,2026-12-03 17:27:46.203,MomentumTrader,BUY,19,0.82,"uptrend: short SMA 145.03 > long SMA 141.94, momentum +2.27%, sentiment +0.27 (stop-loss placed at 138.53)"
+exp2-without-mm,214,2026-12-03 17:27:46.203,MomentumTrader,BUY,19,0.82,"uptrend: short SMA 145.03 > long SMA 141.94, momentum +2.27%, sentiment +0.27 (stop-loss placed at 138.53)"
+exp2-without-mm,214,2026-12-03 17:27:46.203,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.53%, sentiment-adjusted +0.26%)"
+exp2-without-mm,214,2026-12-03 17:27:46.203,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.53%, sentiment-adjusted +0.26%)"
+exp2-without-mm,214,2026-12-03 17:27:46.203,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,214,2026-12-03 17:27:46.204,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,215,2026-12-03 17:27:46.205,MomentumTrader,BUY,18,0.77,"uptrend: short SMA 144.68 > long SMA 142.10, momentum +1.82%, sentiment +0.24 (stop-loss placed at 138.60)"
+exp2-without-mm,215,2026-12-03 17:27:46.205,MomentumTrader,BUY,18,0.77,"uptrend: short SMA 144.68 > long SMA 142.10, momentum +1.82%, sentiment +0.24 (stop-loss placed at 138.60)"
+exp2-without-mm,215,2026-12-03 17:27:46.205,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.58%, sentiment-adjusted +0.34%)"
+exp2-without-mm,215,2026-12-03 17:27:46.205,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.58%, sentiment-adjusted +0.34%)"
+exp2-without-mm,215,2026-12-03 17:27:46.205,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,215,2026-12-03 17:27:46.205,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,216,2026-12-03 17:27:46.208,MomentumTrader,BUY,19,0.83,"uptrend: short SMA 143.40 > long SMA 142.17, momentum +2.50%, sentiment +0.22 (stop-loss placed at 136.45)"
+exp2-without-mm,216,2026-12-03 17:27:46.208,MomentumTrader,BUY,19,0.83,"uptrend: short SMA 143.40 > long SMA 142.17, momentum +2.50%, sentiment +0.22 (stop-loss placed at 136.45)"
+exp2-without-mm,216,2026-12-03 17:27:46.208,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.88%, sentiment-adjusted -1.10%)"
+exp2-without-mm,216,2026-12-03 17:27:46.208,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.88%, sentiment-adjusted -1.10%)"
+exp2-without-mm,216,2026-12-03 17:27:46.208,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,216,2026-12-03 17:27:46.209,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,217,2026-12-03 17:27:46.209,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,217,2026-12-03 17:27:46.209,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,217,2026-12-03 17:27:46.209,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.65%, sentiment-adjusted -0.84%)"
+exp2-without-mm,217,2026-12-03 17:27:46.209,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.65%, sentiment-adjusted -0.84%)"
+exp2-without-mm,217,2026-12-03 17:27:46.209,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,217,2026-12-03 17:27:46.210,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,218,2026-12-03 17:27:46.210,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 141.57 < long SMA 142.52, sentiment +0.18 (protective stop cancelled)"
+exp2-without-mm,218,2026-12-03 17:27:46.210,MomentumTrader,SELL,10,0.58,"downtrend: short SMA 141.57 < long SMA 142.52, sentiment +0.18 (protective stop cancelled)"
+exp2-without-mm,218,2026-12-03 17:27:46.210,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.88%, sentiment-adjusted -1.06%)"
+exp2-without-mm,218,2026-12-03 17:27:46.210,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.88%, sentiment-adjusted -1.06%)"
+exp2-without-mm,218,2026-12-03 17:27:46.211,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,218,2026-12-03 17:27:46.211,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,229,2026-12-03 17:27:46.211,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 135.29 < long SMA 138.25, sentiment -0.24 (protective stop cancelled)"
+exp2-without-mm,229,2026-12-03 17:27:46.212,MomentumTrader,SELL,10,0.51,"downtrend: short SMA 135.29 < long SMA 138.25, sentiment -0.24 (protective stop cancelled)"
+exp2-without-mm,229,2026-12-03 17:27:46.212,ValueTrader,BUY,10,0.66,"undervalued: price 3.05% below 20-period average (sentiment -0.24 tilts threshold by -0.24%), betting on mean reversion"
+exp2-without-mm,229,2026-12-03 17:27:46.212,ValueTrader,BUY,10,0.66,"undervalued: price 3.05% below 20-period average (sentiment -0.24 tilts threshold by -0.24%), betting on mean reversion"
+exp2-without-mm,229,2026-12-03 17:27:46.212,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,229,2026-12-03 17:27:46.213,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,230,2026-12-03 17:27:46.213,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 135.51 < long SMA 137.77, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,230,2026-12-03 17:27:46.213,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 135.51 < long SMA 137.77, sentiment -0.22 (protective stop cancelled)"
+exp2-without-mm,230,2026-12-03 17:27:46.213,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,230,2026-12-03 17:27:46.213,ValueTrader,HOLD,0,0.00,undervalued but position limit reached or insufficient cash
+exp2-without-mm,230,2026-12-03 17:27:46.214,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,230,2026-12-03 17:27:46.214,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,231,2026-12-03 17:27:46.214,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 136.05 < long SMA 137.55, sentiment -0.19 (protective stop cancelled)"
+exp2-without-mm,231,2026-12-03 17:27:46.214,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 136.05 < long SMA 137.55, sentiment -0.19 (protective stop cancelled)"
+exp2-without-mm,231,2026-12-03 17:27:46.215,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.24%, sentiment-adjusted -1.05%)"
+exp2-without-mm,231,2026-12-03 17:27:46.215,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.24%, sentiment-adjusted -1.05%)"
+exp2-without-mm,231,2026-12-03 17:27:46.215,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,231,2026-12-03 17:27:46.215,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,232,2026-12-03 17:27:46.216,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 136.88 < long SMA 137.45, sentiment -0.17 (protective stop cancelled)"
+exp2-without-mm,232,2026-12-03 17:27:46.216,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.54%, sentiment-adjusted +0.71%)"
+exp2-without-mm,232,2026-12-03 17:27:46.216,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 136.88 < long SMA 137.45, sentiment -0.17 (protective stop cancelled)"
+exp2-without-mm,232,2026-12-03 17:27:46.216,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,232,2026-12-03 17:27:46.216,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.54%, sentiment-adjusted +0.71%)"
+exp2-without-mm,233,2026-12-03 17:27:46.217,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,232,2026-12-03 17:27:46.217,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,233,2026-12-03 17:27:46.217,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.55%, sentiment-adjusted +0.71%)"
+exp2-without-mm,233,2026-12-03 17:27:46.217,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,233,2026-12-03 17:27:46.217,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,233,2026-12-03 17:27:46.218,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.55%, sentiment-adjusted +0.71%)"
+exp2-without-mm,233,2026-12-03 17:27:46.218,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,234,2026-12-03 17:27:46.218,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 138.35 > long SMA 137.43, momentum +5.45%, sentiment -0.14 (stop-loss placed at 135.97)"
+exp2-without-mm,234,2026-12-03 17:27:46.219,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.38%, sentiment-adjusted +1.52%)"
+exp2-without-mm,234,2026-12-03 17:27:46.219,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 138.35 > long SMA 137.43, momentum +5.45%, sentiment -0.14 (stop-loss placed at 135.97)"
+exp2-without-mm,234,2026-12-03 17:27:46.219,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,234,2026-12-03 17:27:46.219,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.38%, sentiment-adjusted +1.52%)"
+exp2-without-mm,234,2026-12-03 17:27:46.220,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,235,2026-12-03 17:27:46.220,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 139.36 > long SMA 137.55, momentum +4.55%, sentiment -0.13 (stop-loss placed at 136.49)"
+exp2-without-mm,235,2026-12-03 17:27:46.220,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.84%, sentiment-adjusted +1.97%)"
+exp2-without-mm,235,2026-12-03 17:27:46.221,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 139.36 > long SMA 137.55, momentum +4.55%, sentiment -0.13 (stop-loss placed at 136.49)"
+exp2-without-mm,235,2026-12-03 17:27:46.221,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,235,2026-12-03 17:27:46.221,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.84%, sentiment-adjusted +1.97%)"
+exp2-without-mm,235,2026-12-03 17:27:46.221,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,236,2026-12-03 17:27:46.222,MomentumTrader,BUY,14,0.65,"uptrend: short SMA 139.28 > long SMA 137.27, momentum +1.74%, sentiment -0.47 (stop-loss placed at 132.80)"
+exp2-without-mm,236,2026-12-03 17:27:46.222,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.78%, sentiment-adjusted -0.30%)"
+exp2-without-mm,236,2026-12-03 17:27:46.223,MomentumTrader,BUY,14,0.65,"uptrend: short SMA 139.28 > long SMA 137.27, momentum +1.74%, sentiment -0.47 (stop-loss placed at 132.80)"
+exp2-without-mm,236,2026-12-03 17:27:46.223,HFTrader,BUY,5,0.60,"short-term dip: price -2.36 below 3-period mean by 1.50 sigma (sentiment -0.47 → adjusted 1.26 sigma), scalping the bounce"
+exp2-without-mm,236,2026-12-03 17:27:46.223,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.78%, sentiment-adjusted -0.30%)"
+exp2-without-mm,236,2026-12-03 17:27:46.224,HFTrader,BUY,5,0.60,"short-term dip: price -2.36 below 3-period mean by 1.50 sigma (sentiment -0.47 → adjusted 1.26 sigma), scalping the bounce"
+exp2-without-mm,237,2026-12-03 17:27:46.224,MomentumTrader,BUY,14,0.61,"uptrend: short SMA 138.78 > long SMA 137.10, momentum +1.22%, sentiment -0.43 (stop-loss placed at 132.84)"
+exp2-without-mm,237,2026-12-03 17:27:46.224,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.60%, sentiment-adjusted -0.18%)"
+exp2-without-mm,237,2026-12-03 17:27:46.225,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,237,2026-12-03 17:27:46.225,MomentumTrader,BUY,14,0.61,"uptrend: short SMA 138.78 > long SMA 137.10, momentum +1.22%, sentiment -0.43 (stop-loss placed at 132.84)"
+exp2-without-mm,237,2026-12-03 17:27:46.225,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.60%, sentiment-adjusted -0.18%)"
+exp2-without-mm,237,2026-12-03 17:27:46.226,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,248,2026-12-03 17:27:46.226,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 139.77 > long SMA 137.67, momentum +5.68%, sentiment -0.13 (stop-loss placed at 136.79)"
+exp2-without-mm,248,2026-12-03 17:27:46.227,ValueTrader,SELL,15,0.62,"overvalued: price 2.47% above 20-period average (sentiment -0.13), taking profit"
+exp2-without-mm,248,2026-12-03 17:27:46.227,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 139.77 > long SMA 137.67, momentum +5.68%, sentiment -0.13 (stop-loss placed at 136.79)"
+exp2-without-mm,248,2026-12-03 17:27:46.227,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,248,2026-12-03 17:27:46.227,ValueTrader,SELL,15,0.62,"overvalued: price 2.47% above 20-period average (sentiment -0.13), taking profit"
+exp2-without-mm,248,2026-12-03 17:27:46.228,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,249,2026-12-03 17:27:46.228,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 140.60 > long SMA 137.80, momentum +5.66%, sentiment -0.12 (stop-loss placed at 137.82)"
+exp2-without-mm,249,2026-12-03 17:27:46.228,ValueTrader,SELL,15,0.73,"overvalued: price 3.01% above 20-period average (sentiment -0.12), taking profit"
+exp2-without-mm,249,2026-12-03 17:27:46.228,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 140.60 > long SMA 137.80, momentum +5.66%, sentiment -0.12 (stop-loss placed at 137.82)"
+exp2-without-mm,249,2026-12-03 17:27:46.230,HFTrader,SELL,5,0.60,"short-term spike: price 0.73 above 3-period mean by 1.32 sigma (sentiment -0.12 → adjusted 1.38 sigma), taking profit"
+exp2-without-mm,249,2026-12-03 17:27:46.230,ValueTrader,SELL,15,0.73,"overvalued: price 3.01% above 20-period average (sentiment -0.12), taking profit"
+exp2-without-mm,249,2026-12-03 17:27:46.231,HFTrader,SELL,5,0.60,"short-term spike: price 0.73 above 3-period mean by 1.32 sigma (sentiment -0.12 → adjusted 1.38 sigma), taking profit"
+exp2-without-mm,250,2026-12-03 17:27:46.231,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 140.73 > long SMA 137.73, momentum +3.53%, sentiment -0.11 (stop-loss placed at 135.51)"
+exp2-without-mm,250,2026-12-03 17:27:46.231,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.13%, sentiment-adjusted +1.24%)"
+exp2-without-mm,250,2026-12-03 17:27:46.232,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 140.73 > long SMA 137.73, momentum +3.53%, sentiment -0.11 (stop-loss placed at 135.51)"
+exp2-without-mm,250,2026-12-03 17:27:46.232,HFTrader,BUY,5,0.60,"short-term dip: price -1.23 below 3-period mean by 1.13 sigma (sentiment -0.11 → adjusted 1.07 sigma), scalping the bounce"
+exp2-without-mm,250,2026-12-03 17:27:46.232,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.13%, sentiment-adjusted +1.24%)"
+exp2-without-mm,250,2026-12-03 17:27:46.233,HFTrader,BUY,5,0.60,"short-term dip: price -1.23 below 3-period mean by 1.13 sigma (sentiment -0.11 → adjusted 1.07 sigma), scalping the bounce"
+exp2-without-mm,251,2026-12-03 17:27:46.236,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 140.85 > long SMA 137.97, momentum +4.04%, sentiment -0.10 (stop-loss placed at 136.29)"
+exp2-without-mm,251,2026-12-03 17:27:46.236,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.60%, sentiment-adjusted +1.70%)"
+exp2-without-mm,251,2026-12-03 17:27:46.237,MomentumTrader,BUY,18,0.89,"uptrend: short SMA 140.85 > long SMA 137.97, momentum +4.04%, sentiment -0.10 (stop-loss placed at 136.29)"
+exp2-without-mm,251,2026-12-03 17:27:46.237,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,251,2026-12-03 17:27:46.237,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.60%, sentiment-adjusted +1.70%)"
+exp2-without-mm,251,2026-12-03 17:27:46.238,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,252,2026-12-03 17:27:46.238,MomentumTrader,BUY,16,0.72,"uptrend: short SMA 140.50 > long SMA 138.12, momentum +1.79%, sentiment -0.09 (stop-loss placed at 135.03)"
+exp2-without-mm,252,2026-12-03 17:27:46.239,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.67%, sentiment-adjusted +0.76%)"
+exp2-without-mm,252,2026-12-03 17:27:46.239,MomentumTrader,BUY,16,0.72,"uptrend: short SMA 140.50 > long SMA 138.12, momentum +1.79%, sentiment -0.09 (stop-loss placed at 135.03)"
+exp2-without-mm,252,2026-12-03 17:27:46.239,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,252,2026-12-03 17:27:46.239,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.67%, sentiment-adjusted +0.76%)"
+exp2-without-mm,252,2026-12-03 17:27:46.240,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,253,2026-12-03 17:27:46.240,MomentumTrader,BUY,17,0.84,"uptrend: short SMA 140.47 > long SMA 138.61, momentum +2.98%, sentiment -0.08 (stop-loss placed at 136.62)"
+exp2-without-mm,253,2026-12-03 17:27:46.240,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.79%, sentiment-adjusted +1.87%)"
+exp2-without-mm,253,2026-12-03 17:27:46.241,MomentumTrader,BUY,17,0.84,"uptrend: short SMA 140.47 > long SMA 138.61, momentum +2.98%, sentiment -0.08 (stop-loss placed at 136.62)"
+exp2-without-mm,253,2026-12-03 17:27:46.241,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,253,2026-12-03 17:27:46.241,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.79%, sentiment-adjusted +1.87%)"
+exp2-without-mm,253,2026-12-03 17:27:46.241,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,254,2026-12-03 17:27:46.242,MomentumTrader,BUY,17,0.79,"uptrend: short SMA 140.34 > long SMA 139.08, momentum +2.52%, sentiment -0.07 (stop-loss placed at 137.17)"
+exp2-without-mm,254,2026-12-03 17:27:46.242,MomentumTrader,BUY,17,0.79,"uptrend: short SMA 140.34 > long SMA 139.08, momentum +2.52%, sentiment -0.07 (stop-loss placed at 137.17)"
+exp2-without-mm,254,2026-12-03 17:27:46.243,ValueTrader,SELL,15,0.54,"overvalued: price 2.15% above 20-period average (sentiment -0.07), taking profit"
+exp2-without-mm,254,2026-12-03 17:27:46.243,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,254,2026-12-03 17:27:46.243,ValueTrader,SELL,15,0.54,"overvalued: price 2.15% above 20-period average (sentiment -0.07), taking profit"
+exp2-without-mm,254,2026-12-03 17:27:46.243,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,265,2026-12-03 17:27:46.243,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 128.15 < long SMA 133.94, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,265,2026-12-03 17:27:46.244,ValueTrader,BUY,7,0.90,"undervalued: price 6.40% below 20-period average (sentiment -0.20 tilts threshold by -0.20%), betting on mean reversion"
+exp2-without-mm,265,2026-12-03 17:27:46.244,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 128.15 < long SMA 133.94, sentiment -0.20 (protective stop cancelled)"
+exp2-without-mm,265,2026-12-03 17:27:46.244,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,265,2026-12-03 17:27:46.244,ValueTrader,BUY,7,0.90,"undervalued: price 6.40% below 20-period average (sentiment -0.20 tilts threshold by -0.20%), betting on mean reversion"
+exp2-without-mm,266,2026-12-03 17:27:46.244,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 127.39 < long SMA 132.99, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,265,2026-12-03 17:27:46.244,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,266,2026-12-03 17:27:46.245,ValueTrader,BUY,7,0.90,"undervalued: price 6.46% below 20-period average (sentiment -0.18 tilts threshold by -0.18%), betting on mean reversion"
+exp2-without-mm,266,2026-12-03 17:27:46.245,MomentumTrader,SELL,10,0.52,"downtrend: short SMA 127.39 < long SMA 132.99, sentiment -0.18 (protective stop cancelled)"
+exp2-without-mm,266,2026-12-03 17:27:46.245,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,266,2026-12-03 17:27:46.245,ValueTrader,BUY,7,0.90,"undervalued: price 6.46% below 20-period average (sentiment -0.18 tilts threshold by -0.18%), betting on mean reversion"
+exp2-without-mm,267,2026-12-03 17:27:46.245,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.76 < long SMA 132.06, sentiment -0.16 (protective stop cancelled)"
+exp2-without-mm,266,2026-12-03 17:27:46.246,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,267,2026-12-03 17:27:46.246,ValueTrader,BUY,7,0.90,"undervalued: price 6.64% below 20-period average (sentiment -0.16 tilts threshold by -0.16%), betting on mean reversion"
+exp2-without-mm,267,2026-12-03 17:27:46.246,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.76 < long SMA 132.06, sentiment -0.16 (protective stop cancelled)"
+exp2-without-mm,267,2026-12-03 17:27:46.246,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,267,2026-12-03 17:27:46.246,ValueTrader,BUY,7,0.90,"undervalued: price 6.64% below 20-period average (sentiment -0.16 tilts threshold by -0.16%), betting on mean reversion"
+exp2-without-mm,268,2026-12-03 17:27:46.246,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.64 < long SMA 131.15, sentiment -0.14 (protective stop cancelled)"
+exp2-without-mm,267,2026-12-03 17:27:46.247,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,268,2026-12-03 17:27:46.247,ValueTrader,BUY,7,0.90,"undervalued: price 4.62% below 20-period average (sentiment -0.14 tilts threshold by -0.14%), betting on mean reversion"
+exp2-without-mm,268,2026-12-03 17:27:46.247,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.64 < long SMA 131.15, sentiment -0.14 (protective stop cancelled)"
+exp2-without-mm,268,2026-12-03 17:27:46.247,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,268,2026-12-03 17:27:46.247,ValueTrader,BUY,7,0.90,"undervalued: price 4.62% below 20-period average (sentiment -0.14 tilts threshold by -0.14%), betting on mean reversion"
+exp2-without-mm,269,2026-12-03 17:27:46.247,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.82 < long SMA 130.28, sentiment -0.13 (protective stop cancelled)"
+exp2-without-mm,268,2026-12-03 17:27:46.248,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,269,2026-12-03 17:27:46.248,ValueTrader,BUY,7,0.75,"undervalued: price 3.36% below 20-period average (sentiment -0.13 tilts threshold by -0.13%), betting on mean reversion"
+exp2-without-mm,269,2026-12-03 17:27:46.248,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.82 < long SMA 130.28, sentiment -0.13 (protective stop cancelled)"
+exp2-without-mm,269,2026-12-03 17:27:46.248,HFTrader,SELL,5,0.60,"short-term spike: price 1.37 above 3-period mean by 1.27 sigma (sentiment -0.13 → adjusted 1.33 sigma), taking profit"
+exp2-without-mm,269,2026-12-03 17:27:46.248,ValueTrader,BUY,7,0.75,"undervalued: price 3.36% below 20-period average (sentiment -0.13 tilts threshold by -0.13%), betting on mean reversion"
+exp2-without-mm,270,2026-12-03 17:27:46.248,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.96 < long SMA 129.81, sentiment -0.12 (protective stop cancelled)"
+exp2-without-mm,269,2026-12-03 17:27:46.249,HFTrader,SELL,5,0.60,"short-term spike: price 1.37 above 3-period mean by 1.27 sigma (sentiment -0.13 → adjusted 1.33 sigma), taking profit"
+exp2-without-mm,270,2026-12-03 17:27:46.249,ValueTrader,BUY,7,0.77,"undervalued: price 3.44% below 20-period average (sentiment -0.12 tilts threshold by -0.12%), betting on mean reversion"
+exp2-without-mm,270,2026-12-03 17:27:46.249,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 126.96 < long SMA 129.81, sentiment -0.12 (protective stop cancelled)"
+exp2-without-mm,270,2026-12-03 17:27:46.249,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,270,2026-12-03 17:27:46.249,ValueTrader,BUY,7,0.77,"undervalued: price 3.44% below 20-period average (sentiment -0.12 tilts threshold by -0.12%), betting on mean reversion"
+exp2-without-mm,271,2026-12-03 17:27:46.249,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 127.40 < long SMA 129.37, sentiment -0.10 (protective stop cancelled)"
+exp2-without-mm,270,2026-12-03 17:27:46.250,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,271,2026-12-03 17:27:46.250,ValueTrader,BUY,7,0.55,"undervalued: price 2.38% below 20-period average (sentiment -0.10 tilts threshold by -0.10%), betting on mean reversion"
+exp2-without-mm,271,2026-12-03 17:27:46.250,MomentumTrader,SELL,10,0.53,"downtrend: short SMA 127.40 < long SMA 129.37, sentiment -0.10 (protective stop cancelled)"
+exp2-without-mm,271,2026-12-03 17:27:46.250,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,271,2026-12-03 17:27:46.250,ValueTrader,BUY,7,0.55,"undervalued: price 2.38% below 20-period average (sentiment -0.10 tilts threshold by -0.10%), betting on mean reversion"
+exp2-without-mm,271,2026-12-03 17:27:46.250,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,272,2026-12-03 17:27:46.250,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.82 < long SMA 128.81, sentiment -0.09 (protective stop cancelled)"
+exp2-without-mm,272,2026-12-03 17:27:46.251,ValueTrader,BUY,7,0.64,"undervalued: price 2.78% below 20-period average (sentiment -0.09 tilts threshold by -0.09%), betting on mean reversion"
+exp2-without-mm,272,2026-12-03 17:27:46.251,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.82 < long SMA 128.81, sentiment -0.09 (protective stop cancelled)"
+exp2-without-mm,272,2026-12-03 17:27:46.251,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,272,2026-12-03 17:27:46.251,ValueTrader,BUY,7,0.64,"undervalued: price 2.78% below 20-period average (sentiment -0.09 tilts threshold by -0.09%), betting on mean reversion"
+exp2-without-mm,273,2026-12-03 17:27:46.252,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.73 < long SMA 128.15, sentiment -0.08 (protective stop cancelled)"
+exp2-without-mm,272,2026-12-03 17:27:46.252,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,273,2026-12-03 17:27:46.252,ValueTrader,BUY,7,0.61,"undervalued: price 2.63% below 20-period average (sentiment -0.08 tilts threshold by -0.08%), betting on mean reversion"
+exp2-without-mm,273,2026-12-03 17:27:46.252,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.73 < long SMA 128.15, sentiment -0.08 (protective stop cancelled)"
+exp2-without-mm,273,2026-12-03 17:27:46.253,ValueTrader,BUY,7,0.61,"undervalued: price 2.63% below 20-period average (sentiment -0.08 tilts threshold by -0.08%), betting on mean reversion"
+exp2-without-mm,273,2026-12-03 17:27:46.252,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,273,2026-12-03 17:27:46.253,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,274,2026-12-03 17:27:46.253,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.73 < long SMA 127.88, sentiment -0.08 (protective stop cancelled)"
+exp2-without-mm,274,2026-12-03 17:27:46.253,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.73 < long SMA 127.88, sentiment -0.08 (protective stop cancelled)"
+exp2-without-mm,274,2026-12-03 17:27:46.254,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.01%, sentiment-adjusted -0.93%)"
+exp2-without-mm,274,2026-12-03 17:27:46.254,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.01%, sentiment-adjusted -0.93%)"
+exp2-without-mm,274,2026-12-03 17:27:46.254,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,274,2026-12-03 17:27:46.254,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,275,2026-12-03 17:27:46.255,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,275,2026-12-03 17:27:46.255,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,275,2026-12-03 17:27:46.255,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.81%, sentiment-adjusted -1.75%)"
+exp2-without-mm,275,2026-12-03 17:27:46.255,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.81%, sentiment-adjusted -1.75%)"
+exp2-without-mm,275,2026-12-03 17:27:46.255,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,275,2026-12-03 17:27:46.255,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,276,2026-12-03 17:27:46.256,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.19 < long SMA 127.33, sentiment -0.06 (protective stop cancelled)"
+exp2-without-mm,276,2026-12-03 17:27:46.256,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 127.19 < long SMA 127.33, sentiment -0.06 (protective stop cancelled)"
+exp2-without-mm,276,2026-12-03 17:27:46.256,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.84%, sentiment-adjusted -1.78%)"
+exp2-without-mm,276,2026-12-03 17:27:46.256,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.84%, sentiment-adjusted -1.78%)"
+exp2-without-mm,276,2026-12-03 17:27:46.256,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,276,2026-12-03 17:27:46.256,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,277,2026-12-03 17:27:46.257,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.95 < long SMA 127.18, sentiment -0.06 (protective stop cancelled)"
+exp2-without-mm,277,2026-12-03 17:27:46.257,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.95 < long SMA 127.18, sentiment -0.06 (protective stop cancelled)"
+exp2-without-mm,277,2026-12-03 17:27:46.257,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.69%, sentiment-adjusted -1.64%)"
+exp2-without-mm,277,2026-12-03 17:27:46.257,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.69%, sentiment-adjusted -1.64%)"
+exp2-without-mm,277,2026-12-03 17:27:46.257,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,277,2026-12-03 17:27:46.257,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,278,2026-12-03 17:27:46.258,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.99 < long SMA 127.12, sentiment -0.05 (protective stop cancelled)"
+exp2-without-mm,278,2026-12-03 17:27:46.258,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.99 < long SMA 127.12, sentiment -0.05 (protective stop cancelled)"
+exp2-without-mm,278,2026-12-03 17:27:46.258,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.60%, sentiment-adjusted -0.55%)"
+exp2-without-mm,278,2026-12-03 17:27:46.258,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.60%, sentiment-adjusted -0.55%)"
+exp2-without-mm,278,2026-12-03 17:27:46.258,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,278,2026-12-03 17:27:46.259,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,279,2026-12-03 17:27:46.259,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.50 < long SMA 127.02, sentiment -0.04 (protective stop cancelled)"
+exp2-without-mm,279,2026-12-03 17:27:46.259,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.50 < long SMA 127.02, sentiment -0.04 (protective stop cancelled)"
+exp2-without-mm,279,2026-12-03 17:27:46.259,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.32%, sentiment-adjusted -1.28%)"
+exp2-without-mm,279,2026-12-03 17:27:46.259,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.32%, sentiment-adjusted -1.28%)"
+exp2-without-mm,279,2026-12-03 17:27:46.259,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,279,2026-12-03 17:27:46.260,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,280,2026-12-03 17:27:46.260,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.14 < long SMA 126.90, sentiment -0.04 (protective stop cancelled)"
+exp2-without-mm,280,2026-12-03 17:27:46.260,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.14 < long SMA 126.90, sentiment -0.04 (protective stop cancelled)"
+exp2-without-mm,280,2026-12-03 17:27:46.260,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.64%, sentiment-adjusted -1.60%)"
+exp2-without-mm,280,2026-12-03 17:27:46.260,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.64%, sentiment-adjusted -1.60%)"
+exp2-without-mm,280,2026-12-03 17:27:46.260,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,280,2026-12-03 17:27:46.261,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,281,2026-12-03 17:27:46.261,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.08 < long SMA 126.89, sentiment -0.04 (protective stop cancelled)"
+exp2-without-mm,281,2026-12-03 17:27:46.261,MomentumTrader,SELL,10,0.54,"downtrend: short SMA 126.08 < long SMA 126.89, sentiment -0.04 (protective stop cancelled)"
+exp2-without-mm,281,2026-12-03 17:27:46.261,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.68%, sentiment-adjusted -0.64%)"
+exp2-without-mm,281,2026-12-03 17:27:46.261,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.68%, sentiment-adjusted -0.64%)"
+exp2-without-mm,281,2026-12-03 17:27:46.261,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,281,2026-12-03 17:27:46.262,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,282,2026-12-03 17:27:46.262,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 125.59 < long SMA 126.79, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,282,2026-12-03 17:27:46.262,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 125.59 < long SMA 126.79, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,282,2026-12-03 17:27:46.262,ValueTrader,BUY,7,0.58,"undervalued: price 2.41% below 20-period average (sentiment -0.03 tilts threshold by -0.03%), betting on mean reversion"
+exp2-without-mm,282,2026-12-03 17:27:46.262,ValueTrader,BUY,7,0.58,"undervalued: price 2.41% below 20-period average (sentiment -0.03 tilts threshold by -0.03%), betting on mean reversion"
+exp2-without-mm,282,2026-12-03 17:27:46.262,HFTrader,BUY,5,0.60,"short-term dip: price -1.28 below 3-period mean by 1.12 sigma (sentiment -0.03 → adjusted 1.10 sigma), scalping the bounce"
+exp2-without-mm,282,2026-12-03 17:27:46.263,HFTrader,BUY,5,0.60,"short-term dip: price -1.28 below 3-period mean by 1.12 sigma (sentiment -0.03 → adjusted 1.10 sigma), scalping the bounce"
+exp2-without-mm,283,2026-12-03 17:27:46.263,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.82 < long SMA 126.52, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,283,2026-12-03 17:27:46.263,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.82 < long SMA 126.52, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,283,2026-12-03 17:27:46.263,ValueTrader,BUY,7,0.61,"undervalued: price 2.58% below 20-period average (sentiment -0.03 tilts threshold by -0.03%), betting on mean reversion"
+exp2-without-mm,283,2026-12-03 17:27:46.263,ValueTrader,BUY,7,0.61,"undervalued: price 2.58% below 20-period average (sentiment -0.03 tilts threshold by -0.03%), betting on mean reversion"
+exp2-without-mm,283,2026-12-03 17:27:46.263,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,283,2026-12-03 17:27:46.263,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,284,2026-12-03 17:27:46.264,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.59 < long SMA 126.27, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,284,2026-12-03 17:27:46.264,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.59 < long SMA 126.27, sentiment -0.03 (protective stop cancelled)"
+exp2-without-mm,284,2026-12-03 17:27:46.264,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.36%, sentiment-adjusted -1.34%)"
+exp2-without-mm,284,2026-12-03 17:27:46.264,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.36%, sentiment-adjusted -1.34%)"
+exp2-without-mm,284,2026-12-03 17:27:46.264,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,284,2026-12-03 17:27:46.264,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,285,2026-12-03 17:27:46.264,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.39 < long SMA 126.04, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,285,2026-12-03 17:27:46.265,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.39 < long SMA 126.04, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,285,2026-12-03 17:27:46.265,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.72%, sentiment-adjusted -1.69%)"
+exp2-without-mm,285,2026-12-03 17:27:46.265,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.72%, sentiment-adjusted -1.69%)"
+exp2-without-mm,285,2026-12-03 17:27:46.265,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,285,2026-12-03 17:27:46.265,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,286,2026-12-03 17:27:46.265,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 123.99 < long SMA 125.75, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,286,2026-12-03 17:27:46.266,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 123.99 < long SMA 125.75, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,286,2026-12-03 17:27:46.266,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.59%, sentiment-adjusted -1.57%)"
+exp2-without-mm,286,2026-12-03 17:27:46.266,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -1.59%, sentiment-adjusted -1.57%)"
+exp2-without-mm,286,2026-12-03 17:27:46.266,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,286,2026-12-03 17:27:46.266,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,287,2026-12-03 17:27:46.266,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.43 < long SMA 125.66, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,287,2026-12-03 17:27:46.266,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 124.43 < long SMA 125.66, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,287,2026-12-03 17:27:46.267,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.22%, sentiment-adjusted -0.20%)"
+exp2-without-mm,287,2026-12-03 17:27:46.267,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.22%, sentiment-adjusted -0.20%)"
+exp2-without-mm,287,2026-12-03 17:27:46.267,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,287,2026-12-03 17:27:46.267,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,288,2026-12-03 17:27:46.268,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 125.22 < long SMA 125.68, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,288,2026-12-03 17:27:46.268,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 125.22 < long SMA 125.68, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,288,2026-12-03 17:27:46.268,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.84%, sentiment-adjusted +0.85%)"
+exp2-without-mm,288,2026-12-03 17:27:46.268,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.84%, sentiment-adjusted +0.85%)"
+exp2-without-mm,288,2026-12-03 17:27:46.269,HFTrader,SELL,5,0.60,"short-term spike: price 1.47 above 3-period mean by 1.14 sigma (sentiment -0.02 → adjusted 1.15 sigma), taking profit"
+exp2-without-mm,288,2026-12-03 17:27:46.269,HFTrader,SELL,5,0.60,"short-term spike: price 1.47 above 3-period mean by 1.14 sigma (sentiment -0.02 → adjusted 1.15 sigma), taking profit"
+exp2-without-mm,289,2026-12-03 17:27:46.269,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 125.37 < long SMA 125.49, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,289,2026-12-03 17:27:46.269,MomentumTrader,SELL,10,0.55,"downtrend: short SMA 125.37 < long SMA 125.49, sentiment -0.02 (protective stop cancelled)"
+exp2-without-mm,289,2026-12-03 17:27:46.269,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.49%, sentiment-adjusted -0.47%)"
+exp2-without-mm,289,2026-12-03 17:27:46.269,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.49%, sentiment-adjusted -0.47%)"
+exp2-without-mm,289,2026-12-03 17:27:46.269,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,289,2026-12-03 17:27:46.271,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,290,2026-12-03 17:27:46.271,MomentumTrader,BUY,17,0.72,"uptrend: short SMA 126.01 > long SMA 125.51, momentum +1.73%, sentiment -0.01 (stop-loss placed at 123.46)"
+exp2-without-mm,290,2026-12-03 17:27:46.271,MomentumTrader,BUY,17,0.72,"uptrend: short SMA 126.01 > long SMA 125.51, momentum +1.73%, sentiment -0.01 (stop-loss placed at 123.46)"
+exp2-without-mm,290,2026-12-03 17:27:46.271,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.99%, sentiment-adjusted +1.01%)"
+exp2-without-mm,290,2026-12-03 17:27:46.271,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +0.99%, sentiment-adjusted +1.01%)"
+exp2-without-mm,290,2026-12-03 17:27:46.271,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,290,2026-12-03 17:27:46.272,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,291,2026-12-03 17:27:46.272,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,291,2026-12-03 17:27:46.272,MomentumTrader,HOLD,0,0.00,no clear trend signal
+exp2-without-mm,291,2026-12-03 17:27:46.272,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.43%, sentiment-adjusted -0.42%)"
+exp2-without-mm,291,2026-12-03 17:27:46.272,ValueTrader,HOLD,0,0.00,"price near fair value (deviation -0.43%, sentiment-adjusted -0.42%)"
+exp2-without-mm,291,2026-12-03 17:27:46.272,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,291,2026-12-03 17:27:46.273,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,292,2026-12-03 17:27:46.273,MomentumTrader,BUY,18,0.85,"uptrend: short SMA 126.55 > long SMA 125.52, momentum +3.03%, sentiment -0.01 (stop-loss placed at 123.65)"
+exp2-without-mm,292,2026-12-03 17:27:46.273,MomentumTrader,BUY,18,0.85,"uptrend: short SMA 126.55 > long SMA 125.52, momentum +3.03%, sentiment -0.01 (stop-loss placed at 123.65)"
+exp2-without-mm,292,2026-12-03 17:27:46.273,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.26%, sentiment-adjusted +1.27%)"
+exp2-without-mm,292,2026-12-03 17:27:46.273,ValueTrader,HOLD,0,0.00,"price near fair value (deviation +1.26%, sentiment-adjusted +1.27%)"
+exp2-without-mm,292,2026-12-03 17:27:46.273,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,292,2026-12-03 17:27:46.274,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,293,2026-12-03 17:27:46.274,MomentumTrader,BUY,22,0.95,"uptrend: short SMA 127.97 > long SMA 126.01, momentum +8.98%, sentiment +0.45 (stop-loss placed at 130.32)"
+exp2-without-mm,293,2026-12-03 17:27:46.274,MomentumTrader,BUY,22,0.95,"uptrend: short SMA 127.97 > long SMA 126.01, momentum +8.98%, sentiment +0.45 (stop-loss placed at 130.32)"
+exp2-without-mm,293,2026-12-03 17:27:46.274,ValueTrader,SELL,15,0.90,"overvalued: price 6.41% above 20-period average (sentiment +0.45), taking profit"
+exp2-without-mm,293,2026-12-03 17:27:46.274,ValueTrader,SELL,15,0.90,"overvalued: price 6.41% above 20-period average (sentiment +0.45), taking profit"
+exp2-without-mm,293,2026-12-03 17:27:46.274,HFTrader,SELL,5,0.60,"short-term spike: price 5.30 above 3-period mean by 2.18 sigma (sentiment +0.45 → adjusted 1.95 sigma), taking profit"
+exp2-without-mm,293,2026-12-03 17:27:46.275,HFTrader,SELL,5,0.60,"short-term spike: price 5.30 above 3-period mean by 2.18 sigma (sentiment +0.45 → adjusted 1.95 sigma), taking profit"
+exp2-without-mm,294,2026-12-03 17:27:46.275,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 129.68 > long SMA 126.55, momentum +7.43%, sentiment +0.41 (stop-loss placed at 129.93)"
+exp2-without-mm,294,2026-12-03 17:27:46.275,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 129.68 > long SMA 126.55, momentum +7.43%, sentiment +0.41 (stop-loss placed at 129.93)"
+exp2-without-mm,294,2026-12-03 17:27:46.275,ValueTrader,SELL,15,0.90,"overvalued: price 5.86% above 20-period average (sentiment +0.41), taking profit"
+exp2-without-mm,294,2026-12-03 17:27:46.275,ValueTrader,SELL,15,0.90,"overvalued: price 5.86% above 20-period average (sentiment +0.41), taking profit"
+exp2-without-mm,294,2026-12-03 17:27:46.276,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,294,2026-12-03 17:27:46.276,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,295,2026-12-03 17:27:46.277,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 131.64 > long SMA 127.35, momentum +10.48%, sentiment +0.37 (stop-loss placed at 132.99)"
+exp2-without-mm,295,2026-12-03 17:27:46.277,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 131.64 > long SMA 127.35, momentum +10.48%, sentiment +0.37 (stop-loss placed at 132.99)"
+exp2-without-mm,295,2026-12-03 17:27:46.277,ValueTrader,SELL,15,0.90,"overvalued: price 7.92% above 20-period average (sentiment +0.37), taking profit"
+exp2-without-mm,295,2026-12-03 17:27:46.277,ValueTrader,SELL,15,0.90,"overvalued: price 7.92% above 20-period average (sentiment +0.37), taking profit"
+exp2-without-mm,295,2026-12-03 17:27:46.277,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,295,2026-12-03 17:27:46.278,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,296,2026-12-03 17:27:46.278,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 134.00 > long SMA 128.08, momentum +10.46%, sentiment +0.33 (stop-loss placed at 133.04)"
+exp2-without-mm,296,2026-12-03 17:27:46.279,ValueTrader,SELL,15,0.90,"overvalued: price 7.50% above 20-period average (sentiment +0.33), taking profit"
+exp2-without-mm,296,2026-12-03 17:27:46.279,MomentumTrader,BUY,21,0.95,"uptrend: short SMA 134.00 > long SMA 128.08, momentum +10.46%, sentiment +0.33 (stop-loss placed at 133.04)"
+exp2-without-mm,296,2026-12-03 17:27:46.279,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,296,2026-12-03 17:27:46.279,ValueTrader,SELL,15,0.90,"overvalued: price 7.50% above 20-period average (sentiment +0.33), taking profit"
+exp2-without-mm,297,2026-12-03 17:27:46.279,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 134.99 > long SMA 128.66, momentum +5.15%, sentiment -0.15 (stop-loss placed at 128.44)"
+exp2-without-mm,296,2026-12-03 17:27:46.279,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,297,2026-12-03 17:27:46.280,MomentumTrader,BUY,17,0.88,"uptrend: short SMA 134.99 > long SMA 128.66, momentum +5.15%, sentiment -0.15 (stop-loss placed at 128.44)"
+exp2-without-mm,297,2026-12-03 17:27:46.280,ValueTrader,SELL,15,0.84,"overvalued: price 3.53% above 20-period average (sentiment -0.15), taking profit"
+exp2-without-mm,297,2026-12-03 17:27:46.280,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,297,2026-12-03 17:27:46.280,ValueTrader,SELL,15,0.84,"overvalued: price 3.53% above 20-period average (sentiment -0.15), taking profit"
+exp2-without-mm,298,2026-12-03 17:27:46.280,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 135.08 > long SMA 129.43, momentum +5.93%, sentiment -0.14 (stop-loss placed at 130.75)"
+exp2-without-mm,297,2026-12-03 17:27:46.280,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,298,2026-12-03 17:27:46.281,ValueTrader,SELL,15,0.90,"overvalued: price 5.08% above 20-period average (sentiment -0.14), taking profit"
+exp2-without-mm,298,2026-12-03 17:27:46.281,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 135.08 > long SMA 129.43, momentum +5.93%, sentiment -0.14 (stop-loss placed at 130.75)"
+exp2-without-mm,298,2026-12-03 17:27:46.281,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,298,2026-12-03 17:27:46.281,ValueTrader,SELL,15,0.90,"overvalued: price 5.08% above 20-period average (sentiment -0.14), taking profit"
+exp2-without-mm,298,2026-12-03 17:27:46.281,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,299,2026-12-03 17:27:46.282,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 135.34 > long SMA 130.13, momentum +7.82%, sentiment -0.12 (stop-loss placed at 131.18)"
+exp2-without-mm,299,2026-12-03 17:27:46.282,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 135.34 > long SMA 130.13, momentum +7.82%, sentiment -0.12 (stop-loss placed at 131.18)"
+exp2-without-mm,299,2026-12-03 17:27:46.283,ValueTrader,SELL,15,0.90,"overvalued: price 5.05% above 20-period average (sentiment -0.12), taking profit"
+exp2-without-mm,299,2026-12-03 17:27:46.283,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,299,2026-12-03 17:27:46.283,ValueTrader,SELL,15,0.90,"overvalued: price 5.05% above 20-period average (sentiment -0.12), taking profit"
+exp2-without-mm,299,2026-12-03 17:27:46.284,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,300,2026-12-03 17:27:46.284,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 135.01 > long SMA 130.89, momentum +6.42%, sentiment -0.11 (stop-loss placed at 131.39)"
+exp2-without-mm,300,2026-12-03 17:27:46.285,MomentumTrader,BUY,18,0.88,"uptrend: short SMA 135.01 > long SMA 130.89, momentum +6.42%, sentiment -0.11 (stop-loss placed at 131.39)"
+exp2-without-mm,300,2026-12-03 17:27:46.285,ValueTrader,SELL,15,0.90,"overvalued: price 4.79% above 20-period average (sentiment -0.11), taking profit"
+exp2-without-mm,300,2026-12-03 17:27:46.285,HFTrader,HOLD,0,0.00,no scalping signal
+exp2-without-mm,300,2026-12-03 17:27:46.286,ValueTrader,SELL,15,0.90,"overvalued: price 4.79% above 20-period average (sentiment -0.11), taking profit"
+exp2-without-mm,300,2026-12-03 17:27:46.286,HFTrader,HOLD,0,0.00,no scalping signal

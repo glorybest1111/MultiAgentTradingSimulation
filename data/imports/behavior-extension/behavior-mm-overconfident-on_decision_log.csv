@@ -1,0 +1,1101 @@
+experiment,tick,time,agent,action,quantity,confidence,reason
+behavior-mm-overconfident-on,1,2026-12-03 17:26:46.033,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0000 | turnover 0/60 | stop=off
+behavior-mm-overconfident-on,1,2026-12-03 17:26:46.034,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0000 | turnover 0/60 | stop=off
+behavior-mm-overconfident-on,1,2026-12-03 17:26:46.035,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0000 | turnover 0/60 | stop=off
+behavior-mm-overconfident-on,1,2026-12-03 17:26:46.035,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0000 | turnover 0/60 | stop=off
+behavior-mm-overconfident-on,1,2026-12-03 17:26:46.035,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.63 / ask 151.67 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.65)"
+behavior-mm-overconfident-on,2,2026-12-03 17:26:46.036,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 0/120 | stop=off
+behavior-mm-overconfident-on,2,2026-12-03 17:26:46.036,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 0/120 | stop=off
+behavior-mm-overconfident-on,2,2026-12-03 17:26:46.036,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 0/120 | stop=off
+behavior-mm-overconfident-on,2,2026-12-03 17:26:46.036,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 0/120 | stop=off
+behavior-mm-overconfident-on,2,2026-12-03 17:26:46.037,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.88 / ask 149.92 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 149.90)"
+behavior-mm-overconfident-on,3,2026-12-03 17:26:46.037,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/180 | stop=off
+behavior-mm-overconfident-on,3,2026-12-03 17:26:46.037,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/180 | stop=off
+behavior-mm-overconfident-on,3,2026-12-03 17:26:46.038,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/180 | stop=off
+behavior-mm-overconfident-on,3,2026-12-03 17:26:46.038,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/180 | stop=off
+behavior-mm-overconfident-on,3,2026-12-03 17:26:46.038,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.08 / ask 151.12 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.06)"
+behavior-mm-overconfident-on,4,2026-12-03 17:26:46.038,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 0/240 | stop=off
+behavior-mm-overconfident-on,4,2026-12-03 17:26:46.039,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 0/240 | stop=off
+behavior-mm-overconfident-on,4,2026-12-03 17:26:46.039,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 0/240 | stop=off
+behavior-mm-overconfident-on,4,2026-12-03 17:26:46.039,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 0/240 | stop=off
+behavior-mm-overconfident-on,4,2026-12-03 17:26:46.039,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.70 / ask 150.74 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.68)"
+behavior-mm-overconfident-on,5,2026-12-03 17:26:46.040,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 0/300 | stop=off
+behavior-mm-overconfident-on,5,2026-12-03 17:26:46.040,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 0/300 | stop=off
+behavior-mm-overconfident-on,5,2026-12-03 17:26:46.040,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 0/300 | stop=off
+behavior-mm-overconfident-on,5,2026-12-03 17:26:46.040,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 0/300 | stop=off
+behavior-mm-overconfident-on,5,2026-12-03 17:26:46.041,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.10 / ask 150.14 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.08)"
+behavior-mm-overconfident-on,6,2026-12-03 17:26:46.041,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0004 | turnover 0/360 | stop=off
+behavior-mm-overconfident-on,6,2026-12-03 17:26:46.042,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0004 | turnover 0/360 | stop=off
+behavior-mm-overconfident-on,6,2026-12-03 17:26:46.042,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0004 | turnover 0/360 | stop=off
+behavior-mm-overconfident-on,6,2026-12-03 17:26:46.043,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0004 | turnover 0/360 | stop=off
+behavior-mm-overconfident-on,6,2026-12-03 17:26:46.043,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.51 / ask 152.55 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 152.45)"
+behavior-mm-overconfident-on,7,2026-12-03 17:26:46.043,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 0/420 | stop=off
+behavior-mm-overconfident-on,7,2026-12-03 17:26:46.044,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 0/420 | stop=off
+behavior-mm-overconfident-on,7,2026-12-03 17:26:46.044,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 0/420 | stop=off
+behavior-mm-overconfident-on,7,2026-12-03 17:26:46.044,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 0/420 | stop=off
+behavior-mm-overconfident-on,7,2026-12-03 17:26:46.045,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.13 / ask 153.17 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 153.11)"
+behavior-mm-overconfident-on,8,2026-12-03 17:26:46.045,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/480 | stop=off
+behavior-mm-overconfident-on,8,2026-12-03 17:26:46.045,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/480 | stop=off
+behavior-mm-overconfident-on,8,2026-12-03 17:26:46.045,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/480 | stop=off
+behavior-mm-overconfident-on,8,2026-12-03 17:26:46.046,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/480 | stop=off
+behavior-mm-overconfident-on,8,2026-12-03 17:26:46.046,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.04 / ask 151.08 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.06)"
+behavior-mm-overconfident-on,9,2026-12-03 17:26:46.046,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 0/540 | stop=off
+behavior-mm-overconfident-on,9,2026-12-03 17:26:46.047,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 0/540 | stop=off
+behavior-mm-overconfident-on,9,2026-12-03 17:26:46.047,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 0/540 | stop=off
+behavior-mm-overconfident-on,9,2026-12-03 17:26:46.047,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 0/540 | stop=off
+behavior-mm-overconfident-on,9,2026-12-03 17:26:46.047,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.87 / ask 151.91 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.85)"
+behavior-mm-overconfident-on,10,2026-12-03 17:26:46.048,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 0/600 | stop=off
+behavior-mm-overconfident-on,10,2026-12-03 17:26:46.048,overconfident#2,BUY,64,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=0 bars | stop=139.28 (-10%)
+behavior-mm-overconfident-on,10,2026-12-03 17:26:46.048,overconfident#3,BUY,64,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=0 bars | stop=139.28 (-10%)
+behavior-mm-overconfident-on,10,2026-12-03 17:26:46.048,overconfident#4,BUY,64,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=0 bars | stop=139.28 (-10%)
+behavior-mm-overconfident-on,10,2026-12-03 17:26:46.050,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.19 / ask 154.23 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.13)"
+behavior-mm-overconfident-on,11,2026-12-03 17:26:46.050,overconfident#1,BUY,39,0.70,"add-on: price above avg cost, combinedSignal=+0.0031 | stop=138.58 (-10%)"
+behavior-mm-overconfident-on,11,2026-12-03 17:26:46.050,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0031 | turnover 9904/660 | stop=on
+behavior-mm-overconfident-on,11,2026-12-03 17:26:46.051,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0031 | turnover 9904/660 | stop=on
+behavior-mm-overconfident-on,11,2026-12-03 17:26:46.052,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0031 | turnover 9904/660 | stop=on
+behavior-mm-overconfident-on,11,2026-12-03 17:26:46.052,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.43 / ask 153.47 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 153.37)"
+behavior-mm-overconfident-on,12,2026-12-03 17:26:46.052,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0022 | turnover 6005/721 | stop=on
+behavior-mm-overconfident-on,12,2026-12-03 17:26:46.053,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0022 | turnover 9904/720 | stop=on
+behavior-mm-overconfident-on,12,2026-12-03 17:26:46.053,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0022 | turnover 9904/720 | stop=on
+behavior-mm-overconfident-on,12,2026-12-03 17:26:46.053,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0022 | turnover 9904/720 | stop=on
+behavior-mm-overconfident-on,12,2026-12-03 17:26:46.054,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.16 / ask 155.20 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 155.06)"
+behavior-mm-overconfident-on,13,2026-12-03 17:26:46.054,overconfident#1,SELL,40,0.80,"take-gain 3.17% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,13,2026-12-03 17:26:46.054,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0007 | turnover 9904/780 | stop=on
+behavior-mm-overconfident-on,13,2026-12-03 17:26:46.054,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0007 | turnover 9904/780 | stop=on
+behavior-mm-overconfident-on,13,2026-12-03 17:26:46.055,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0007 | turnover 9904/780 | stop=on
+behavior-mm-overconfident-on,13,2026-12-03 17:26:46.055,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.96 / ask 158.00 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 157.90)"
+behavior-mm-overconfident-on,14,2026-12-03 17:26:46.055,overconfident#1,SELL,20,0.80,"take-gain 3.00% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,14,2026-12-03 17:26:46.056,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 9904/840 | stop=on
+behavior-mm-overconfident-on,14,2026-12-03 17:26:46.056,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 9904/840 | stop=on
+behavior-mm-overconfident-on,14,2026-12-03 17:26:46.056,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 9904/840 | stop=on
+behavior-mm-overconfident-on,14,2026-12-03 17:26:46.057,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.66 / ask 157.70 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 157.64)"
+behavior-mm-overconfident-on,15,2026-12-03 17:26:46.057,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 15474/902 | stop=off
+behavior-mm-overconfident-on,15,2026-12-03 17:26:46.057,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 9904/900 | stop=on
+behavior-mm-overconfident-on,15,2026-12-03 17:26:46.057,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 9904/900 | stop=on
+behavior-mm-overconfident-on,15,2026-12-03 17:26:46.058,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 9904/900 | stop=on
+behavior-mm-overconfident-on,15,2026-12-03 17:26:46.058,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.36 / ask 159.40 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 159.38)"
+behavior-mm-overconfident-on,16,2026-12-03 17:26:46.058,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0015 | turnover 15474/962 | stop=off
+behavior-mm-overconfident-on,16,2026-12-03 17:26:46.058,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0015 | turnover 9904/960 | stop=on
+behavior-mm-overconfident-on,16,2026-12-03 17:26:46.059,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0015 | turnover 9904/960 | stop=on
+behavior-mm-overconfident-on,16,2026-12-03 17:26:46.059,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0015 | turnover 9904/960 | stop=on
+behavior-mm-overconfident-on,16,2026-12-03 17:26:46.059,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.11 / ask 160.15 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 160.13)"
+behavior-mm-overconfident-on,17,2026-12-03 17:26:46.059,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0015 | turnover 15474/1022 | stop=off
+behavior-mm-overconfident-on,17,2026-12-03 17:26:46.060,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0015 | turnover 9904/1020 | stop=on
+behavior-mm-overconfident-on,17,2026-12-03 17:26:46.060,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0015 | turnover 9904/1020 | stop=on
+behavior-mm-overconfident-on,17,2026-12-03 17:26:46.060,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0015 | turnover 9904/1020 | stop=on
+behavior-mm-overconfident-on,17,2026-12-03 17:26:46.060,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.46 / ask 156.50 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 156.48)"
+behavior-mm-overconfident-on,18,2026-12-03 17:26:46.060,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 15474/1082 | stop=off
+behavior-mm-overconfident-on,18,2026-12-03 17:26:46.060,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 9904/1081 | stop=on
+behavior-mm-overconfident-on,18,2026-12-03 17:26:46.061,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 9904/1080 | stop=on
+behavior-mm-overconfident-on,18,2026-12-03 17:26:46.061,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 9904/1079 | stop=on
+behavior-mm-overconfident-on,18,2026-12-03 17:26:46.061,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.17 / ask 154.21 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 154.15)"
+behavior-mm-overconfident-on,19,2026-12-03 17:26:46.062,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 15474/1142 | stop=off
+behavior-mm-overconfident-on,19,2026-12-03 17:26:46.062,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 9904/1141 | stop=on
+behavior-mm-overconfident-on,19,2026-12-03 17:26:46.062,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 9904/1140 | stop=on
+behavior-mm-overconfident-on,19,2026-12-03 17:26:46.062,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 9904/1139 | stop=on
+behavior-mm-overconfident-on,19,2026-12-03 17:26:46.063,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.65 / ask 154.69 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.59)"
+behavior-mm-overconfident-on,20,2026-12-03 17:26:46.063,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 15474/1202 | stop=off
+behavior-mm-overconfident-on,20,2026-12-03 17:26:46.063,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 9904/1201 | stop=on
+behavior-mm-overconfident-on,20,2026-12-03 17:26:46.063,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 9904/1200 | stop=on
+behavior-mm-overconfident-on,20,2026-12-03 17:26:46.064,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 9904/1198 | stop=on
+behavior-mm-overconfident-on,20,2026-12-03 17:26:46.064,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.22 / ask 154.26 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 154.12)"
+behavior-mm-overconfident-on,21,2026-12-03 17:26:46.064,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 15474/1262 | stop=off
+behavior-mm-overconfident-on,21,2026-12-03 17:26:46.065,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 9904/1261 | stop=on
+behavior-mm-overconfident-on,21,2026-12-03 17:26:46.065,overconfident#3,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-overconfident-on,21,2026-12-03 17:26:46.066,overconfident#4,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-overconfident-on,21,2026-12-03 17:26:46.066,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.25 / ask 153.29 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 153.15)"
+behavior-mm-overconfident-on,32,2026-12-03 17:26:46.067,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 15474/1322 | stop=off
+behavior-mm-overconfident-on,32,2026-12-03 17:26:46.067,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 9904/1321 | stop=on
+behavior-mm-overconfident-on,32,2026-12-03 17:26:46.067,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 13886/1320 | stop=on
+behavior-mm-overconfident-on,32,2026-12-03 17:26:46.068,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 13886/1318 | stop=on
+behavior-mm-overconfident-on,32,2026-12-03 17:26:46.068,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.75 / ask 154.79 (half-spread 0.02, inventory -80, sentiment +0.00 shifts centre to 154.61)"
+behavior-mm-overconfident-on,33,2026-12-03 17:26:46.068,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 15474/1382 | stop=off
+behavior-mm-overconfident-on,33,2026-12-03 17:26:46.068,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 9904/1381 | stop=on
+behavior-mm-overconfident-on,33,2026-12-03 17:26:46.068,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 13886/1380 | stop=on
+behavior-mm-overconfident-on,33,2026-12-03 17:26:46.070,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 13886/1378 | stop=on
+behavior-mm-overconfident-on,33,2026-12-03 17:26:46.070,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.44 / ask 154.48 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 154.26)"
+behavior-mm-overconfident-on,34,2026-12-03 17:26:46.070,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 15474/1443 | stop=off
+behavior-mm-overconfident-on,34,2026-12-03 17:26:46.070,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 9904/1442 | stop=on
+behavior-mm-overconfident-on,34,2026-12-03 17:26:46.071,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 13886/1441 | stop=on
+behavior-mm-overconfident-on,34,2026-12-03 17:26:46.071,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 13886/1440 | stop=on
+behavior-mm-overconfident-on,34,2026-12-03 17:26:46.071,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.79 / ask 157.83 (half-spread 0.02, inventory -120, sentiment +0.00 shifts centre to 157.57)"
+behavior-mm-overconfident-on,35,2026-12-03 17:26:46.072,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 15474/1503 | stop=off
+behavior-mm-overconfident-on,35,2026-12-03 17:26:46.072,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 9904/1501 | stop=on
+behavior-mm-overconfident-on,35,2026-12-03 17:26:46.073,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 13886/1500 | stop=on
+behavior-mm-overconfident-on,35,2026-12-03 17:26:46.073,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 13886/1499 | stop=on
+behavior-mm-overconfident-on,35,2026-12-03 17:26:46.073,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.81 / ask 155.85 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 155.63)"
+behavior-mm-overconfident-on,36,2026-12-03 17:26:46.074,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 15474/1563 | stop=off
+behavior-mm-overconfident-on,36,2026-12-03 17:26:46.074,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 9904/1562 | stop=on
+behavior-mm-overconfident-on,36,2026-12-03 17:26:46.074,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 13886/1561 | stop=on
+behavior-mm-overconfident-on,36,2026-12-03 17:26:46.075,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 13886/1561 | stop=on
+behavior-mm-overconfident-on,36,2026-12-03 17:26:46.075,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.28 / ask 158.32 (half-spread 0.02, inventory -120, sentiment +0.00 shifts centre to 158.06)"
+behavior-mm-overconfident-on,37,2026-12-03 17:26:46.076,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 15474/1624 | stop=off
+behavior-mm-overconfident-on,37,2026-12-03 17:26:46.076,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 9904/1621 | stop=on
+behavior-mm-overconfident-on,37,2026-12-03 17:26:46.076,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 13886/1621 | stop=on
+behavior-mm-overconfident-on,37,2026-12-03 17:26:46.076,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 13886/1621 | stop=on
+behavior-mm-overconfident-on,37,2026-12-03 17:26:46.077,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.35 / ask 158.39 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 158.17)"
+behavior-mm-overconfident-on,38,2026-12-03 17:26:46.077,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0039 | turnover 15474/1683 | stop=off
+behavior-mm-overconfident-on,38,2026-12-03 17:26:46.077,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0039 | turnover 9904/1682 | stop=on
+behavior-mm-overconfident-on,38,2026-12-03 17:26:46.078,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0039 | turnover 13886/1679 | stop=on
+behavior-mm-overconfident-on,38,2026-12-03 17:26:46.078,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0039 | turnover 13886/1672 | stop=on
+behavior-mm-overconfident-on,38,2026-12-03 17:26:46.079,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.35 / ask 151.39 (half-spread 0.02, inventory -80, sentiment -0.46 shifts centre to 151.21)"
+behavior-mm-overconfident-on,39,2026-12-03 17:26:46.079,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 15474/1744 | stop=off
+behavior-mm-overconfident-on,39,2026-12-03 17:26:46.079,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 9904/1742 | stop=on
+behavior-mm-overconfident-on,39,2026-12-03 17:26:46.080,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 13886/1741 | stop=on
+behavior-mm-overconfident-on,39,2026-12-03 17:26:46.080,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 13886/1729 | stop=on
+behavior-mm-overconfident-on,39,2026-12-03 17:26:46.080,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.42 / ask 150.46 (half-spread 0.02, inventory -100, sentiment -0.41 shifts centre to 150.24)"
+behavior-mm-overconfident-on,40,2026-12-03 17:26:46.080,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0040 | turnover 15474/1804 | stop=off
+behavior-mm-overconfident-on,40,2026-12-03 17:26:46.080,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0040 | turnover 9904/1802 | stop=on
+behavior-mm-overconfident-on,40,2026-12-03 17:26:46.081,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0040 | turnover 13886/1800 | stop=on
+behavior-mm-overconfident-on,40,2026-12-03 17:26:46.081,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0040 | turnover 13886/1791 | stop=on
+behavior-mm-overconfident-on,40,2026-12-03 17:26:46.081,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.74 / ask 151.78 (half-spread 0.02, inventory -120, sentiment -0.37 shifts centre to 151.52)"
+behavior-mm-overconfident-on,41,2026-12-03 17:26:46.082,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0038 | turnover 15474/1864 | stop=off
+behavior-mm-overconfident-on,41,2026-12-03 17:26:46.082,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0038 | turnover 9904/1862 | stop=on
+behavior-mm-overconfident-on,41,2026-12-03 17:26:46.082,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0038 | turnover 13886/1859 | stop=on
+behavior-mm-overconfident-on,41,2026-12-03 17:26:46.082,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0038 | turnover 13886/1850 | stop=on
+behavior-mm-overconfident-on,41,2026-12-03 17:26:46.083,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.39 / ask 151.43 (half-spread 0.02, inventory -140, sentiment -0.34 shifts centre to 151.13)"
+behavior-mm-overconfident-on,42,2026-12-03 17:26:46.083,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0045 | turnover 15474/1924 | stop=off
+behavior-mm-overconfident-on,42,2026-12-03 17:26:46.083,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0045 | turnover 9904/1922 | stop=on
+behavior-mm-overconfident-on,42,2026-12-03 17:26:46.084,overconfident#3,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-overconfident-on,42,2026-12-03 17:26:46.084,overconfident#4,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-overconfident-on,42,2026-12-03 17:26:46.085,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.80 / ask 152.84 (half-spread 0.02, inventory -160, sentiment -0.30 shifts centre to 152.50)"
+behavior-mm-overconfident-on,43,2026-12-03 17:26:46.085,overconfident#1,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-overconfident-on,43,2026-12-03 17:26:46.085,overconfident#2,SELL,9,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-overconfident-on,43,2026-12-03 17:26:46.086,overconfident#3,SELL,14,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-overconfident-on,43,2026-12-03 17:26:46.086,overconfident#4,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-overconfident-on,43,2026-12-03 17:26:46.087,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.26 / ask 153.30 (half-spread 0.02, inventory -140, sentiment -0.27 shifts centre to 153.00)"
+behavior-mm-overconfident-on,44,2026-12-03 17:26:46.087,overconfident#1,SELL,6,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-overconfident-on,44,2026-12-03 17:26:46.088,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0046 | turnover 11282/2042 | stop=on
+behavior-mm-overconfident-on,44,2026-12-03 17:26:46.088,overconfident#3,SELL,9,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-overconfident-on,44,2026-12-03 17:26:46.088,overconfident#4,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-overconfident-on,44,2026-12-03 17:26:46.088,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.97 / ask 153.01 (half-spread 0.02, inventory -120, sentiment -0.24 shifts centre to 152.75)"
+behavior-mm-overconfident-on,45,2026-12-03 17:26:46.090,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0046 | turnover 20371/2104 | stop=off
+behavior-mm-overconfident-on,45,2026-12-03 17:26:46.090,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0046 | turnover 11282/2102 | stop=on
+behavior-mm-overconfident-on,45,2026-12-03 17:26:46.090,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0046 | turnover 21372/2100 | stop=on
+behavior-mm-overconfident-on,45,2026-12-03 17:26:46.090,overconfident#4,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-overconfident-on,45,2026-12-03 17:26:46.091,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.85 / ask 152.89 (half-spread 0.02, inventory -100, sentiment -0.22 shifts centre to 152.67)"
+behavior-mm-overconfident-on,46,2026-12-03 17:26:46.091,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0047 | turnover 20371/2164 | stop=off
+behavior-mm-overconfident-on,46,2026-12-03 17:26:46.091,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0047 | turnover 11282/2162 | stop=on
+behavior-mm-overconfident-on,46,2026-12-03 17:26:46.092,overconfident#3,SELL,26,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-mm-overconfident-on,46,2026-12-03 17:26:46.092,overconfident#4,SELL,26,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-mm-overconfident-on,46,2026-12-03 17:26:46.093,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.12 / ask 153.16 (half-spread 0.02, inventory -80, sentiment -0.20 shifts centre to 152.98)"
+behavior-mm-overconfident-on,47,2026-12-03 17:26:46.093,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0033 | turnover 20371/2225 | stop=off
+behavior-mm-overconfident-on,47,2026-12-03 17:26:46.093,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0033 | turnover 11282/2222 | stop=on
+behavior-mm-overconfident-on,47,2026-12-03 17:26:46.094,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0033 | turnover 25351/2220 | stop=on
+behavior-mm-overconfident-on,47,2026-12-03 17:26:46.094,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0033 | turnover 33757/2207 | stop=on
+behavior-mm-overconfident-on,47,2026-12-03 17:26:46.094,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.32 / ask 150.36 (half-spread 0.02, inventory -60, sentiment -0.18 shifts centre to 150.22)"
+behavior-mm-overconfident-on,48,2026-12-03 17:26:46.095,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0037 | turnover 20371/2285 | stop=off
+behavior-mm-overconfident-on,48,2026-12-03 17:26:46.095,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0037 | turnover 11282/2282 | stop=on
+behavior-mm-overconfident-on,48,2026-12-03 17:26:46.095,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0037 | turnover 25351/2280 | stop=on
+behavior-mm-overconfident-on,48,2026-12-03 17:26:46.095,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0037 | turnover 33757/2268 | stop=on
+behavior-mm-overconfident-on,48,2026-12-03 17:26:46.096,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.17 / ask 151.21 (half-spread 0.02, inventory -80, sentiment -0.16 shifts centre to 151.03)"
+behavior-mm-overconfident-on,49,2026-12-03 17:26:46.096,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0045 | turnover 20371/2345 | stop=off
+behavior-mm-overconfident-on,49,2026-12-03 17:26:46.096,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0045 | turnover 11282/2342 | stop=on
+behavior-mm-overconfident-on,49,2026-12-03 17:26:46.096,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0045 | turnover 25351/2340 | stop=on
+behavior-mm-overconfident-on,49,2026-12-03 17:26:46.096,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0045 | turnover 33757/2327 | stop=on
+behavior-mm-overconfident-on,49,2026-12-03 17:26:46.097,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.86 / ask 150.90 (half-spread 0.02, inventory -80, sentiment -0.14 shifts centre to 150.72)"
+behavior-mm-overconfident-on,60,2026-12-03 17:26:46.101,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 20371/2405 | stop=off
+behavior-mm-overconfident-on,60,2026-12-03 17:26:46.101,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 11282/2402 | stop=on
+behavior-mm-overconfident-on,60,2026-12-03 17:26:46.101,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 25351/2400 | stop=on
+behavior-mm-overconfident-on,60,2026-12-03 17:26:46.102,overconfident#4,SELL,50,0.85,hard-negative → halve position (overconfident still disbelieves the news)
+behavior-mm-overconfident-on,60,2026-12-03 17:26:46.103,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.18 / ask 149.22 (half-spread 0.02, inventory -80, sentiment -0.22 shifts centre to 149.04)"
+behavior-mm-overconfident-on,61,2026-12-03 17:26:46.103,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0048 | turnover 20371/2465 | stop=off
+behavior-mm-overconfident-on,61,2026-12-03 17:26:46.104,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0048 | turnover 11282/2462 | stop=on
+behavior-mm-overconfident-on,61,2026-12-03 17:26:46.104,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0048 | turnover 25351/2459 | stop=on
+behavior-mm-overconfident-on,61,2026-12-03 17:26:46.104,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0048 | turnover 41212/2445 | stop=on
+behavior-mm-overconfident-on,61,2026-12-03 17:26:46.104,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.20 / ask 150.24 (half-spread 0.02, inventory -100, sentiment -0.20 shifts centre to 150.02)"
+behavior-mm-overconfident-on,62,2026-12-03 17:26:46.105,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0041 | turnover 20371/2525 | stop=off
+behavior-mm-overconfident-on,62,2026-12-03 17:26:46.105,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0041 | turnover 11282/2523 | stop=on
+behavior-mm-overconfident-on,62,2026-12-03 17:26:46.105,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0041 | turnover 25351/2520 | stop=on
+behavior-mm-overconfident-on,62,2026-12-03 17:26:46.106,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0041 | turnover 41212/2506 | stop=on
+behavior-mm-overconfident-on,62,2026-12-03 17:26:46.106,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.54 / ask 151.58 (half-spread 0.02, inventory -120, sentiment -0.18 shifts centre to 151.32)"
+behavior-mm-overconfident-on,63,2026-12-03 17:26:46.107,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 20371/2585 | stop=off
+behavior-mm-overconfident-on,63,2026-12-03 17:26:46.108,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 11282/2583 | stop=on
+behavior-mm-overconfident-on,63,2026-12-03 17:26:46.108,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 25351/2580 | stop=on
+behavior-mm-overconfident-on,63,2026-12-03 17:26:46.108,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 41212/2569 | stop=on
+behavior-mm-overconfident-on,63,2026-12-03 17:26:46.109,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.89 / ask 154.93 (half-spread 0.02, inventory -120, sentiment -0.16 shifts centre to 154.67)"
+behavior-mm-overconfident-on,64,2026-12-03 17:26:46.109,overconfident#1,SELL,33,0.80,"take-gain 2.98% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,64,2026-12-03 17:26:46.109,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0007 | turnover 11282/2646 | stop=on
+behavior-mm-overconfident-on,64,2026-12-03 17:26:46.110,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0007 | turnover 25351/2642 | stop=on
+behavior-mm-overconfident-on,64,2026-12-03 17:26:46.110,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0007 | turnover 41212/2628 | stop=on
+behavior-mm-overconfident-on,64,2026-12-03 17:26:46.110,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.14 / ask 156.18 (half-spread 0.02, inventory -100, sentiment -0.14 shifts centre to 155.96)"
+behavior-mm-overconfident-on,65,2026-12-03 17:26:46.111,overconfident#1,SELL,33,0.80,"take-gain 3.55% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,65,2026-12-03 17:26:46.111,overconfident#2,SELL,41,0.80,"take-gain 3.22% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,65,2026-12-03 17:26:46.111,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 25351/2701 | stop=on
+behavior-mm-overconfident-on,65,2026-12-03 17:26:46.111,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 41212/2687 | stop=on
+behavior-mm-overconfident-on,65,2026-12-03 17:26:46.112,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.96 / ask 157.00 (half-spread 0.02, inventory -80, sentiment -0.13 shifts centre to 156.82)"
+behavior-mm-overconfident-on,66,2026-12-03 17:26:46.112,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 30695/2769 | stop=off
+behavior-mm-overconfident-on,66,2026-12-03 17:26:46.113,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 17713/2765 | stop=off
+behavior-mm-overconfident-on,66,2026-12-03 17:26:46.113,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 25351/2761 | stop=on
+behavior-mm-overconfident-on,66,2026-12-03 17:26:46.113,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 41212/2746 | stop=on
+behavior-mm-overconfident-on,66,2026-12-03 17:26:46.113,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.85 / ask 153.89 (half-spread 0.02, inventory -60, sentiment -0.12 shifts centre to 153.75)"
+behavior-mm-overconfident-on,67,2026-12-03 17:26:46.114,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0011 | turnover 30695/2829 | stop=off
+behavior-mm-overconfident-on,67,2026-12-03 17:26:46.114,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0011 | turnover 17713/2826 | stop=off
+behavior-mm-overconfident-on,67,2026-12-03 17:26:46.114,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0011 | turnover 25351/2822 | stop=on
+behavior-mm-overconfident-on,67,2026-12-03 17:26:46.115,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0011 | turnover 41212/2807 | stop=on
+behavior-mm-overconfident-on,67,2026-12-03 17:26:46.115,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.27 / ask 155.31 (half-spread 0.02, inventory -80, sentiment -0.11 shifts centre to 155.13)"
+behavior-mm-overconfident-on,68,2026-12-03 17:26:46.115,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0013 | turnover 30695/2889 | stop=off
+behavior-mm-overconfident-on,68,2026-12-03 17:26:46.116,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0013 | turnover 17713/2886 | stop=off
+behavior-mm-overconfident-on,68,2026-12-03 17:26:46.116,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0013 | turnover 25351/2882 | stop=on
+behavior-mm-overconfident-on,68,2026-12-03 17:26:46.116,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0013 | turnover 41212/2867 | stop=on
+behavior-mm-overconfident-on,68,2026-12-03 17:26:46.117,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.94 / ask 154.98 (half-spread 0.02, inventory -60, sentiment -0.09 shifts centre to 154.84)"
+behavior-mm-overconfident-on,69,2026-12-03 17:26:46.117,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0014 | turnover 30695/2950 | stop=off
+behavior-mm-overconfident-on,69,2026-12-03 17:26:46.117,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0014 | turnover 17713/2946 | stop=off
+behavior-mm-overconfident-on,69,2026-12-03 17:26:46.118,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0014 | turnover 25351/2942 | stop=on
+behavior-mm-overconfident-on,69,2026-12-03 17:26:46.118,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0014 | turnover 41212/2926 | stop=on
+behavior-mm-overconfident-on,69,2026-12-03 17:26:46.118,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.77 / ask 154.81 (half-spread 0.02, inventory -58, sentiment -0.09 shifts centre to 154.67)"
+behavior-mm-overconfident-on,70,2026-12-03 17:26:46.118,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 30695/3010 | stop=off
+behavior-mm-overconfident-on,70,2026-12-03 17:26:46.119,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 17713/3006 | stop=off
+behavior-mm-overconfident-on,70,2026-12-03 17:26:46.119,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 25351/3001 | stop=on
+behavior-mm-overconfident-on,70,2026-12-03 17:26:46.120,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 41212/2985 | stop=on
+behavior-mm-overconfident-on,70,2026-12-03 17:26:46.120,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.82 / ask 153.86 (half-spread 0.02, inventory -58, sentiment -0.08 shifts centre to 153.73)"
+behavior-mm-overconfident-on,71,2026-12-03 17:26:46.120,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0034 | turnover 30695/3070 | stop=off
+behavior-mm-overconfident-on,71,2026-12-03 17:26:46.120,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0034 | turnover 17713/3066 | stop=off
+behavior-mm-overconfident-on,71,2026-12-03 17:26:46.121,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0034 | turnover 25351/3060 | stop=on
+behavior-mm-overconfident-on,71,2026-12-03 17:26:46.121,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0034 | turnover 41212/3043 | stop=on
+behavior-mm-overconfident-on,71,2026-12-03 17:26:46.121,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.86 / ask 152.90 (half-spread 0.02, inventory -78, sentiment -0.07 shifts centre to 152.72)"
+behavior-mm-overconfident-on,72,2026-12-03 17:26:46.122,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 30695/3130 | stop=off
+behavior-mm-overconfident-on,72,2026-12-03 17:26:46.122,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 17713/3126 | stop=off
+behavior-mm-overconfident-on,72,2026-12-03 17:26:46.122,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 25351/3124 | stop=on
+behavior-mm-overconfident-on,72,2026-12-03 17:26:46.122,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 41212/3111 | stop=on
+behavior-mm-overconfident-on,72,2026-12-03 17:26:46.123,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.98 / ask 157.02 (half-spread 0.02, inventory -98, sentiment -0.06 shifts centre to 156.80)"
+behavior-mm-overconfident-on,73,2026-12-03 17:26:46.123,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 30695/3190 | stop=off
+behavior-mm-overconfident-on,73,2026-12-03 17:26:46.123,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 17713/3186 | stop=off
+behavior-mm-overconfident-on,73,2026-12-03 17:26:46.123,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 25351/3183 | stop=on
+behavior-mm-overconfident-on,73,2026-12-03 17:26:46.124,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 41212/3172 | stop=on
+behavior-mm-overconfident-on,73,2026-12-03 17:26:46.124,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.63 / ask 157.67 (half-spread 0.02, inventory -78, sentiment -0.06 shifts centre to 157.49)"
+behavior-mm-overconfident-on,74,2026-12-03 17:26:46.124,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 30695/3251 | stop=off
+behavior-mm-overconfident-on,74,2026-12-03 17:26:46.125,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 17713/3246 | stop=off
+behavior-mm-overconfident-on,74,2026-12-03 17:26:46.125,overconfident#3,SELL,6,0.80,"take-gain 3.24% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,74,2026-12-03 17:26:46.125,overconfident#4,SELL,41,0.80,"take-gain 3.20% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,74,2026-12-03 17:26:46.126,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.97 / ask 159.01 (half-spread 0.02, inventory -58, sentiment -0.05 shifts centre to 158.87)"
+behavior-mm-overconfident-on,75,2026-12-03 17:26:46.126,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0059 | turnover 30695/3311 | stop=off
+behavior-mm-overconfident-on,75,2026-12-03 17:26:46.126,overconfident#2,SELL,11,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-overconfident-on,75,2026-12-03 17:26:46.127,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0059 | turnover 26304/3303 | stop=off
+behavior-mm-overconfident-on,75,2026-12-03 17:26:46.127,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-overconfident-on,75,2026-12-03 17:26:46.127,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.25 / ask 155.29 (half-spread 0.02, inventory -38, sentiment -0.05 shifts centre to 155.20)"
+behavior-mm-overconfident-on,76,2026-12-03 17:26:46.128,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 30695/3371 | stop=off
+behavior-mm-overconfident-on,76,2026-12-03 17:26:46.128,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 19420/3366 | stop=off
+behavior-mm-overconfident-on,76,2026-12-03 17:26:46.128,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 26304/3363 | stop=off
+behavior-mm-overconfident-on,76,2026-12-03 17:26:46.128,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 51607/3349 | stop=off
+behavior-mm-overconfident-on,76,2026-12-03 17:26:46.128,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.43 / ask 155.47 (half-spread 0.02, inventory -58, sentiment -0.04 shifts centre to 155.34)"
+behavior-mm-overconfident-on,77,2026-12-03 17:26:46.130,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 30695/3431 | stop=off
+behavior-mm-overconfident-on,77,2026-12-03 17:26:46.130,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 19420/3426 | stop=off
+behavior-mm-overconfident-on,77,2026-12-03 17:26:46.130,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 26304/3423 | stop=off
+behavior-mm-overconfident-on,77,2026-12-03 17:26:46.130,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 51607/3408 | stop=off
+behavior-mm-overconfident-on,77,2026-12-03 17:26:46.131,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.78 / ask 155.82 (half-spread 0.02, inventory -78, sentiment -0.04 shifts centre to 155.64)"
+behavior-mm-overconfident-on,78,2026-12-03 17:26:46.131,overconfident#1,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-overconfident-on,78,2026-12-03 17:26:46.132,overconfident#2,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-overconfident-on,78,2026-12-03 17:26:46.132,overconfident#3,SELL,4,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-overconfident-on,78,2026-12-03 17:26:46.133,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-overconfident-on,78,2026-12-03 17:26:46.133,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.17 / ask 154.21 (half-spread 0.02, inventory -58, sentiment -0.03 shifts centre to 154.07)"
+behavior-mm-overconfident-on,79,2026-12-03 17:26:46.134,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0023 | turnover 34701/3551 | stop=off
+behavior-mm-overconfident-on,79,2026-12-03 17:26:46.134,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0023 | turnover 23272/3546 | stop=off
+behavior-mm-overconfident-on,79,2026-12-03 17:26:46.134,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0023 | turnover 26920/3543 | stop=off
+behavior-mm-overconfident-on,79,2026-12-03 17:26:46.134,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0023 | turnover 55459/3526 | stop=off
+behavior-mm-overconfident-on,79,2026-12-03 17:26:46.135,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.01 / ask 155.05 (half-spread 0.02, inventory -58, sentiment -0.03 shifts centre to 154.91)"
+behavior-mm-overconfident-on,80,2026-12-03 17:26:46.135,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0010 | turnover 34701/3616 | stop=off
+behavior-mm-overconfident-on,80,2026-12-03 17:26:46.135,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0010 | turnover 23272/3607 | stop=off
+behavior-mm-overconfident-on,80,2026-12-03 17:26:46.136,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0010 | turnover 26920/3603 | stop=off
+behavior-mm-overconfident-on,80,2026-12-03 17:26:46.136,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0010 | turnover 55459/3586 | stop=off
+behavior-mm-overconfident-on,80,2026-12-03 17:26:46.136,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.56 / ask 157.60 (half-spread 0.02, inventory -78, sentiment -0.03 shifts centre to 157.42)"
+behavior-mm-overconfident-on,81,2026-12-03 17:26:46.137,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0002 | turnover 34701/3678 | stop=off
+behavior-mm-overconfident-on,81,2026-12-03 17:26:46.137,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0002 | turnover 23272/3668 | stop=off
+behavior-mm-overconfident-on,81,2026-12-03 17:26:46.137,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0002 | turnover 26920/3664 | stop=off
+behavior-mm-overconfident-on,81,2026-12-03 17:26:46.137,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0002 | turnover 55459/3646 | stop=off
+behavior-mm-overconfident-on,81,2026-12-03 17:26:46.138,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.90 / ask 158.94 (half-spread 0.02, inventory -58, sentiment -0.02 shifts centre to 158.80)"
+behavior-mm-overconfident-on,82,2026-12-03 17:26:46.138,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 34701/3737 | stop=off
+behavior-mm-overconfident-on,82,2026-12-03 17:26:46.138,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 23272/3728 | stop=off
+behavior-mm-overconfident-on,82,2026-12-03 17:26:46.139,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 26920/3724 | stop=off
+behavior-mm-overconfident-on,82,2026-12-03 17:26:46.139,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 55459/3706 | stop=off
+behavior-mm-overconfident-on,82,2026-12-03 17:26:46.139,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.40 / ask 158.44 (half-spread 0.02, inventory -38, sentiment -0.02 shifts centre to 158.34)"
+behavior-mm-overconfident-on,83,2026-12-03 17:26:46.140,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0010 | turnover 34701/3797 | stop=off
+behavior-mm-overconfident-on,83,2026-12-03 17:26:46.140,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0010 | turnover 23272/3788 | stop=off
+behavior-mm-overconfident-on,83,2026-12-03 17:26:46.140,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0010 | turnover 26920/3784 | stop=off
+behavior-mm-overconfident-on,83,2026-12-03 17:26:46.140,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0010 | turnover 55459/3766 | stop=off
+behavior-mm-overconfident-on,83,2026-12-03 17:26:46.140,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.18 / ask 161.22 (half-spread 0.02, inventory -18, sentiment -0.02 shifts centre to 161.16)"
+behavior-mm-overconfident-on,84,2026-12-03 17:26:46.141,overconfident#1,SELL,18,0.80,"take-gain 3.40% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,84,2026-12-03 17:26:46.141,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0032 | turnover 23272/3848 | stop=off
+behavior-mm-overconfident-on,84,2026-12-03 17:26:46.141,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0032 | turnover 26920/3844 | stop=off
+behavior-mm-overconfident-on,84,2026-12-03 17:26:46.141,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0032 | turnover 55459/3825 | stop=off
+behavior-mm-overconfident-on,84,2026-12-03 17:26:46.142,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.37 / ask 163.41 (half-spread 0.02, inventory -18, sentiment -0.02 shifts centre to 163.35)"
+behavior-mm-overconfident-on,85,2026-12-03 17:26:46.142,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0036 | turnover 37642/3920 | stop=off
+behavior-mm-overconfident-on,85,2026-12-03 17:26:46.142,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0036 | turnover 23272/3908 | stop=off
+behavior-mm-overconfident-on,85,2026-12-03 17:26:46.142,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0036 | turnover 26920/3904 | stop=off
+behavior-mm-overconfident-on,85,2026-12-03 17:26:46.143,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0036 | turnover 55459/3885 | stop=off
+behavior-mm-overconfident-on,85,2026-12-03 17:26:46.143,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.07 / ask 164.11 (half-spread 0.02, inventory 0, sentiment -0.02 shifts centre to 164.09)"
+behavior-mm-overconfident-on,86,2026-12-03 17:26:46.143,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 37642/3981 | stop=off
+behavior-mm-overconfident-on,86,2026-12-03 17:26:46.143,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 23272/3968 | stop=off
+behavior-mm-overconfident-on,86,2026-12-03 17:26:46.144,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 26920/3964 | stop=off
+behavior-mm-overconfident-on,86,2026-12-03 17:26:46.144,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 55459/3945 | stop=off
+behavior-mm-overconfident-on,86,2026-12-03 17:26:46.144,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.35 / ask 166.39 (half-spread 0.02, inventory 0, sentiment -0.01 shifts centre to 166.37)"
+behavior-mm-overconfident-on,87,2026-12-03 17:26:46.144,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 37642/4041 | stop=off
+behavior-mm-overconfident-on,87,2026-12-03 17:26:46.144,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 23272/4028 | stop=off
+behavior-mm-overconfident-on,87,2026-12-03 17:26:46.145,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 26920/4024 | stop=off
+behavior-mm-overconfident-on,87,2026-12-03 17:26:46.145,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 55459/4005 | stop=off
+behavior-mm-overconfident-on,87,2026-12-03 17:26:46.145,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.45 / ask 161.49 (half-spread 0.02, inventory 0, sentiment -0.43 shifts centre to 161.47)"
+behavior-mm-overconfident-on,88,2026-12-03 17:26:46.145,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 37642/4101 | stop=off
+behavior-mm-overconfident-on,88,2026-12-03 17:26:46.146,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 23272/4089 | stop=off
+behavior-mm-overconfident-on,88,2026-12-03 17:26:46.146,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 26920/4084 | stop=off
+behavior-mm-overconfident-on,88,2026-12-03 17:26:46.146,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 55459/4064 | stop=off
+behavior-mm-overconfident-on,88,2026-12-03 17:26:46.146,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.01 / ask 163.05 (half-spread 0.02, inventory -20, sentiment -0.39 shifts centre to 162.99)"
+behavior-mm-overconfident-on,89,2026-12-03 17:26:46.147,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 37642/4162 | stop=off
+behavior-mm-overconfident-on,89,2026-12-03 17:26:46.147,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 23272/4149 | stop=off
+behavior-mm-overconfident-on,89,2026-12-03 17:26:46.147,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 26920/4144 | stop=off
+behavior-mm-overconfident-on,89,2026-12-03 17:26:46.147,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 55459/4124 | stop=off
+behavior-mm-overconfident-on,89,2026-12-03 17:26:46.148,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.90 / ask 162.94 (half-spread 0.02, inventory 0, sentiment -0.35 shifts centre to 162.92)"
+behavior-mm-overconfident-on,90,2026-12-03 17:26:46.148,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0024 | turnover 37642/4222 | stop=off
+behavior-mm-overconfident-on,90,2026-12-03 17:26:46.148,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0024 | turnover 23272/4209 | stop=off
+behavior-mm-overconfident-on,90,2026-12-03 17:26:46.148,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0024 | turnover 26920/4204 | stop=off
+behavior-mm-overconfident-on,90,2026-12-03 17:26:46.148,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0024 | turnover 55459/4184 | stop=off
+behavior-mm-overconfident-on,90,2026-12-03 17:26:46.148,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.69 / ask 163.73 (half-spread 0.02, inventory 0, sentiment -0.31 shifts centre to 163.71)"
+behavior-mm-overconfident-on,91,2026-12-03 17:26:46.148,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0021 | turnover 37642/4282 | stop=off
+behavior-mm-overconfident-on,91,2026-12-03 17:26:46.150,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0021 | turnover 23272/4270 | stop=off
+behavior-mm-overconfident-on,91,2026-12-03 17:26:46.150,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0021 | turnover 26920/4264 | stop=off
+behavior-mm-overconfident-on,91,2026-12-03 17:26:46.150,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0021 | turnover 55459/4244 | stop=off
+behavior-mm-overconfident-on,91,2026-12-03 17:26:46.150,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.09 / ask 163.13 (half-spread 0.02, inventory 0, sentiment -0.28 shifts centre to 163.11)"
+behavior-mm-overconfident-on,92,2026-12-03 17:26:46.150,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0031 | turnover 37642/4343 | stop=off
+behavior-mm-overconfident-on,92,2026-12-03 17:26:46.151,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0031 | turnover 23272/4330 | stop=off
+behavior-mm-overconfident-on,92,2026-12-03 17:26:46.151,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0031 | turnover 26920/4324 | stop=off
+behavior-mm-overconfident-on,92,2026-12-03 17:26:46.151,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0031 | turnover 55459/4303 | stop=off
+behavior-mm-overconfident-on,92,2026-12-03 17:26:46.151,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.02 / ask 163.06 (half-spread 0.02, inventory 0, sentiment -0.25 shifts centre to 163.04)"
+behavior-mm-overconfident-on,93,2026-12-03 17:26:46.152,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 37642/4403 | stop=off
+behavior-mm-overconfident-on,93,2026-12-03 17:26:46.152,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 23272/4390 | stop=off
+behavior-mm-overconfident-on,93,2026-12-03 17:26:46.152,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 26920/4384 | stop=off
+behavior-mm-overconfident-on,93,2026-12-03 17:26:46.152,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 55459/4363 | stop=off
+behavior-mm-overconfident-on,93,2026-12-03 17:26:46.153,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.49 / ask 160.53 (half-spread 0.02, inventory 0, sentiment -0.23 shifts centre to 160.51)"
+behavior-mm-overconfident-on,94,2026-12-03 17:26:46.153,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0085 | turnover 37642/4463 | stop=off
+behavior-mm-overconfident-on,94,2026-12-03 17:26:46.153,overconfident#2,SELL,20,0.65,trim: combinedSignal=-0.0085 < -0.004
+behavior-mm-overconfident-on,94,2026-12-03 17:26:46.154,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0085 | turnover 26920/4444 | stop=off
+behavior-mm-overconfident-on,94,2026-12-03 17:26:46.154,overconfident#4,SELL,20,0.65,trim: combinedSignal=-0.0085 < -0.004
+behavior-mm-overconfident-on,94,2026-12-03 17:26:46.155,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.06 / ask 160.10 (half-spread 0.02, inventory -20, sentiment -0.20 shifts centre to 160.04)"
+behavior-mm-overconfident-on,95,2026-12-03 17:26:46.155,overconfident#1,SELL,9,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-mm-overconfident-on,95,2026-12-03 17:26:46.155,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0096 | turnover 26474/4510 | stop=off
+behavior-mm-overconfident-on,95,2026-12-03 17:26:46.155,overconfident#3,SELL,24,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-mm-overconfident-on,95,2026-12-03 17:26:46.155,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0096 | turnover 58661/4482 | stop=off
+behavior-mm-overconfident-on,95,2026-12-03 17:26:46.156,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.29 / ask 162.33 (half-spread 0.02, inventory -40, sentiment -0.18 shifts centre to 162.23)"
+behavior-mm-overconfident-on,96,2026-12-03 17:26:46.156,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0108 | turnover 39103/4584 | stop=off
+behavior-mm-overconfident-on,96,2026-12-03 17:26:46.157,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0108 | turnover 26474/4570 | stop=off
+behavior-mm-overconfident-on,96,2026-12-03 17:26:46.157,overconfident#3,SELL,7,0.65,trim: combinedSignal=-0.0108 < -0.004
+behavior-mm-overconfident-on,96,2026-12-03 17:26:46.157,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0108 | turnover 58661/4541 | stop=off
+behavior-mm-overconfident-on,96,2026-12-03 17:26:46.158,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.57 / ask 164.61 (half-spread 0.02, inventory -20, sentiment -0.17 shifts centre to 164.55)"
+behavior-mm-overconfident-on,97,2026-12-03 17:26:46.158,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0040 | turnover 39103/4644 | stop=off
+behavior-mm-overconfident-on,97,2026-12-03 17:26:46.158,overconfident#2,SELL,13,0.80,"take-gain 3.20% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,97,2026-12-03 17:26:46.158,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0040 | turnover 31968/4626 | stop=off
+behavior-mm-overconfident-on,97,2026-12-03 17:26:46.158,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0040 | turnover 58661/4601 | stop=off
+behavior-mm-overconfident-on,97,2026-12-03 17:26:46.159,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.77 / ask 166.81 (half-spread 0.02, inventory -13, sentiment -0.15 shifts centre to 166.77)"
+behavior-mm-overconfident-on,98,2026-12-03 17:26:46.159,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 39103/4705 | stop=off
+behavior-mm-overconfident-on,98,2026-12-03 17:26:46.159,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 28643/4693 | stop=off
+behavior-mm-overconfident-on,98,2026-12-03 17:26:46.159,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 31968/4686 | stop=off
+behavior-mm-overconfident-on,98,2026-12-03 17:26:46.159,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 58661/4661 | stop=off
+behavior-mm-overconfident-on,98,2026-12-03 17:26:46.160,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.72 / ask 165.76 (half-spread 0.02, inventory -13, sentiment -0.13 shifts centre to 165.71)"
+behavior-mm-overconfident-on,99,2026-12-03 17:26:46.160,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0089 | turnover 39103/4765 | stop=off
+behavior-mm-overconfident-on,99,2026-12-03 17:26:46.160,overconfident#2,SELL,13,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-overconfident-on,99,2026-12-03 17:26:46.160,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0089 | turnover 31968/4746 | stop=off
+behavior-mm-overconfident-on,99,2026-12-03 17:26:46.160,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0089 | turnover 58661/4721 | stop=off
+behavior-mm-overconfident-on,99,2026-12-03 17:26:46.160,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.90 / ask 160.94 (half-spread 0.02, inventory -13, sentiment -0.12 shifts centre to 160.89)"
+behavior-mm-overconfident-on,100,2026-12-03 17:26:46.161,overconfident#1,SELL,13,0.80,"take-gain 5.28% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,100,2026-12-03 17:26:46.161,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0059 | turnover 30735/4811 | stop=off
+behavior-mm-overconfident-on,100,2026-12-03 17:26:46.161,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0059 | turnover 31968/4806 | stop=off
+behavior-mm-overconfident-on,100,2026-12-03 17:26:46.161,overconfident#4,SELL,20,0.80,"take-gain 5.17% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,100,2026-12-03 17:26:46.162,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.18 / ask 171.22 (half-spread 0.02, inventory -33, sentiment +0.39 shifts centre to 171.14)"
+behavior-mm-overconfident-on,101,2026-12-03 17:26:46.165,overconfident#1,SELL,13,0.80,"take-gain 5.66% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,101,2026-12-03 17:26:46.166,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 30735/4871 | stop=off
+behavior-mm-overconfident-on,101,2026-12-03 17:26:46.166,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 31968/4866 | stop=off
+behavior-mm-overconfident-on,101,2026-12-03 17:26:46.166,overconfident#4,SELL,20,0.80,"take-gain 5.55% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,101,2026-12-03 17:26:46.167,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.79 / ask 171.83 (half-spread 0.02, inventory -33, sentiment +0.35 shifts centre to 171.75)"
+behavior-mm-overconfident-on,102,2026-12-03 17:26:46.167,overconfident#1,SELL,13,0.80,"take-gain 5.68% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,102,2026-12-03 17:26:46.167,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0066 | turnover 30735/4931 | stop=off
+behavior-mm-overconfident-on,102,2026-12-03 17:26:46.167,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0066 | turnover 31968/4926 | stop=off
+behavior-mm-overconfident-on,102,2026-12-03 17:26:46.168,overconfident#4,SELL,20,0.80,"take-gain 5.58% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,102,2026-12-03 17:26:46.168,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.82 / ask 171.86 (half-spread 0.02, inventory -33, sentiment +0.32 shifts centre to 171.78)"
+behavior-mm-overconfident-on,103,2026-12-03 17:26:46.168,overconfident#1,SELL,13,0.80,"take-gain 5.87% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,103,2026-12-03 17:26:46.168,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0067 | turnover 30735/4991 | stop=off
+behavior-mm-overconfident-on,103,2026-12-03 17:26:46.168,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0067 | turnover 31968/4986 | stop=off
+behavior-mm-overconfident-on,103,2026-12-03 17:26:46.168,overconfident#4,SELL,20,0.80,"take-gain 5.76% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,103,2026-12-03 17:26:46.168,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.11 / ask 172.15 (half-spread 0.02, inventory -33, sentiment +0.29 shifts centre to 172.07)"
+behavior-mm-overconfident-on,104,2026-12-03 17:26:46.170,overconfident#1,SELL,13,0.80,"take-gain 6.40% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,104,2026-12-03 17:26:46.170,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0072 | turnover 30735/5051 | stop=off
+behavior-mm-overconfident-on,104,2026-12-03 17:26:46.170,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0072 | turnover 31968/5046 | stop=off
+behavior-mm-overconfident-on,104,2026-12-03 17:26:46.170,overconfident#4,SELL,20,0.80,"take-gain 6.30% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,104,2026-12-03 17:26:46.171,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.97 / ask 173.01 (half-spread 0.02, inventory -33, sentiment +0.26 shifts centre to 172.93)"
+behavior-mm-overconfident-on,105,2026-12-03 17:26:46.171,overconfident#1,SELL,13,0.80,"take-gain 5.61% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,105,2026-12-03 17:26:46.171,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 30735/5111 | stop=off
+behavior-mm-overconfident-on,105,2026-12-03 17:26:46.171,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 31968/5107 | stop=off
+behavior-mm-overconfident-on,105,2026-12-03 17:26:46.171,overconfident#4,SELL,20,0.80,"take-gain 5.50% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,105,2026-12-03 17:26:46.172,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.68 / ask 171.72 (half-spread 0.02, inventory -33, sentiment +0.23 shifts centre to 171.63)"
+behavior-mm-overconfident-on,106,2026-12-03 17:26:46.172,overconfident#1,SELL,13,0.80,"take-gain 6.04% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,106,2026-12-03 17:26:46.172,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 30735/5172 | stop=off
+behavior-mm-overconfident-on,106,2026-12-03 17:26:46.172,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 31968/5167 | stop=off
+behavior-mm-overconfident-on,106,2026-12-03 17:26:46.173,overconfident#4,SELL,20,0.80,"take-gain 5.93% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,106,2026-12-03 17:26:46.173,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.37 / ask 172.41 (half-spread 0.02, inventory -33, sentiment +0.21 shifts centre to 172.32)"
+behavior-mm-overconfident-on,107,2026-12-03 17:26:46.173,overconfident#1,SELL,13,0.80,"take-gain 5.76% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,107,2026-12-03 17:26:46.173,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0076 | turnover 30735/5232 | stop=off
+behavior-mm-overconfident-on,107,2026-12-03 17:26:46.173,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0076 | turnover 31968/5227 | stop=off
+behavior-mm-overconfident-on,107,2026-12-03 17:26:46.174,overconfident#4,SELL,20,0.80,"take-gain 5.66% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,107,2026-12-03 17:26:46.174,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.91 / ask 171.95 (half-spread 0.02, inventory -33, sentiment +0.19 shifts centre to 171.87)"
+behavior-mm-overconfident-on,108,2026-12-03 17:26:46.174,overconfident#1,SELL,13,0.80,"take-gain 5.92% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,108,2026-12-03 17:26:46.174,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 30735/5292 | stop=off
+behavior-mm-overconfident-on,108,2026-12-03 17:26:46.175,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 31968/5287 | stop=off
+behavior-mm-overconfident-on,108,2026-12-03 17:26:46.175,overconfident#4,SELL,20,0.80,"take-gain 5.81% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,108,2026-12-03 17:26:46.175,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.16 / ask 172.20 (half-spread 0.02, inventory -33, sentiment +0.17 shifts centre to 172.11)"
+behavior-mm-overconfident-on,109,2026-12-03 17:26:46.175,overconfident#1,SELL,13,0.80,"take-gain 5.66% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,109,2026-12-03 17:26:46.176,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0066 | turnover 30735/5352 | stop=off
+behavior-mm-overconfident-on,109,2026-12-03 17:26:46.176,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0066 | turnover 31968/5347 | stop=off
+behavior-mm-overconfident-on,109,2026-12-03 17:26:46.176,overconfident#4,SELL,20,0.80,"take-gain 5.56% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,109,2026-12-03 17:26:46.176,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.74 / ask 171.78 (half-spread 0.02, inventory -33, sentiment +0.15 shifts centre to 171.70)"
+behavior-mm-overconfident-on,110,2026-12-03 17:26:46.176,overconfident#1,SELL,13,0.80,"take-gain 3.47% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,110,2026-12-03 17:26:46.177,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0127 | turnover 30735/5412 | stop=off
+behavior-mm-overconfident-on,110,2026-12-03 17:26:46.177,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0127 | turnover 31968/5407 | stop=off
+behavior-mm-overconfident-on,110,2026-12-03 17:26:46.177,overconfident#4,SELL,20,0.80,"take-gain 3.37% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,110,2026-12-03 17:26:46.177,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 168.18 / ask 168.22 (half-spread 0.02, inventory -33, sentiment +0.14 shifts centre to 168.13)"
+behavior-mm-overconfident-on,111,2026-12-03 17:26:46.178,overconfident#1,SELL,13,0.65,trim: combinedSignal=-0.0110 < -0.004
+behavior-mm-overconfident-on,111,2026-12-03 17:26:46.178,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0110 | turnover 30735/5472 | stop=off
+behavior-mm-overconfident-on,111,2026-12-03 17:26:46.178,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0110 | turnover 31968/5467 | stop=off
+behavior-mm-overconfident-on,111,2026-12-03 17:26:46.178,overconfident#4,SELL,20,0.65,trim: combinedSignal=-0.0110 < -0.004
+behavior-mm-overconfident-on,111,2026-12-03 17:26:46.179,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.09 / ask 165.13 (half-spread 0.02, inventory -33, sentiment +0.12 shifts centre to 165.05)"
+behavior-mm-overconfident-on,112,2026-12-03 17:26:46.179,overconfident#1,SELL,13,0.65,trim: combinedSignal=-0.0113 < -0.004
+behavior-mm-overconfident-on,112,2026-12-03 17:26:46.179,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0113 | turnover 30735/5532 | stop=off
+behavior-mm-overconfident-on,112,2026-12-03 17:26:46.179,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0113 | turnover 31968/5527 | stop=off
+behavior-mm-overconfident-on,112,2026-12-03 17:26:46.179,overconfident#4,SELL,20,0.65,trim: combinedSignal=-0.0113 < -0.004
+behavior-mm-overconfident-on,112,2026-12-03 17:26:46.180,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.49 / ask 165.53 (half-spread 0.02, inventory -33, sentiment +0.11 shifts centre to 165.44)"
+behavior-mm-overconfident-on,113,2026-12-03 17:26:46.180,overconfident#1,SELL,13,0.65,trim: combinedSignal=-0.0114 < -0.004
+behavior-mm-overconfident-on,113,2026-12-03 17:26:46.180,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0114 | turnover 30735/5593 | stop=off
+behavior-mm-overconfident-on,113,2026-12-03 17:26:46.180,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0114 | turnover 31968/5587 | stop=off
+behavior-mm-overconfident-on,113,2026-12-03 17:26:46.180,overconfident#4,SELL,20,0.65,trim: combinedSignal=-0.0114 < -0.004
+behavior-mm-overconfident-on,113,2026-12-03 17:26:46.180,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.74 / ask 165.78 (half-spread 0.02, inventory -33, sentiment +0.10 shifts centre to 165.69)"
+behavior-mm-overconfident-on,114,2026-12-03 17:26:46.180,overconfident#1,SELL,13,0.65,trim: combinedSignal=-0.0105 < -0.004
+behavior-mm-overconfident-on,114,2026-12-03 17:26:46.181,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0105 | turnover 30735/5653 | stop=off
+behavior-mm-overconfident-on,114,2026-12-03 17:26:46.181,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0105 | turnover 31968/5647 | stop=off
+behavior-mm-overconfident-on,114,2026-12-03 17:26:46.181,overconfident#4,SELL,20,0.65,trim: combinedSignal=-0.0105 < -0.004
+behavior-mm-overconfident-on,114,2026-12-03 17:26:46.181,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.02 / ask 166.06 (half-spread 0.02, inventory -33, sentiment +0.09 shifts centre to 165.98)"
+behavior-mm-overconfident-on,125,2026-12-03 17:26:46.181,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0022 | turnover 72235/5731 | stop=off
+behavior-mm-overconfident-on,125,2026-12-03 17:26:46.182,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0022 | turnover 30735/5713 | stop=off
+behavior-mm-overconfident-on,125,2026-12-03 17:26:46.183,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0022 | turnover 31968/5707 | stop=off
+behavior-mm-overconfident-on,125,2026-12-03 17:26:46.183,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0022 | turnover 109634/5678 | stop=off
+behavior-mm-overconfident-on,125,2026-12-03 17:26:46.184,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.15 / ask 164.19 (half-spread 0.02, inventory -33, sentiment +0.17 shifts centre to 164.10)"
+behavior-mm-overconfident-on,126,2026-12-03 17:26:46.184,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0099 | turnover 72235/5791 | stop=off
+behavior-mm-overconfident-on,126,2026-12-03 17:26:46.185,overconfident#2,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-overconfident-on,126,2026-12-03 17:26:46.185,overconfident#3,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-overconfident-on,126,2026-12-03 17:26:46.186,overconfident#4,SELL,21,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-overconfident-on,126,2026-12-03 17:26:46.186,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.94 / ask 162.98 (half-spread 0.02, inventory -33, sentiment +0.15 shifts centre to 162.90)"
+behavior-mm-overconfident-on,127,2026-12-03 17:26:46.187,overconfident#1,SELL,21,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,127,2026-12-03 17:26:46.187,overconfident#2,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,127,2026-12-03 17:26:46.187,overconfident#3,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,127,2026-12-03 17:26:46.188,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0080 | turnover 113054/5798 | stop=off
+behavior-mm-overconfident-on,127,2026-12-03 17:26:46.188,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.81 / ask 158.85 (half-spread 0.02, inventory -13, sentiment -0.22 shifts centre to 158.80)"
+behavior-mm-overconfident-on,128,2026-12-03 17:26:46.188,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0074 | turnover 75571/5912 | stop=off
+behavior-mm-overconfident-on,128,2026-12-03 17:26:46.188,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0074 | turnover 35597/5890 | stop=off
+behavior-mm-overconfident-on,128,2026-12-03 17:26:46.190,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0074 | turnover 36829/5882 | stop=off
+behavior-mm-overconfident-on,128,2026-12-03 17:26:46.190,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,128,2026-12-03 17:26:46.191,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.14 / ask 158.18 (half-spread 0.02, inventory -33, sentiment -0.20 shifts centre to 158.09)"
+behavior-mm-overconfident-on,129,2026-12-03 17:26:46.191,overconfident#1,SELL,3,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,129,2026-12-03 17:26:46.192,overconfident#2,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,129,2026-12-03 17:26:46.192,overconfident#3,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,129,2026-12-03 17:26:46.192,overconfident#4,SELL,5,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,129,2026-12-03 17:26:46.193,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.17 / ask 158.21 (half-spread 0.02, inventory -33, sentiment -0.18 shifts centre to 158.13)"
+behavior-mm-overconfident-on,130,2026-12-03 17:26:46.194,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0072 | turnover 76046/6033 | stop=off
+behavior-mm-overconfident-on,130,2026-12-03 17:26:46.194,overconfident#2,SELL,5,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-overconfident-on,130,2026-12-03 17:26:46.195,overconfident#3,SELL,5,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-overconfident-on,130,2026-12-03 17:26:46.195,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0072 | turnover 117798/5980 | stop=off
+behavior-mm-overconfident-on,130,2026-12-03 17:26:46.196,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.73 / ask 157.77 (half-spread 0.02, inventory -33, sentiment -0.16 shifts centre to 157.68)"
+behavior-mm-overconfident-on,131,2026-12-03 17:26:46.196,overconfident#1,SELL,25,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-overconfident-on,131,2026-12-03 17:26:46.196,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0081 | turnover 40340/6066 | stop=off
+behavior-mm-overconfident-on,131,2026-12-03 17:26:46.197,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0081 | turnover 41572/6053 | stop=off
+behavior-mm-overconfident-on,131,2026-12-03 17:26:46.197,overconfident#4,SELL,24,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-overconfident-on,131,2026-12-03 17:26:46.198,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.50 / ask 159.54 (half-spread 0.02, inventory -53, sentiment -0.14 shifts centre to 159.42)"
+behavior-mm-overconfident-on,132,2026-12-03 17:26:46.199,overconfident#1,SELL,6,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-overconfident-on,132,2026-12-03 17:26:46.199,overconfident#2,SELL,24,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-overconfident-on,132,2026-12-03 17:26:46.199,overconfident#3,SELL,24,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-overconfident-on,132,2026-12-03 17:26:46.199,overconfident#4,SELL,7,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-overconfident-on,132,2026-12-03 17:26:46.200,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.45 / ask 161.49 (half-spread 0.02, inventory -73, sentiment -0.13 shifts centre to 161.32)"
+behavior-mm-overconfident-on,133,2026-12-03 17:26:46.200,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 81000/6215 | stop=off
+behavior-mm-overconfident-on,133,2026-12-03 17:26:46.200,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 44212/6186 | stop=off
+behavior-mm-overconfident-on,133,2026-12-03 17:26:46.200,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 45445/6169 | stop=off
+behavior-mm-overconfident-on,133,2026-12-03 17:26:46.201,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 122755/6161 | stop=off
+behavior-mm-overconfident-on,133,2026-12-03 17:26:46.201,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.56 / ask 159.60 (half-spread 0.02, inventory -53, sentiment -0.12 shifts centre to 159.47)"
+behavior-mm-overconfident-on,134,2026-12-03 17:26:46.201,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0080 | turnover 81000/6276 | stop=off
+behavior-mm-overconfident-on,134,2026-12-03 17:26:46.202,overconfident#2,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,134,2026-12-03 17:26:46.202,overconfident#3,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,134,2026-12-03 17:26:46.203,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,134,2026-12-03 17:26:46.203,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.31 / ask 159.35 (half-spread 0.02, inventory -53, sentiment -0.11 shifts centre to 159.23)"
+behavior-mm-overconfident-on,135,2026-12-03 17:26:46.203,overconfident#1,SELL,5,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-overconfident-on,135,2026-12-03 17:26:46.204,overconfident#2,SELL,11,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-overconfident-on,135,2026-12-03 17:26:46.204,overconfident#3,SELL,24,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-overconfident-on,135,2026-12-03 17:26:46.204,overconfident#4,SELL,7,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-overconfident-on,135,2026-12-03 17:26:46.205,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.97 / ask 161.01 (half-spread 0.02, inventory -53, sentiment -0.10 shifts centre to 160.88)"
+behavior-mm-overconfident-on,136,2026-12-03 17:26:46.205,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0090 | turnover 81805/6397 | stop=off
+behavior-mm-overconfident-on,136,2026-12-03 17:26:46.206,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0090 | turnover 49964/6366 | stop=off
+behavior-mm-overconfident-on,136,2026-12-03 17:26:46.206,overconfident#3,SELL,6,0.65,trim: combinedSignal=-0.0090 < -0.004
+behavior-mm-overconfident-on,136,2026-12-03 17:26:46.206,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0090 | turnover 127863/6339 | stop=off
+behavior-mm-overconfident-on,136,2026-12-03 17:26:46.207,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.06 / ask 161.10 (half-spread 0.02, inventory -33, sentiment -0.09 shifts centre to 161.01)"
+behavior-mm-overconfident-on,137,2026-12-03 17:26:46.207,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 81805/6457 | stop=off
+behavior-mm-overconfident-on,137,2026-12-03 17:26:46.207,overconfident#2,SELL,27,0.80,"take-gain 5.71% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,137,2026-12-03 17:26:46.207,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 54255/6408 | stop=off
+behavior-mm-overconfident-on,137,2026-12-03 17:26:46.208,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 127863/6399 | stop=off
+behavior-mm-overconfident-on,137,2026-12-03 17:26:46.208,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.58 / ask 169.62 (half-spread 0.02, inventory -27, sentiment +0.42 shifts centre to 169.55)"
+behavior-mm-overconfident-on,138,2026-12-03 17:26:46.208,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0057 | turnover 81805/6517 | stop=off
+behavior-mm-overconfident-on,138,2026-12-03 17:26:46.208,overconfident#2,SELL,27,0.80,"take-gain 6.06% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,138,2026-12-03 17:26:46.208,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0057 | turnover 54255/6468 | stop=off
+behavior-mm-overconfident-on,138,2026-12-03 17:26:46.209,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0057 | turnover 127863/6459 | stop=off
+behavior-mm-overconfident-on,138,2026-12-03 17:26:46.209,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 170.14 / ask 170.18 (half-spread 0.02, inventory -27, sentiment +0.38 shifts centre to 170.10)"
+behavior-mm-overconfident-on,139,2026-12-03 17:26:46.209,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 81805/6578 | stop=off
+behavior-mm-overconfident-on,139,2026-12-03 17:26:46.209,overconfident#2,SELL,27,0.80,"take-gain 6.85% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,139,2026-12-03 17:26:46.209,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 54255/6528 | stop=off
+behavior-mm-overconfident-on,139,2026-12-03 17:26:46.210,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 127863/6519 | stop=off
+behavior-mm-overconfident-on,139,2026-12-03 17:26:46.210,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.39 / ask 171.43 (half-spread 0.02, inventory -27, sentiment +0.34 shifts centre to 171.35)"
+behavior-mm-overconfident-on,140,2026-12-03 17:26:46.210,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 81805/6638 | stop=off
+behavior-mm-overconfident-on,140,2026-12-03 17:26:46.210,overconfident#2,SELL,27,0.80,"take-gain 6.83% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,140,2026-12-03 17:26:46.210,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 54255/6588 | stop=off
+behavior-mm-overconfident-on,140,2026-12-03 17:26:46.210,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 127863/6578 | stop=off
+behavior-mm-overconfident-on,140,2026-12-03 17:26:46.211,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.35 / ask 171.39 (half-spread 0.02, inventory -27, sentiment +0.31 shifts centre to 171.31)"
+behavior-mm-overconfident-on,141,2026-12-03 17:26:46.211,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 81805/6698 | stop=off
+behavior-mm-overconfident-on,141,2026-12-03 17:26:46.211,overconfident#2,SELL,27,0.80,"take-gain 7.39% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,141,2026-12-03 17:26:46.211,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 54255/6648 | stop=off
+behavior-mm-overconfident-on,141,2026-12-03 17:26:46.212,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 127863/6638 | stop=off
+behavior-mm-overconfident-on,141,2026-12-03 17:26:46.212,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.23 / ask 172.27 (half-spread 0.02, inventory -27, sentiment +0.28 shifts centre to 172.19)"
+behavior-mm-overconfident-on,142,2026-12-03 17:26:46.212,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 81805/6759 | stop=off
+behavior-mm-overconfident-on,142,2026-12-03 17:26:46.212,overconfident#2,SELL,27,0.80,"take-gain 6.99% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,142,2026-12-03 17:26:46.213,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 54255/6707 | stop=off
+behavior-mm-overconfident-on,142,2026-12-03 17:26:46.213,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 127863/6698 | stop=off
+behavior-mm-overconfident-on,142,2026-12-03 17:26:46.213,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.59 / ask 171.63 (half-spread 0.02, inventory -27, sentiment +0.25 shifts centre to 171.55)"
+behavior-mm-overconfident-on,143,2026-12-03 17:26:46.213,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 81805/6819 | stop=off
+behavior-mm-overconfident-on,143,2026-12-03 17:26:46.214,overconfident#2,SELL,27,0.80,"take-gain 5.81% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,143,2026-12-03 17:26:46.214,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 54255/6767 | stop=off
+behavior-mm-overconfident-on,143,2026-12-03 17:26:46.214,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 127863/6758 | stop=off
+behavior-mm-overconfident-on,143,2026-12-03 17:26:46.214,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.68 / ask 169.72 (half-spread 0.02, inventory -27, sentiment +0.22 shifts centre to 169.65)"
+behavior-mm-overconfident-on,144,2026-12-03 17:26:46.214,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 81805/6880 | stop=off
+behavior-mm-overconfident-on,144,2026-12-03 17:26:46.215,overconfident#2,SELL,27,0.80,"take-gain 5.43% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,144,2026-12-03 17:26:46.215,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 54255/6827 | stop=off
+behavior-mm-overconfident-on,144,2026-12-03 17:26:46.215,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 127863/6818 | stop=off
+behavior-mm-overconfident-on,144,2026-12-03 17:26:46.215,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.07 / ask 169.11 (half-spread 0.02, inventory -27, sentiment +0.20 shifts centre to 169.04)"
+behavior-mm-overconfident-on,145,2026-12-03 17:26:46.216,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0044 | turnover 81805/6940 | stop=off
+behavior-mm-overconfident-on,145,2026-12-03 17:26:46.216,overconfident#2,SELL,27,0.80,"take-gain 4.58% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,145,2026-12-03 17:26:46.216,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0044 | turnover 54255/6887 | stop=off
+behavior-mm-overconfident-on,145,2026-12-03 17:26:46.216,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0044 | turnover 127863/6878 | stop=off
+behavior-mm-overconfident-on,145,2026-12-03 17:26:46.216,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.70 / ask 167.74 (half-spread 0.02, inventory -27, sentiment +0.18 shifts centre to 167.66)"
+behavior-mm-overconfident-on,146,2026-12-03 17:26:46.217,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0043 | turnover 81805/7000 | stop=off
+behavior-mm-overconfident-on,146,2026-12-03 17:26:46.217,overconfident#2,SELL,27,0.80,"take-gain 4.45% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,146,2026-12-03 17:26:46.217,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0043 | turnover 54255/6947 | stop=off
+behavior-mm-overconfident-on,146,2026-12-03 17:26:46.217,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0043 | turnover 127863/6937 | stop=off
+behavior-mm-overconfident-on,146,2026-12-03 17:26:46.217,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.49 / ask 167.53 (half-spread 0.02, inventory -27, sentiment +0.16 shifts centre to 167.46)"
+behavior-mm-overconfident-on,147,2026-12-03 17:26:46.218,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0134 | turnover 81805/7061 | stop=off
+behavior-mm-overconfident-on,147,2026-12-03 17:26:46.218,overconfident#2,SELL,27,0.80,"take-gain 4.54% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,147,2026-12-03 17:26:46.218,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0134 | turnover 54255/7007 | stop=off
+behavior-mm-overconfident-on,147,2026-12-03 17:26:46.218,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0134 | turnover 127863/6997 | stop=off
+behavior-mm-overconfident-on,147,2026-12-03 17:26:46.218,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.63 / ask 167.67 (half-spread 0.02, inventory -27, sentiment +0.15 shifts centre to 167.59)"
+behavior-mm-overconfident-on,148,2026-12-03 17:26:46.218,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0132 | turnover 81805/7121 | stop=off
+behavior-mm-overconfident-on,148,2026-12-03 17:26:46.220,overconfident#2,SELL,27,0.80,"take-gain 4.31% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-mm-overconfident-on,148,2026-12-03 17:26:46.220,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0132 | turnover 54255/7067 | stop=off
+behavior-mm-overconfident-on,148,2026-12-03 17:26:46.220,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0132 | turnover 127863/7057 | stop=off
+behavior-mm-overconfident-on,148,2026-12-03 17:26:46.220,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.24 / ask 167.28 (half-spread 0.02, inventory -27, sentiment +0.13 shifts centre to 167.21)"
+behavior-mm-overconfident-on,149,2026-12-03 17:26:46.221,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0103 | turnover 81805/7181 | stop=off
+behavior-mm-overconfident-on,149,2026-12-03 17:26:46.221,overconfident#2,SELL,24,0.65,trim: combinedSignal=-0.0103 < -0.004
+behavior-mm-overconfident-on,149,2026-12-03 17:26:46.221,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0103 | turnover 54255/7127 | stop=off
+behavior-mm-overconfident-on,149,2026-12-03 17:26:46.221,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0103 | turnover 127863/7117 | stop=off
+behavior-mm-overconfident-on,149,2026-12-03 17:26:46.222,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.58 / ask 163.62 (half-spread 0.02, inventory -27, sentiment +0.12 shifts centre to 163.55)"
+behavior-mm-overconfident-on,160,2026-12-03 17:26:46.226,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 81805/7242 | stop=off
+behavior-mm-overconfident-on,160,2026-12-03 17:26:46.226,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 108800/7211 | stop=off
+behavior-mm-overconfident-on,160,2026-12-03 17:26:46.227,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 54255/7187 | stop=off
+behavior-mm-overconfident-on,160,2026-12-03 17:26:46.227,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 127863/7177 | stop=off
+behavior-mm-overconfident-on,160,2026-12-03 17:26:46.227,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.95 / ask 159.99 (half-spread 0.02, inventory -7, sentiment +0.04 shifts centre to 159.95)"
+behavior-mm-overconfident-on,161,2026-12-03 17:26:46.228,overconfident#1,SELL,7,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-overconfident-on,161,2026-12-03 17:26:46.228,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0076 | turnover 108800/7272 | stop=off
+behavior-mm-overconfident-on,161,2026-12-03 17:26:46.228,overconfident#3,SELL,25,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-overconfident-on,161,2026-12-03 17:26:46.229,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-overconfident-on,161,2026-12-03 17:26:46.230,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.39 / ask 158.43 (half-spread 0.02, inventory -7, sentiment +0.03 shifts centre to 158.40)"
+behavior-mm-overconfident-on,162,2026-12-03 17:26:46.230,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0054 | turnover 82914/7362 | stop=off
+behavior-mm-overconfident-on,162,2026-12-03 17:26:46.230,overconfident#2,SELL,25,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-overconfident-on,162,2026-12-03 17:26:46.230,overconfident#3,SELL,2,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-overconfident-on,162,2026-12-03 17:26:46.230,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0054 | turnover 131822/7289 | stop=off
+behavior-mm-overconfident-on,162,2026-12-03 17:26:46.231,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.28 / ask 156.32 (half-spread 0.02, inventory -27, sentiment +0.03 shifts centre to 156.25)"
+behavior-mm-overconfident-on,163,2026-12-03 17:26:46.232,overconfident#1,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-overconfident-on,163,2026-12-03 17:26:46.232,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0053 | turnover 112706/7395 | stop=off
+behavior-mm-overconfident-on,163,2026-12-03 17:26:46.232,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0053 | turnover 58527/7365 | stop=off
+behavior-mm-overconfident-on,163,2026-12-03 17:26:46.233,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-overconfident-on,163,2026-12-03 17:26:46.233,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.25 / ask 154.29 (half-spread 0.02, inventory -35, sentiment +0.03 shifts centre to 154.20)"
+behavior-mm-overconfident-on,164,2026-12-03 17:26:46.234,overconfident#1,SELL,5,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-overconfident-on,164,2026-12-03 17:26:46.234,overconfident#2,SELL,19,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-overconfident-on,164,2026-12-03 17:26:46.234,overconfident#3,SELL,25,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-overconfident-on,164,2026-12-03 17:26:46.235,overconfident#4,SELL,5,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-overconfident-on,164,2026-12-03 17:26:46.235,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.53 / ask 156.57 (half-spread 0.02, inventory -55, sentiment +0.02 shifts centre to 156.44)"
+behavior-mm-overconfident-on,165,2026-12-03 17:26:46.236,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0071 | turnover 87705/7537 | stop=off
+behavior-mm-overconfident-on,165,2026-12-03 17:26:46.237,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0071 | turnover 115678/7512 | stop=off
+behavior-mm-overconfident-on,165,2026-12-03 17:26:46.237,overconfident#3,SELL,6,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-overconfident-on,165,2026-12-03 17:26:46.237,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0071 | turnover 136459/7464 | stop=off
+behavior-mm-overconfident-on,165,2026-12-03 17:26:46.238,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.54 / ask 157.58 (half-spread 0.02, inventory -55, sentiment +0.02 shifts centre to 157.45)"
+behavior-mm-overconfident-on,166,2026-12-03 17:26:46.238,overconfident#1,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,166,2026-12-03 17:26:46.238,overconfident#2,SELL,24,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,166,2026-12-03 17:26:46.240,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 63382/7534 | stop=off
+behavior-mm-overconfident-on,166,2026-12-03 17:26:46.240,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,166,2026-12-03 17:26:46.241,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.25 / ask 157.29 (half-spread 0.02, inventory -55, sentiment +0.02 shifts centre to 157.16)"
+behavior-mm-overconfident-on,167,2026-12-03 17:26:46.241,overconfident#1,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,167,2026-12-03 17:26:46.241,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0080 | turnover 119450/7632 | stop=off
+behavior-mm-overconfident-on,167,2026-12-03 17:26:46.242,overconfident#3,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,167,2026-12-03 17:26:46.242,overconfident#4,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-overconfident-on,167,2026-12-03 17:26:46.243,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.27 / ask 159.31 (half-spread 0.02, inventory -63, sentiment +0.02 shifts centre to 159.17)"
+behavior-mm-overconfident-on,168,2026-12-03 17:26:46.243,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 92588/7723 | stop=off
+behavior-mm-overconfident-on,168,2026-12-03 17:26:46.244,overconfident#2,SELL,20,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-mm-overconfident-on,168,2026-12-03 17:26:46.244,overconfident#3,SELL,6,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-mm-overconfident-on,168,2026-12-03 17:26:46.244,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 141343/7638 | stop=off
+behavior-mm-overconfident-on,168,2026-12-03 17:26:46.245,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.73 / ask 160.77 (half-spread 0.02, inventory -63, sentiment +0.02 shifts centre to 160.62)"
+behavior-mm-overconfident-on,169,2026-12-03 17:26:46.245,overconfident#1,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,169,2026-12-03 17:26:46.245,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0074 | turnover 122662/7756 | stop=off
+behavior-mm-overconfident-on,169,2026-12-03 17:26:46.246,overconfident#3,SELL,6,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,169,2026-12-03 17:26:46.246,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-overconfident-on,169,2026-12-03 17:26:46.247,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.11 / ask 158.15 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 158.04)"
+behavior-mm-overconfident-on,170,2026-12-03 17:26:46.247,overconfident#1,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,170,2026-12-03 17:26:46.247,overconfident#2,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,170,2026-12-03 17:26:46.248,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 69273/7774 | stop=off
+behavior-mm-overconfident-on,170,2026-12-03 17:26:46.248,overconfident#4,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,170,2026-12-03 17:26:46.249,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.24 / ask 157.28 (half-spread 0.02, inventory -37, sentiment +0.01 shifts centre to 157.18)"
+behavior-mm-overconfident-on,171,2026-12-03 17:26:46.249,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 97482/7904 | stop=off
+behavior-mm-overconfident-on,171,2026-12-03 17:26:46.249,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 123605/7875 | stop=off
+behavior-mm-overconfident-on,171,2026-12-03 17:26:46.250,overconfident#3,SELL,25,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-mm-overconfident-on,171,2026-12-03 17:26:46.250,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 146237/7811 | stop=off
+behavior-mm-overconfident-on,171,2026-12-03 17:26:46.250,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.36 / ask 158.40 (half-spread 0.02, inventory -51, sentiment +0.01 shifts centre to 158.27)"
+behavior-mm-overconfident-on,172,2026-12-03 17:26:46.251,overconfident#1,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-overconfident-on,172,2026-12-03 17:26:46.251,overconfident#2,SELL,5,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-overconfident-on,172,2026-12-03 17:26:46.251,overconfident#3,SELL,6,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-overconfident-on,172,2026-12-03 17:26:46.252,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-overconfident-on,172,2026-12-03 17:26:46.252,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.75 / ask 155.79 (half-spread 0.02, inventory -48, sentiment +0.01 shifts centre to 155.67)"
+behavior-mm-overconfident-on,173,2026-12-03 17:26:46.253,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 101374/8024 | stop=off
+behavior-mm-overconfident-on,173,2026-12-03 17:26:46.254,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 124383/7995 | stop=off
+behavior-mm-overconfident-on,173,2026-12-03 17:26:46.254,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 74164/7952 | stop=off
+behavior-mm-overconfident-on,173,2026-12-03 17:26:46.254,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 150129/7922 | stop=off
+behavior-mm-overconfident-on,173,2026-12-03 17:26:46.255,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.80 / ask 155.84 (half-spread 0.02, inventory -48, sentiment +0.01 shifts centre to 155.72)"
+behavior-mm-overconfident-on,174,2026-12-03 17:26:46.255,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 101374/8090 | stop=off
+behavior-mm-overconfident-on,174,2026-12-03 17:26:46.255,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 124383/8055 | stop=off
+behavior-mm-overconfident-on,174,2026-12-03 17:26:46.255,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 74164/8012 | stop=off
+behavior-mm-overconfident-on,174,2026-12-03 17:26:46.256,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 150129/7981 | stop=off
+behavior-mm-overconfident-on,174,2026-12-03 17:26:46.256,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.71 / ask 157.75 (half-spread 0.02, inventory -68, sentiment +0.01 shifts centre to 157.59)"
+behavior-mm-overconfident-on,175,2026-12-03 17:26:46.256,overconfident#1,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,175,2026-12-03 17:26:46.257,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 124383/8116 | stop=off
+behavior-mm-overconfident-on,175,2026-12-03 17:26:46.257,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 74164/8072 | stop=off
+behavior-mm-overconfident-on,175,2026-12-03 17:26:46.257,overconfident#4,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-overconfident-on,175,2026-12-03 17:26:46.257,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.18 / ask 157.22 (half-spread 0.02, inventory -48, sentiment +0.01 shifts centre to 157.10)"
+behavior-mm-overconfident-on,176,2026-12-03 17:26:46.258,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 105302/8211 | stop=off
+behavior-mm-overconfident-on,176,2026-12-03 17:26:46.258,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 124383/8176 | stop=off
+behavior-mm-overconfident-on,176,2026-12-03 17:26:46.258,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 74164/8133 | stop=off
+behavior-mm-overconfident-on,176,2026-12-03 17:26:46.258,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 154056/8099 | stop=off
+behavior-mm-overconfident-on,176,2026-12-03 17:26:46.258,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.92 / ask 157.96 (half-spread 0.02, inventory -68, sentiment +0.01 shifts centre to 157.80)"
+behavior-mm-overconfident-on,187,2026-12-03 17:26:46.260,overconfident#1,BUY,42,0.55,"downside averaging: lossPct=9.77% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=127.76 (-10%)"
+behavior-mm-overconfident-on,187,2026-12-03 17:26:46.260,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0022 | turnover 124383/8236 | stop=off
+behavior-mm-overconfident-on,187,2026-12-03 17:26:46.260,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=9.93% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=127.76 (-10%)"
+behavior-mm-overconfident-on,187,2026-12-03 17:26:46.260,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=10.47% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=127.76 (-10%)"
+behavior-mm-overconfident-on,187,2026-12-03 17:26:46.261,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.38 / ask 141.42 (half-spread 0.02, inventory -68, sentiment -0.41 shifts centre to 141.27)"
+behavior-mm-overconfident-on,188,2026-12-03 17:26:46.262,overconfident#1,BUY,42,0.55,"downside averaging: lossPct=10.54% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.67 (-10%)"
+behavior-mm-overconfident-on,188,2026-12-03 17:26:46.262,overconfident#2,BUY,42,0.55,"downside averaging: lossPct=7.91% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.67 (-10%)"
+behavior-mm-overconfident-on,188,2026-12-03 17:26:46.262,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=10.70% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.67 (-10%)"
+behavior-mm-overconfident-on,188,2026-12-03 17:26:46.262,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.24% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.67 (-10%)"
+behavior-mm-overconfident-on,188,2026-12-03 17:26:46.262,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.22 / ask 140.26 (half-spread 0.02, inventory -88, sentiment -0.37 shifts centre to 140.07)"
+behavior-mm-overconfident-on,189,2026-12-03 17:26:46.262,overconfident#1,BUY,43,0.55,"downside averaging: lossPct=7.55% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.78 (-10%)"
+behavior-mm-overconfident-on,189,2026-12-03 17:26:46.263,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=8.56% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.78 (-10%)"
+behavior-mm-overconfident-on,189,2026-12-03 17:26:46.263,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=11.33% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.78 (-10%)"
+behavior-mm-overconfident-on,189,2026-12-03 17:26:46.263,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.87% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.78 (-10%)"
+behavior-mm-overconfident-on,189,2026-12-03 17:26:46.263,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.29 / ask 139.33 (half-spread 0.02, inventory -108, sentiment -0.33 shifts centre to 139.09)"
+behavior-mm-overconfident-on,190,2026-12-03 17:26:46.264,overconfident#1,BUY,43,0.55,"downside averaging: lossPct=7.48% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.36 (-10%)"
+behavior-mm-overconfident-on,190,2026-12-03 17:26:46.264,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=10.31% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.36 (-10%)"
+behavior-mm-overconfident-on,190,2026-12-03 17:26:46.264,overconfident#3,BUY,43,0.55,"downside averaging: lossPct=13.03% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.36 (-10%)"
+behavior-mm-overconfident-on,190,2026-12-03 17:26:46.264,overconfident#4,BUY,43,0.55,"downside averaging: lossPct=13.56% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.36 (-10%)"
+behavior-mm-overconfident-on,190,2026-12-03 17:26:46.265,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.67 / ask 136.71 (half-spread 0.02, inventory -128, sentiment -0.30 shifts centre to 136.43)"
+behavior-mm-overconfident-on,191,2026-12-03 17:26:46.265,overconfident#1,BUY,43,0.55,"downside averaging: lossPct=6.13% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.23 (-10%)"
+behavior-mm-overconfident-on,191,2026-12-03 17:26:46.265,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=10.41% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.23 (-10%)"
+behavior-mm-overconfident-on,191,2026-12-03 17:26:46.265,overconfident#3,BUY,43,0.55,"downside averaging: lossPct=13.12% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.23 (-10%)"
+behavior-mm-overconfident-on,191,2026-12-03 17:26:46.266,overconfident#4,BUY,43,0.55,"downside averaging: lossPct=13.65% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.23 (-10%)"
+behavior-mm-overconfident-on,191,2026-12-03 17:26:46.266,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.57 / ask 136.61 (half-spread 0.02, inventory -148, sentiment -0.27 shifts centre to 136.29)"
+behavior-mm-overconfident-on,192,2026-12-03 17:26:46.266,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0041 | turnover 134966/8516 | stop=on
+behavior-mm-overconfident-on,192,2026-12-03 17:26:46.267,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=9.24% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.84 (-10%)"
+behavior-mm-overconfident-on,192,2026-12-03 17:26:46.267,overconfident#3,BUY,43,0.55,"downside averaging: lossPct=11.98% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.84 (-10%)"
+behavior-mm-overconfident-on,192,2026-12-03 17:26:46.267,overconfident#4,BUY,43,0.55,"downside averaging: lossPct=12.52% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.84 (-10%)"
+behavior-mm-overconfident-on,192,2026-12-03 17:26:46.268,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.40 / ask 138.44 (half-spread 0.02, inventory -168, sentiment -0.24 shifts centre to 138.09)"
+behavior-mm-overconfident-on,193,2026-12-03 17:26:46.268,overconfident#1,BUY,13,0.55,"downside averaging: lossPct=5.81% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.41 (-10%)"
+behavior-mm-overconfident-on,193,2026-12-03 17:26:46.268,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=10.28% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.41 (-10%)"
+behavior-mm-overconfident-on,193,2026-12-03 17:26:46.268,overconfident#3,BUY,43,0.55,"downside averaging: lossPct=13.00% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.41 (-10%)"
+behavior-mm-overconfident-on,193,2026-12-03 17:26:46.268,overconfident#4,BUY,43,0.55,"downside averaging: lossPct=13.53% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.41 (-10%)"
+behavior-mm-overconfident-on,193,2026-12-03 17:26:46.270,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.86 / ask 136.90 (half-spread 0.02, inventory -188, sentiment -0.22 shifts centre to 136.50)"
+behavior-mm-overconfident-on,194,2026-12-03 17:26:46.270,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 136748/8625 | stop=on
+behavior-mm-overconfident-on,194,2026-12-03 17:26:46.270,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=6.24% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.65 (-10%)"
+behavior-mm-overconfident-on,194,2026-12-03 17:26:46.270,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=11.42% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.65 (-10%)"
+behavior-mm-overconfident-on,194,2026-12-03 17:26:46.271,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.96% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.65 (-10%)"
+behavior-mm-overconfident-on,194,2026-12-03 17:26:46.271,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.39 / ask 139.43 (half-spread 0.02, inventory -208, sentiment -0.20 shifts centre to 138.99)"
+behavior-mm-overconfident-on,195,2026-12-03 17:26:46.271,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0091 | turnover 136748/8729 | stop=on
+behavior-mm-overconfident-on,195,2026-12-03 17:26:46.272,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0091 | turnover 165949/8708 | stop=on
+behavior-mm-overconfident-on,195,2026-12-03 17:26:46.272,overconfident#3,BUY,41,0.55,"downside averaging: lossPct=9.15% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=128.86 (-10%)"
+behavior-mm-overconfident-on,195,2026-12-03 17:26:46.272,overconfident#4,BUY,41,0.55,"downside averaging: lossPct=9.70% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=128.86 (-10%)"
+behavior-mm-overconfident-on,195,2026-12-03 17:26:46.273,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.12 / ask 143.16 (half-spread 0.02, inventory -228, sentiment +0.23 shifts centre to 142.68)"
+behavior-mm-overconfident-on,196,2026-12-03 17:26:46.273,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0082 | turnover 136748/8813 | stop=on
+behavior-mm-overconfident-on,196,2026-12-03 17:26:46.273,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0082 | turnover 165949/8762 | stop=on
+behavior-mm-overconfident-on,196,2026-12-03 17:26:46.274,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0082 | turnover 127283/8701 | stop=on
+behavior-mm-overconfident-on,196,2026-12-03 17:26:46.274,overconfident#4,BUY,41,0.55,"downside averaging: lossPct=9.04% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=129.81 (-10%)"
+behavior-mm-overconfident-on,196,2026-12-03 17:26:46.275,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.20 / ask 144.24 (half-spread 0.02, inventory -248, sentiment +0.21 shifts centre to 143.72)"
+behavior-mm-overconfident-on,197,2026-12-03 17:26:46.275,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 136748/8864 | stop=on
+behavior-mm-overconfident-on,197,2026-12-03 17:26:46.275,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 165949/8815 | stop=on
+behavior-mm-overconfident-on,197,2026-12-03 17:26:46.275,overconfident#3,BUY,41,0.55,"downside averaging: lossPct=5.15% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=128.46 (-10%)"
+behavior-mm-overconfident-on,197,2026-12-03 17:26:46.276,overconfident#4,BUY,41,0.55,"downside averaging: lossPct=9.99% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=128.46 (-10%)"
+behavior-mm-overconfident-on,197,2026-12-03 17:26:46.276,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.73 / ask 142.77 (half-spread 0.02, inventory -268, sentiment +0.19 shifts centre to 142.22)"
+behavior-mm-overconfident-on,198,2026-12-03 17:26:46.276,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0091 | turnover 136748/8928 | stop=on
+behavior-mm-overconfident-on,198,2026-12-03 17:26:46.277,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0091 | turnover 165949/8863 | stop=on
+behavior-mm-overconfident-on,198,2026-12-03 17:26:46.277,overconfident#3,BUY,41,0.55,"downside averaging: lossPct=5.29% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=128.27 (-10%)"
+behavior-mm-overconfident-on,198,2026-12-03 17:26:46.277,overconfident#4,BUY,41,0.55,"downside averaging: lossPct=10.12% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=128.27 (-10%)"
+behavior-mm-overconfident-on,198,2026-12-03 17:26:46.278,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.56 / ask 142.60 (half-spread 0.02, inventory -288, sentiment +0.17 shifts centre to 142.00)"
+behavior-mm-overconfident-on,199,2026-12-03 17:26:46.278,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0094 | turnover 136748/8987 | stop=on
+behavior-mm-overconfident-on,199,2026-12-03 17:26:46.278,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0094 | turnover 165949/8910 | stop=on
+behavior-mm-overconfident-on,199,2026-12-03 17:26:46.278,overconfident#3,BUY,41,0.55,"downside averaging: lossPct=5.60% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=127.85 (-10%)"
+behavior-mm-overconfident-on,199,2026-12-03 17:26:46.279,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=10.41% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=127.85 (-10%)"
+behavior-mm-overconfident-on,199,2026-12-03 17:26:46.279,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.13 / ask 142.17 (half-spread 0.02, inventory -308, sentiment +0.15 shifts centre to 141.54)"
+behavior-mm-overconfident-on,200,2026-12-03 17:26:46.279,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136748/9035 | stop=on
+behavior-mm-overconfident-on,200,2026-12-03 17:26:46.280,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 165949/8958 | stop=on
+behavior-mm-overconfident-on,200,2026-12-03 17:26:46.280,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=6.25% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.97 (-10%)"
+behavior-mm-overconfident-on,200,2026-12-03 17:26:46.280,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.03% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.97 (-10%)"
+behavior-mm-overconfident-on,200,2026-12-03 17:26:46.281,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.20 / ask 141.24 (half-spread 0.02, inventory -328, sentiment +0.14 shifts centre to 140.56)"
+behavior-mm-overconfident-on,201,2026-12-03 17:26:46.284,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 136748/9082 | stop=on
+behavior-mm-overconfident-on,201,2026-12-03 17:26:46.285,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 165949/9006 | stop=on
+behavior-mm-overconfident-on,201,2026-12-03 17:26:46.285,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=6.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.19 (-10%)"
+behavior-mm-overconfident-on,201,2026-12-03 17:26:46.285,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.58% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.19 (-10%)"
+behavior-mm-overconfident-on,201,2026-12-03 17:26:46.286,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.36 / ask 140.40 (half-spread 0.02, inventory -348, sentiment +0.12 shifts centre to 139.69)"
+behavior-mm-overconfident-on,202,2026-12-03 17:26:46.286,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0108 | turnover 136748/9128 | stop=on
+behavior-mm-overconfident-on,202,2026-12-03 17:26:46.286,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0108 | turnover 165949/9055 | stop=on
+behavior-mm-overconfident-on,202,2026-12-03 17:26:46.287,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=7.37% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.46 (-10%)"
+behavior-mm-overconfident-on,202,2026-12-03 17:26:46.287,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=12.09% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.46 (-10%)"
+behavior-mm-overconfident-on,202,2026-12-03 17:26:46.288,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.59 / ask 139.63 (half-spread 0.02, inventory -368, sentiment +0.11 shifts centre to 138.87)"
+behavior-mm-overconfident-on,203,2026-12-03 17:26:46.288,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0115 | turnover 136748/9168 | stop=on
+behavior-mm-overconfident-on,203,2026-12-03 17:26:46.288,overconfident#2,BUY,1,0.55,"downside averaging: lossPct=5.59% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.15 (-10%)"
+behavior-mm-overconfident-on,203,2026-12-03 17:26:46.288,overconfident#3,BUY,43,0.55,"downside averaging: lossPct=8.33% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.15 (-10%)"
+behavior-mm-overconfident-on,203,2026-12-03 17:26:46.289,overconfident#4,BUY,43,0.55,"downside averaging: lossPct=13.00% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.15 (-10%)"
+behavior-mm-overconfident-on,203,2026-12-03 17:26:46.289,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.16 / ask 138.20 (half-spread 0.02, inventory -376, sentiment +0.10 shifts centre to 137.43)"
+behavior-mm-overconfident-on,204,2026-12-03 17:26:46.289,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 136748/9257 | stop=on
+behavior-mm-overconfident-on,204,2026-12-03 17:26:46.289,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 166087/9185 | stop=on
+behavior-mm-overconfident-on,204,2026-12-03 17:26:46.290,overconfident#3,BUY,42,0.55,"downside averaging: lossPct=6.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.18 (-10%)"
+behavior-mm-overconfident-on,204,2026-12-03 17:26:46.290,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.58% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.18 (-10%)"
+behavior-mm-overconfident-on,204,2026-12-03 17:26:46.290,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.44 / ask 140.48 (half-spread 0.02, inventory -396, sentiment +0.09 shifts centre to 139.67)"
+behavior-mm-overconfident-on,205,2026-12-03 17:26:46.290,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 136748/9327 | stop=on
+behavior-mm-overconfident-on,205,2026-12-03 17:26:46.291,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 166087/9254 | stop=on
+behavior-mm-overconfident-on,205,2026-12-03 17:26:46.291,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 174292/9202 | stop=on
+behavior-mm-overconfident-on,205,2026-12-03 17:26:46.292,overconfident#4,BUY,42,0.55,"downside averaging: lossPct=11.14% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.81 (-10%)"
+behavior-mm-overconfident-on,205,2026-12-03 17:26:46.292,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.18 / ask 141.22 (half-spread 0.02, inventory -416, sentiment +0.08 shifts centre to 140.36)"
+behavior-mm-overconfident-on,206,2026-12-03 17:26:46.293,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0036 | turnover 136748/9356 | stop=on
+behavior-mm-overconfident-on,206,2026-12-03 17:26:46.293,overconfident#2,BUY,1,0.55,"downside averaging: lossPct=5.70% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.01 (-10%)"
+behavior-mm-overconfident-on,206,2026-12-03 17:26:46.293,overconfident#3,BUY,13,0.55,"downside averaging: lossPct=5.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.01 (-10%)"
+behavior-mm-overconfident-on,206,2026-12-03 17:26:46.294,overconfident#4,BUY,43,0.55,"downside averaging: lossPct=5.21% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.01 (-10%)"
+behavior-mm-overconfident-on,206,2026-12-03 17:26:46.294,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.03 / ask 138.07 (half-spread 0.02, inventory -396, sentiment +0.07 shifts centre to 137.26)"
+behavior-mm-overconfident-on,207,2026-12-03 17:26:46.294,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 136748/9485 | stop=on
+behavior-mm-overconfident-on,207,2026-12-03 17:26:46.295,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 166225/9422 | stop=on
+behavior-mm-overconfident-on,207,2026-12-03 17:26:46.295,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 176083/9364 | stop=on
+behavior-mm-overconfident-on,207,2026-12-03 17:26:46.296,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 272083/9345 | stop=on
+behavior-mm-overconfident-on,207,2026-12-03 17:26:46.296,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.94 / ask 144.98 (half-spread 0.02, inventory -416, sentiment +0.57 shifts centre to 144.13)"
+behavior-mm-overconfident-on,208,2026-12-03 17:26:46.296,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 136748/9530 | stop=on
+behavior-mm-overconfident-on,208,2026-12-03 17:26:46.296,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 166225/9466 | stop=on
+behavior-mm-overconfident-on,208,2026-12-03 17:26:46.297,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 176083/9411 | stop=on
+behavior-mm-overconfident-on,208,2026-12-03 17:26:46.297,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 272083/9403 | stop=on
+behavior-mm-overconfident-on,208,2026-12-03 17:26:46.298,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.79 / ask 143.83 (half-spread 0.02, inventory -396, sentiment +0.51 shifts centre to 143.02)"
+behavior-mm-overconfident-on,209,2026-12-03 17:26:46.298,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0083 | turnover 136748/9590 | stop=on
+behavior-mm-overconfident-on,209,2026-12-03 17:26:46.298,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0083 | turnover 166225/9532 | stop=on
+behavior-mm-overconfident-on,209,2026-12-03 17:26:46.298,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0083 | turnover 176083/9479 | stop=on
+behavior-mm-overconfident-on,209,2026-12-03 17:26:46.299,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0083 | turnover 272083/9472 | stop=on
+behavior-mm-overconfident-on,209,2026-12-03 17:26:46.300,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.43 / ask 144.47 (half-spread 0.02, inventory -376, sentiment +0.46 shifts centre to 143.70)"
+behavior-mm-overconfident-on,210,2026-12-03 17:26:46.300,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0077 | turnover 136748/9648 | stop=on
+behavior-mm-overconfident-on,210,2026-12-03 17:26:46.300,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0077 | turnover 166225/9600 | stop=on
+behavior-mm-overconfident-on,210,2026-12-03 17:26:46.300,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0077 | turnover 176083/9553 | stop=on
+behavior-mm-overconfident-on,210,2026-12-03 17:26:46.300,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0077 | turnover 272083/9546 | stop=on
+behavior-mm-overconfident-on,210,2026-12-03 17:26:46.301,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.45 / ask 145.49 (half-spread 0.02, inventory -356, sentiment +0.41 shifts centre to 144.75)"
+behavior-mm-overconfident-on,211,2026-12-03 17:26:46.301,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0064 | turnover 136748/9708 | stop=on
+behavior-mm-overconfident-on,211,2026-12-03 17:26:46.301,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0064 | turnover 166225/9669 | stop=on
+behavior-mm-overconfident-on,211,2026-12-03 17:26:46.302,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0064 | turnover 176083/9646 | stop=on
+behavior-mm-overconfident-on,211,2026-12-03 17:26:46.302,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0064 | turnover 272083/9639 | stop=on
+behavior-mm-overconfident-on,211,2026-12-03 17:26:46.302,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 147.84 / ask 147.88 (half-spread 0.02, inventory -336, sentiment +0.37 shifts centre to 147.19)"
+behavior-mm-overconfident-on,212,2026-12-03 17:26:46.303,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0072 | turnover 136748/9770 | stop=on
+behavior-mm-overconfident-on,212,2026-12-03 17:26:46.303,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0072 | turnover 166225/9721 | stop=on
+behavior-mm-overconfident-on,212,2026-12-03 17:26:46.303,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0072 | turnover 176083/9684 | stop=on
+behavior-mm-overconfident-on,212,2026-12-03 17:26:46.303,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0072 | turnover 272083/9677 | stop=on
+behavior-mm-overconfident-on,212,2026-12-03 17:26:46.304,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 146.21 / ask 146.25 (half-spread 0.02, inventory -316, sentiment +0.33 shifts centre to 145.60)"
+behavior-mm-overconfident-on,213,2026-12-03 17:26:46.304,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0074 | turnover 136748/9831 | stop=on
+behavior-mm-overconfident-on,213,2026-12-03 17:26:46.305,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0074 | turnover 166225/9781 | stop=on
+behavior-mm-overconfident-on,213,2026-12-03 17:26:46.305,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0074 | turnover 176083/9739 | stop=on
+behavior-mm-overconfident-on,213,2026-12-03 17:26:46.305,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0074 | turnover 272083/9732 | stop=on
+behavior-mm-overconfident-on,213,2026-12-03 17:26:46.305,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.79 / ask 145.83 (half-spread 0.02, inventory -296, sentiment +0.30 shifts centre to 145.22)"
+behavior-mm-overconfident-on,214,2026-12-03 17:26:46.306,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 136748/9891 | stop=on
+behavior-mm-overconfident-on,214,2026-12-03 17:26:46.306,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 166225/9841 | stop=on
+behavior-mm-overconfident-on,214,2026-12-03 17:26:46.306,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 176083/9767 | stop=on
+behavior-mm-overconfident-on,214,2026-12-03 17:26:46.306,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 272083/9761 | stop=on
+behavior-mm-overconfident-on,214,2026-12-03 17:26:46.307,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.42 / ask 143.46 (half-spread 0.02, inventory -276, sentiment +0.27 shifts centre to 142.89)"
+behavior-mm-overconfident-on,215,2026-12-03 17:26:46.307,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 136748/9951 | stop=on
+behavior-mm-overconfident-on,215,2026-12-03 17:26:46.307,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 166225/9898 | stop=on
+behavior-mm-overconfident-on,215,2026-12-03 17:26:46.307,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 176083/9828 | stop=on
+behavior-mm-overconfident-on,215,2026-12-03 17:26:46.308,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 272083/9821 | stop=on
+behavior-mm-overconfident-on,215,2026-12-03 17:26:46.308,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.53 / ask 143.57 (half-spread 0.02, inventory -296, sentiment +0.24 shifts centre to 142.96)"
+behavior-mm-overconfident-on,216,2026-12-03 17:26:46.308,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136748/10011 | stop=on
+behavior-mm-overconfident-on,216,2026-12-03 17:26:46.310,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 166225/9947 | stop=on
+behavior-mm-overconfident-on,216,2026-12-03 17:26:46.310,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 176083/9857 | stop=on
+behavior-mm-overconfident-on,216,2026-12-03 17:26:46.310,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 272083/9850 | stop=on
+behavior-mm-overconfident-on,216,2026-12-03 17:26:46.311,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.35 / ask 141.39 (half-spread 0.02, inventory -316, sentiment +0.22 shifts centre to 140.74)"
+behavior-mm-overconfident-on,217,2026-12-03 17:26:46.311,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0016 | turnover 136748/10072 | stop=on
+behavior-mm-overconfident-on,217,2026-12-03 17:26:46.311,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0016 | turnover 166225/10004 | stop=on
+behavior-mm-overconfident-on,217,2026-12-03 17:26:46.312,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0016 | turnover 176083/9920 | stop=on
+behavior-mm-overconfident-on,217,2026-12-03 17:26:46.312,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0016 | turnover 272083/9912 | stop=on
+behavior-mm-overconfident-on,217,2026-12-03 17:26:46.312,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.65 / ask 141.69 (half-spread 0.02, inventory -336, sentiment +0.20 shifts centre to 141.00)"
+behavior-mm-overconfident-on,218,2026-12-03 17:26:46.313,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 136748/10132 | stop=on
+behavior-mm-overconfident-on,218,2026-12-03 17:26:46.313,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 166225/10058 | stop=on
+behavior-mm-overconfident-on,218,2026-12-03 17:26:46.313,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 176083/9973 | stop=on
+behavior-mm-overconfident-on,218,2026-12-03 17:26:46.313,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 272083/9966 | stop=on
+behavior-mm-overconfident-on,218,2026-12-03 17:26:46.314,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.28 / ask 141.32 (half-spread 0.02, inventory -356, sentiment +0.18 shifts centre to 140.58)"
+behavior-mm-overconfident-on,229,2026-12-03 17:26:46.314,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0042 | turnover 136748/10192 | stop=on
+behavior-mm-overconfident-on,229,2026-12-03 17:26:46.314,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=5.20% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.60 (-10%)"
+behavior-mm-overconfident-on,229,2026-12-03 17:26:46.314,overconfident#3,BUY,4,0.55,"downside averaging: lossPct=6.73% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.60 (-10%)"
+behavior-mm-overconfident-on,229,2026-12-03 17:26:46.315,overconfident#4,BUY,4,0.55,"downside averaging: lossPct=5.21% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.60 (-10%)"
+behavior-mm-overconfident-on,229,2026-12-03 17:26:46.315,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.34 / ask 136.38 (half-spread 0.02, inventory -376, sentiment -0.24 shifts centre to 135.61)"
+behavior-mm-overconfident-on,230,2026-12-03 17:26:46.315,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0044 | turnover 136748/10244 | stop=on
+behavior-mm-overconfident-on,230,2026-12-03 17:26:46.315,overconfident#2,BUY,43,0.55,"downside averaging: lossPct=5.21% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.59 (-10%)"
+behavior-mm-overconfident-on,230,2026-12-03 17:26:46.316,overconfident#3,BUY,4,0.55,"downside averaging: lossPct=6.73% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.59 (-10%)"
+behavior-mm-overconfident-on,230,2026-12-03 17:26:46.316,overconfident#4,BUY,4,0.55,"downside averaging: lossPct=5.22% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.59 (-10%)"
+behavior-mm-overconfident-on,230,2026-12-03 17:26:46.316,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.38 / ask 136.42 (half-spread 0.02, inventory -396, sentiment -0.22 shifts centre to 135.61)"
+behavior-mm-overconfident-on,231,2026-12-03 17:26:46.317,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0036 | turnover 136748/10304 | stop=on
+behavior-mm-overconfident-on,231,2026-12-03 17:26:46.317,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0036 | turnover 177940/10203 | stop=on
+behavior-mm-overconfident-on,231,2026-12-03 17:26:46.317,overconfident#3,BUY,3,0.55,"downside averaging: lossPct=5.63% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.05 (-10%)"
+behavior-mm-overconfident-on,231,2026-12-03 17:26:46.318,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0036 | turnover 273172/10097 | stop=on
+behavior-mm-overconfident-on,231,2026-12-03 17:26:46.318,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.03 / ask 138.07 (half-spread 0.02, inventory -416, sentiment -0.19 shifts centre to 137.22)"
+behavior-mm-overconfident-on,232,2026-12-03 17:26:46.318,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136748/10373 | stop=on
+behavior-mm-overconfident-on,232,2026-12-03 17:26:46.319,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 177940/10285 | stop=on
+behavior-mm-overconfident-on,232,2026-12-03 17:26:46.319,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 177587/10195 | stop=on
+behavior-mm-overconfident-on,232,2026-12-03 17:26:46.319,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 273172/10187 | stop=on
+behavior-mm-overconfident-on,232,2026-12-03 17:26:46.320,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.25 / ask 140.29 (half-spread 0.02, inventory -436, sentiment -0.17 shifts centre to 139.40)"
+behavior-mm-overconfident-on,233,2026-12-03 17:26:46.320,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 136748/10433 | stop=on
+behavior-mm-overconfident-on,233,2026-12-03 17:26:46.320,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 177940/10340 | stop=on
+behavior-mm-overconfident-on,233,2026-12-03 17:26:46.320,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 177587/10250 | stop=on
+behavior-mm-overconfident-on,233,2026-12-03 17:26:46.320,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 273172/10243 | stop=on
+behavior-mm-overconfident-on,233,2026-12-03 17:26:46.320,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.95 / ask 139.99 (half-spread 0.02, inventory -426, sentiment -0.16 shifts centre to 139.12)"
+behavior-mm-overconfident-on,234,2026-12-03 17:26:46.321,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0101 | turnover 136748/10494 | stop=on
+behavior-mm-overconfident-on,234,2026-12-03 17:26:46.321,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0101 | turnover 177940/10415 | stop=on
+behavior-mm-overconfident-on,234,2026-12-03 17:26:46.321,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0101 | turnover 177587/10324 | stop=on
+behavior-mm-overconfident-on,234,2026-12-03 17:26:46.321,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0101 | turnover 273172/10317 | stop=on
+behavior-mm-overconfident-on,234,2026-12-03 17:26:46.322,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.97 / ask 141.01 (half-spread 0.02, inventory -426, sentiment -0.14 shifts centre to 140.14)"
+behavior-mm-overconfident-on,235,2026-12-03 17:26:46.322,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136748/10554 | stop=on
+behavior-mm-overconfident-on,235,2026-12-03 17:26:46.322,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 177940/10483 | stop=on
+behavior-mm-overconfident-on,235,2026-12-03 17:26:46.322,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 177587/10392 | stop=on
+behavior-mm-overconfident-on,235,2026-12-03 17:26:46.322,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 273172/10384 | stop=on
+behavior-mm-overconfident-on,235,2026-12-03 17:26:46.323,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.46 / ask 141.50 (half-spread 0.02, inventory -406, sentiment -0.13 shifts centre to 140.67)"
+behavior-mm-overconfident-on,236,2026-12-03 17:26:46.323,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0116 | turnover 136748/10614 | stop=on
+behavior-mm-overconfident-on,236,2026-12-03 17:26:46.323,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0116 | turnover 177940/10503 | stop=on
+behavior-mm-overconfident-on,236,2026-12-03 17:26:46.323,overconfident#3,BUY,2,0.55,"downside averaging: lossPct=5.85% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.71 (-10%)"
+behavior-mm-overconfident-on,236,2026-12-03 17:26:46.325,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0116 | turnover 273172/10386 | stop=on
+behavior-mm-overconfident-on,236,2026-12-03 17:26:46.325,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.52 / ask 137.56 (half-spread 0.02, inventory -386, sentiment -0.47 shifts centre to 136.77)"
+behavior-mm-overconfident-on,237,2026-12-03 17:26:46.325,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0118 | turnover 136748/10675 | stop=on
+behavior-mm-overconfident-on,237,2026-12-03 17:26:46.325,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0118 | turnover 177940/10557 | stop=on
+behavior-mm-overconfident-on,237,2026-12-03 17:26:46.326,overconfident#3,BUY,2,0.55,"downside averaging: lossPct=5.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.75 (-10%)"
+behavior-mm-overconfident-on,237,2026-12-03 17:26:46.326,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0118 | turnover 273172/10446 | stop=on
+behavior-mm-overconfident-on,237,2026-12-03 17:26:46.326,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.61 / ask 137.65 (half-spread 0.02, inventory -406, sentiment -0.43 shifts centre to 136.82)"
+behavior-mm-overconfident-on,248,2026-12-03 17:26:46.327,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 136748/10735 | stop=on
+behavior-mm-overconfident-on,248,2026-12-03 17:26:46.327,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 177940/10674 | stop=on
+behavior-mm-overconfident-on,248,2026-12-03 17:26:46.327,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 178136/10574 | stop=on
+behavior-mm-overconfident-on,248,2026-12-03 17:26:46.327,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 273172/10567 | stop=on
+behavior-mm-overconfident-on,248,2026-12-03 17:26:46.328,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.81 / ask 141.85 (half-spread 0.02, inventory -426, sentiment -0.13 shifts centre to 140.98)"
+behavior-mm-overconfident-on,249,2026-12-03 17:26:46.328,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 136748/10795 | stop=on
+behavior-mm-overconfident-on,249,2026-12-03 17:26:46.328,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 177940/10746 | stop=on
+behavior-mm-overconfident-on,249,2026-12-03 17:26:46.328,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 178136/10650 | stop=on
+behavior-mm-overconfident-on,249,2026-12-03 17:26:46.328,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 273172/10642 | stop=on
+behavior-mm-overconfident-on,249,2026-12-03 17:26:46.328,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.84 / ask 142.88 (half-spread 0.02, inventory -406, sentiment -0.12 shifts centre to 142.04)"
+behavior-mm-overconfident-on,250,2026-12-03 17:26:46.330,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 136748/10856 | stop=on
+behavior-mm-overconfident-on,250,2026-12-03 17:26:46.330,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 177940/10778 | stop=on
+behavior-mm-overconfident-on,250,2026-12-03 17:26:46.330,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 178136/10673 | stop=on
+behavior-mm-overconfident-on,250,2026-12-03 17:26:46.331,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 273172/10665 | stop=on
+behavior-mm-overconfident-on,250,2026-12-03 17:26:46.331,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.42 / ask 140.46 (half-spread 0.02, inventory -386, sentiment -0.11 shifts centre to 139.67)"
+behavior-mm-overconfident-on,251,2026-12-03 17:26:46.334,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136748/10916 | stop=on
+behavior-mm-overconfident-on,251,2026-12-03 17:26:46.335,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 177940/10847 | stop=on
+behavior-mm-overconfident-on,251,2026-12-03 17:26:46.335,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 178136/10745 | stop=on
+behavior-mm-overconfident-on,251,2026-12-03 17:26:46.335,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 273172/10737 | stop=on
+behavior-mm-overconfident-on,251,2026-12-03 17:26:46.336,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.23 / ask 141.27 (half-spread 0.02, inventory -386, sentiment -0.10 shifts centre to 140.48)"
+behavior-mm-overconfident-on,252,2026-12-03 17:26:46.336,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 136748/10976 | stop=on
+behavior-mm-overconfident-on,252,2026-12-03 17:26:46.336,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 177940/10896 | stop=on
+behavior-mm-overconfident-on,252,2026-12-03 17:26:46.336,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 178136/10784 | stop=on
+behavior-mm-overconfident-on,252,2026-12-03 17:26:46.337,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 273172/10776 | stop=on
+behavior-mm-overconfident-on,252,2026-12-03 17:26:46.337,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.90 / ask 139.94 (half-spread 0.02, inventory -366, sentiment -0.09 shifts centre to 139.18)"
+behavior-mm-overconfident-on,253,2026-12-03 17:26:46.337,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 136748/11036 | stop=on
+behavior-mm-overconfident-on,253,2026-12-03 17:26:46.337,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 177940/10972 | stop=on
+behavior-mm-overconfident-on,253,2026-12-03 17:26:46.338,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 178136/10869 | stop=on
+behavior-mm-overconfident-on,253,2026-12-03 17:26:46.338,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 273172/10861 | stop=on
+behavior-mm-overconfident-on,253,2026-12-03 17:26:46.338,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.58 / ask 141.62 (half-spread 0.02, inventory -386, sentiment -0.08 shifts centre to 140.83)"
+behavior-mm-overconfident-on,254,2026-12-03 17:26:46.339,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 136748/11097 | stop=on
+behavior-mm-overconfident-on,254,2026-12-03 17:26:46.339,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 177940/11038 | stop=on
+behavior-mm-overconfident-on,254,2026-12-03 17:26:46.339,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 178136/10937 | stop=on
+behavior-mm-overconfident-on,254,2026-12-03 17:26:46.339,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 273172/10929 | stop=on
+behavior-mm-overconfident-on,254,2026-12-03 17:26:46.340,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.10 / ask 142.14 (half-spread 0.02, inventory -366, sentiment -0.07 shifts centre to 141.39)"
+behavior-mm-overconfident-on,265,2026-12-03 17:26:46.340,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136748/11157 | stop=on
+behavior-mm-overconfident-on,265,2026-12-03 17:26:46.340,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.89% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.72 (-10%)"
+behavior-mm-overconfident-on,265,2026-12-03 17:26:46.340,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.70% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.72 (-10%)"
+behavior-mm-overconfident-on,265,2026-12-03 17:26:46.340,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.26% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.72 (-10%)"
+behavior-mm-overconfident-on,265,2026-12-03 17:26:46.341,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.57 / ask 127.61 (half-spread 0.02, inventory -346, sentiment -0.20 shifts centre to 126.90)"
+behavior-mm-overconfident-on,266,2026-12-03 17:26:46.341,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0104 | turnover 136748/11217 | stop=on
+behavior-mm-overconfident-on,266,2026-12-03 17:26:46.341,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.40% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.07 (-10%)"
+behavior-mm-overconfident-on,266,2026-12-03 17:26:46.341,overconfident#3,BUY,12,0.55,"downside averaging: lossPct=13.19% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.07 (-10%)"
+behavior-mm-overconfident-on,266,2026-12-03 17:26:46.342,overconfident#4,BUY,10,0.55,"downside averaging: lossPct=11.76% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.07 (-10%)"
+behavior-mm-overconfident-on,266,2026-12-03 17:26:46.342,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.86 / ask 126.90 (half-spread 0.02, inventory -346, sentiment -0.18 shifts centre to 126.19)"
+behavior-mm-overconfident-on,267,2026-12-03 17:26:46.342,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0109 | turnover 136748/11278 | stop=on
+behavior-mm-overconfident-on,267,2026-12-03 17:26:46.342,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=11.09% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.18 (-10%)"
+behavior-mm-overconfident-on,267,2026-12-03 17:26:46.343,overconfident#3,BUY,13,0.55,"downside averaging: lossPct=13.86% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.18 (-10%)"
+behavior-mm-overconfident-on,267,2026-12-03 17:26:46.343,overconfident#4,BUY,11,0.55,"downside averaging: lossPct=12.45% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.18 (-10%)"
+behavior-mm-overconfident-on,267,2026-12-03 17:26:46.343,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.88 / ask 125.92 (half-spread 0.02, inventory -346, sentiment -0.16 shifts centre to 125.21)"
+behavior-mm-overconfident-on,268,2026-12-03 17:26:46.343,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136748/11338 | stop=on
+behavior-mm-overconfident-on,268,2026-12-03 17:26:46.344,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.63% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.05 (-10%)"
+behavior-mm-overconfident-on,268,2026-12-03 17:26:46.344,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.45% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.05 (-10%)"
+behavior-mm-overconfident-on,268,2026-12-03 17:26:46.344,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.01% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.05 (-10%)"
+behavior-mm-overconfident-on,268,2026-12-03 17:26:46.344,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.95 / ask 127.99 (half-spread 0.02, inventory -346, sentiment -0.14 shifts centre to 127.28)"
+behavior-mm-overconfident-on,269,2026-12-03 17:26:46.345,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0083 | turnover 136748/11398 | stop=on
+behavior-mm-overconfident-on,269,2026-12-03 17:26:46.345,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=8.91% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-mm-overconfident-on,269,2026-12-03 17:26:46.345,overconfident#3,BUY,10,0.55,"downside averaging: lossPct=11.75% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-mm-overconfident-on,269,2026-12-03 17:26:46.345,overconfident#4,BUY,8,0.55,"downside averaging: lossPct=10.30% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-mm-overconfident-on,269,2026-12-03 17:26:46.345,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.97 / ask 129.01 (half-spread 0.02, inventory -346, sentiment -0.13 shifts centre to 128.30)"
+behavior-mm-overconfident-on,270,2026-12-03 17:26:46.346,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0097 | turnover 136748/11459 | stop=on
+behavior-mm-overconfident-on,270,2026-12-03 17:26:46.346,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.40% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.34 (-10%)"
+behavior-mm-overconfident-on,270,2026-12-03 17:26:46.346,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.23% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.34 (-10%)"
+behavior-mm-overconfident-on,270,2026-12-03 17:26:46.346,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=10.79% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.34 (-10%)"
+behavior-mm-overconfident-on,270,2026-12-03 17:26:46.347,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.28 / ask 128.32 (half-spread 0.02, inventory -346, sentiment -0.12 shifts centre to 127.61)"
+behavior-mm-overconfident-on,271,2026-12-03 17:26:46.347,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0092 | turnover 136748/11519 | stop=on
+behavior-mm-overconfident-on,271,2026-12-03 17:26:46.347,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=8.82% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=116.07 (-10%)"
+behavior-mm-overconfident-on,271,2026-12-03 17:26:46.347,overconfident#3,BUY,10,0.55,"downside averaging: lossPct=11.66% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=116.07 (-10%)"
+behavior-mm-overconfident-on,271,2026-12-03 17:26:46.348,overconfident#4,BUY,8,0.55,"downside averaging: lossPct=10.21% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=116.07 (-10%)"
+behavior-mm-overconfident-on,271,2026-12-03 17:26:46.348,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 129.10 / ask 129.14 (half-spread 0.02, inventory -346, sentiment -0.10 shifts centre to 128.43)"
+behavior-mm-overconfident-on,272,2026-12-03 17:26:46.348,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136748/11579 | stop=on
+behavior-mm-overconfident-on,272,2026-12-03 17:26:46.348,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.60% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.08 (-10%)"
+behavior-mm-overconfident-on,272,2026-12-03 17:26:46.348,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.42% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.08 (-10%)"
+behavior-mm-overconfident-on,272,2026-12-03 17:26:46.348,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=10.98% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.08 (-10%)"
+behavior-mm-overconfident-on,272,2026-12-03 17:26:46.348,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.00 / ask 128.04 (half-spread 0.02, inventory -346, sentiment -0.09 shifts centre to 127.33)"
+behavior-mm-overconfident-on,273,2026-12-03 17:26:46.350,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0101 | turnover 136748/11640 | stop=on
+behavior-mm-overconfident-on,273,2026-12-03 17:26:46.350,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.95% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.64 (-10%)"
+behavior-mm-overconfident-on,273,2026-12-03 17:26:46.350,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.76% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.64 (-10%)"
+behavior-mm-overconfident-on,273,2026-12-03 17:26:46.350,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.32% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.64 (-10%)"
+behavior-mm-overconfident-on,273,2026-12-03 17:26:46.351,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.52 / ask 127.56 (half-spread 0.02, inventory -346, sentiment -0.08 shifts centre to 126.84)"
+behavior-mm-overconfident-on,274,2026-12-03 17:26:46.351,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0163 | turnover 136748/11700 | stop=on
+behavior-mm-overconfident-on,274,2026-12-03 17:26:46.351,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=8.91% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-mm-overconfident-on,274,2026-12-03 17:26:46.351,overconfident#3,BUY,10,0.55,"downside averaging: lossPct=11.75% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-mm-overconfident-on,274,2026-12-03 17:26:46.352,overconfident#4,BUY,8,0.55,"downside averaging: lossPct=10.30% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-mm-overconfident-on,274,2026-12-03 17:26:46.352,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.99 / ask 129.03 (half-spread 0.02, inventory -346, sentiment -0.08 shifts centre to 128.32)"
+behavior-mm-overconfident-on,275,2026-12-03 17:26:46.352,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136748/11760 | stop=on
+behavior-mm-overconfident-on,275,2026-12-03 17:26:46.352,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.92% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.68 (-10%)"
+behavior-mm-overconfident-on,275,2026-12-03 17:26:46.353,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.73% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.68 (-10%)"
+behavior-mm-overconfident-on,275,2026-12-03 17:26:46.353,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.30% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.68 (-10%)"
+behavior-mm-overconfident-on,275,2026-12-03 17:26:46.353,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.56 / ask 127.60 (half-spread 0.02, inventory -346, sentiment -0.07 shifts centre to 126.89)"
+behavior-mm-overconfident-on,276,2026-12-03 17:26:46.353,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0173 | turnover 136748/11820 | stop=on
+behavior-mm-overconfident-on,276,2026-12-03 17:26:46.354,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.25% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.26 (-10%)"
+behavior-mm-overconfident-on,276,2026-12-03 17:26:46.354,overconfident#3,BUY,12,0.55,"downside averaging: lossPct=13.05% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.26 (-10%)"
+behavior-mm-overconfident-on,276,2026-12-03 17:26:46.354,overconfident#4,BUY,10,0.55,"downside averaging: lossPct=11.62% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.26 (-10%)"
+behavior-mm-overconfident-on,276,2026-12-03 17:26:46.354,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.10 / ask 127.14 (half-spread 0.02, inventory -346, sentiment -0.06 shifts centre to 126.43)"
+behavior-mm-overconfident-on,277,2026-12-03 17:26:46.354,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0174 | turnover 136748/11881 | stop=on
+behavior-mm-overconfident-on,277,2026-12-03 17:26:46.355,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.45% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.00 (-10%)"
+behavior-mm-overconfident-on,277,2026-12-03 17:26:46.355,overconfident#3,BUY,12,0.55,"downside averaging: lossPct=13.24% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.00 (-10%)"
+behavior-mm-overconfident-on,277,2026-12-03 17:26:46.355,overconfident#4,BUY,10,0.55,"downside averaging: lossPct=11.81% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.00 (-10%)"
+behavior-mm-overconfident-on,277,2026-12-03 17:26:46.356,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.83 / ask 126.87 (half-spread 0.02, inventory -346, sentiment -0.06 shifts centre to 126.15)"
+behavior-mm-overconfident-on,278,2026-12-03 17:26:46.356,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 136748/11941 | stop=on
+behavior-mm-overconfident-on,278,2026-12-03 17:26:46.356,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.79% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.85 (-10%)"
+behavior-mm-overconfident-on,278,2026-12-03 17:26:46.356,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.60% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.85 (-10%)"
+behavior-mm-overconfident-on,278,2026-12-03 17:26:46.357,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.16% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.85 (-10%)"
+behavior-mm-overconfident-on,278,2026-12-03 17:26:46.357,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.76 / ask 127.80 (half-spread 0.02, inventory -346, sentiment -0.05 shifts centre to 127.09)"
+behavior-mm-overconfident-on,279,2026-12-03 17:26:46.357,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 136748/12001 | stop=on
+behavior-mm-overconfident-on,279,2026-12-03 17:26:46.357,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.67% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.72 (-10%)"
+behavior-mm-overconfident-on,279,2026-12-03 17:26:46.358,overconfident#3,BUY,12,0.55,"downside averaging: lossPct=13.46% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.72 (-10%)"
+behavior-mm-overconfident-on,279,2026-12-03 17:26:46.358,overconfident#4,BUY,10,0.55,"downside averaging: lossPct=12.04% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.72 (-10%)"
+behavior-mm-overconfident-on,279,2026-12-03 17:26:46.358,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.51 / ask 126.55 (half-spread 0.02, inventory -346, sentiment -0.04 shifts centre to 125.84)"
+behavior-mm-overconfident-on,280,2026-12-03 17:26:46.359,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0100 | turnover 136748/12062 | stop=on
+behavior-mm-overconfident-on,280,2026-12-03 17:26:46.359,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=11.19% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.06 (-10%)"
+behavior-mm-overconfident-on,280,2026-12-03 17:26:46.359,overconfident#3,BUY,13,0.55,"downside averaging: lossPct=13.96% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.06 (-10%)"
+behavior-mm-overconfident-on,280,2026-12-03 17:26:46.359,overconfident#4,BUY,11,0.55,"downside averaging: lossPct=12.55% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.06 (-10%)"
+behavior-mm-overconfident-on,280,2026-12-03 17:26:46.359,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.78 / ask 125.82 (half-spread 0.02, inventory -346, sentiment -0.04 shifts centre to 125.11)"
+behavior-mm-overconfident-on,281,2026-12-03 17:26:46.360,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0095 | turnover 136748/12122 | stop=on
+behavior-mm-overconfident-on,281,2026-12-03 17:26:46.360,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.46% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.99 (-10%)"
+behavior-mm-overconfident-on,281,2026-12-03 17:26:46.360,overconfident#3,BUY,12,0.55,"downside averaging: lossPct=13.25% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.99 (-10%)"
+behavior-mm-overconfident-on,281,2026-12-03 17:26:46.360,overconfident#4,BUY,10,0.55,"downside averaging: lossPct=11.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.99 (-10%)"
+behavior-mm-overconfident-on,281,2026-12-03 17:26:46.360,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.81 / ask 126.85 (half-spread 0.02, inventory -346, sentiment -0.04 shifts centre to 126.14)"
+behavior-mm-overconfident-on,282,2026-12-03 17:26:46.360,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0107 | turnover 136748/12182 | stop=on
+behavior-mm-overconfident-on,282,2026-12-03 17:26:46.361,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=12.18% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.79 (-10%)"
+behavior-mm-overconfident-on,282,2026-12-03 17:26:46.361,overconfident#3,BUY,15,0.55,"downside averaging: lossPct=14.92% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.79 (-10%)"
+behavior-mm-overconfident-on,282,2026-12-03 17:26:46.361,overconfident#4,BUY,12,0.55,"downside averaging: lossPct=13.53% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.79 (-10%)"
+behavior-mm-overconfident-on,282,2026-12-03 17:26:46.361,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.38 / ask 124.42 (half-spread 0.02, inventory -346, sentiment -0.03 shifts centre to 123.71)"
+behavior-mm-overconfident-on,283,2026-12-03 17:26:46.361,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0110 | turnover 136748/12243 | stop=on
+behavior-mm-overconfident-on,283,2026-12-03 17:26:46.362,overconfident#2,BUY,48,0.55,"downside averaging: lossPct=12.50% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.39 (-10%)"
+behavior-mm-overconfident-on,283,2026-12-03 17:26:46.362,overconfident#3,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0110 | turnover 204566/11755 | stop=on
+behavior-mm-overconfident-on,283,2026-12-03 17:26:46.362,overconfident#4,BUY,13,0.55,"downside averaging: lossPct=13.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.39 (-10%)"
+behavior-mm-overconfident-on,283,2026-12-03 17:26:46.362,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 123.94 / ask 123.98 (half-spread 0.02, inventory -346, sentiment -0.03 shifts centre to 123.27)"
+behavior-mm-overconfident-on,284,2026-12-03 17:26:46.363,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0102 | turnover 136748/12303 | stop=on
+behavior-mm-overconfident-on,284,2026-12-03 17:26:46.363,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=11.50% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.67 (-10%)"
+behavior-mm-overconfident-on,284,2026-12-03 17:26:46.363,overconfident#3,BUY,14,0.55,"downside averaging: lossPct=14.26% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.67 (-10%)"
+behavior-mm-overconfident-on,284,2026-12-03 17:26:46.363,overconfident#4,BUY,11,0.55,"downside averaging: lossPct=12.85% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.67 (-10%)"
+behavior-mm-overconfident-on,284,2026-12-03 17:26:46.364,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.35 / ask 125.39 (half-spread 0.02, inventory -346, sentiment -0.03 shifts centre to 124.68)"
+behavior-mm-overconfident-on,285,2026-12-03 17:26:46.364,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0105 | turnover 136748/12363 | stop=on
+behavior-mm-overconfident-on,285,2026-12-03 17:26:46.364,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=11.92% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.14 (-10%)"
+behavior-mm-overconfident-on,285,2026-12-03 17:26:46.364,overconfident#3,BUY,14,0.55,"downside averaging: lossPct=14.66% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.14 (-10%)"
+behavior-mm-overconfident-on,285,2026-12-03 17:26:46.364,overconfident#4,BUY,12,0.55,"downside averaging: lossPct=13.26% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.14 (-10%)"
+behavior-mm-overconfident-on,285,2026-12-03 17:26:46.365,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.76 / ask 124.80 (half-spread 0.02, inventory -346, sentiment -0.02 shifts centre to 124.09)"
+behavior-mm-overconfident-on,286,2026-12-03 17:26:46.365,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0105 | turnover 136748/12424 | stop=on
+behavior-mm-overconfident-on,286,2026-12-03 17:26:46.365,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=11.87% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.19 (-10%)"
+behavior-mm-overconfident-on,286,2026-12-03 17:26:46.365,overconfident#3,BUY,14,0.55,"downside averaging: lossPct=14.62% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.19 (-10%)"
+behavior-mm-overconfident-on,286,2026-12-03 17:26:46.366,overconfident#4,BUY,12,0.55,"downside averaging: lossPct=13.22% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.19 (-10%)"
+behavior-mm-overconfident-on,286,2026-12-03 17:26:46.366,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.83 / ask 124.87 (half-spread 0.02, inventory -346, sentiment -0.02 shifts centre to 124.15)"
+behavior-mm-overconfident-on,287,2026-12-03 17:26:46.366,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 136748/12484 | stop=on
+behavior-mm-overconfident-on,287,2026-12-03 17:26:46.366,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.62% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.78 (-10%)"
+behavior-mm-overconfident-on,287,2026-12-03 17:26:46.366,overconfident#3,BUY,12,0.55,"downside averaging: lossPct=13.41% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.78 (-10%)"
+behavior-mm-overconfident-on,287,2026-12-03 17:26:46.367,overconfident#4,BUY,10,0.55,"downside averaging: lossPct=11.99% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.78 (-10%)"
+behavior-mm-overconfident-on,287,2026-12-03 17:26:46.367,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.59 / ask 126.63 (half-spread 0.02, inventory -346, sentiment -0.02 shifts centre to 125.91)"
+behavior-mm-overconfident-on,288,2026-12-03 17:26:46.367,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0169 | turnover 136748/12544 | stop=on
+behavior-mm-overconfident-on,288,2026-12-03 17:26:46.367,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.68% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.98 (-10%)"
+behavior-mm-overconfident-on,288,2026-12-03 17:26:46.368,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.50% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.98 (-10%)"
+behavior-mm-overconfident-on,288,2026-12-03 17:26:46.368,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.06% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.98 (-10%)"
+behavior-mm-overconfident-on,288,2026-12-03 17:26:46.368,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.92 / ask 127.96 (half-spread 0.02, inventory -346, sentiment -0.02 shifts centre to 127.24)"
+behavior-mm-overconfident-on,289,2026-12-03 17:26:46.368,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136748/12604 | stop=on
+behavior-mm-overconfident-on,289,2026-12-03 17:26:46.368,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=10.97% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.34 (-10%)"
+behavior-mm-overconfident-on,289,2026-12-03 17:26:46.368,overconfident#3,BUY,13,0.55,"downside averaging: lossPct=13.75% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.34 (-10%)"
+behavior-mm-overconfident-on,289,2026-12-03 17:26:46.370,overconfident#4,BUY,11,0.55,"downside averaging: lossPct=12.33% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.34 (-10%)"
+behavior-mm-overconfident-on,289,2026-12-03 17:26:46.370,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.10 / ask 126.14 (half-spread 0.02, inventory -346, sentiment -0.02 shifts centre to 125.43)"
+behavior-mm-overconfident-on,290,2026-12-03 17:26:46.370,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0169 | turnover 136748/12665 | stop=on
+behavior-mm-overconfident-on,290,2026-12-03 17:26:46.370,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.66% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.01 (-10%)"
+behavior-mm-overconfident-on,290,2026-12-03 17:26:46.371,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.48% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.01 (-10%)"
+behavior-mm-overconfident-on,290,2026-12-03 17:26:46.371,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=11.04% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.01 (-10%)"
+behavior-mm-overconfident-on,290,2026-12-03 17:26:46.371,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.95 / ask 127.99 (half-spread 0.02, inventory -346, sentiment -0.01 shifts centre to 127.28)"
+behavior-mm-overconfident-on,291,2026-12-03 17:26:46.371,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136748/12725 | stop=on
+behavior-mm-overconfident-on,291,2026-12-03 17:26:46.371,overconfident#2,BUY,47,0.55,"downside averaging: lossPct=11.04% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.25 (-10%)"
+behavior-mm-overconfident-on,291,2026-12-03 17:26:46.372,overconfident#3,BUY,13,0.55,"downside averaging: lossPct=13.82% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.25 (-10%)"
+behavior-mm-overconfident-on,291,2026-12-03 17:26:46.372,overconfident#4,BUY,11,0.55,"downside averaging: lossPct=12.40% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.25 (-10%)"
+behavior-mm-overconfident-on,291,2026-12-03 17:26:46.373,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.00 / ask 126.04 (half-spread 0.02, inventory -346, sentiment -0.01 shifts centre to 125.33)"
+behavior-mm-overconfident-on,292,2026-12-03 17:26:46.373,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0168 | turnover 136748/12785 | stop=on
+behavior-mm-overconfident-on,292,2026-12-03 17:26:46.373,overconfident#2,BUY,46,0.55,"downside averaging: lossPct=9.52% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.18 (-10%)"
+behavior-mm-overconfident-on,292,2026-12-03 17:26:46.374,overconfident#3,BUY,11,0.55,"downside averaging: lossPct=12.35% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.18 (-10%)"
+behavior-mm-overconfident-on,292,2026-12-03 17:26:46.374,overconfident#4,BUY,9,0.55,"downside averaging: lossPct=10.91% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.18 (-10%)"
+behavior-mm-overconfident-on,292,2026-12-03 17:26:46.374,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.14 / ask 128.18 (half-spread 0.02, inventory -346, sentiment -0.01 shifts centre to 127.47)"
+behavior-mm-overconfident-on,293,2026-12-03 17:26:46.374,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0134 | turnover 136748/12846 | stop=on
+behavior-mm-overconfident-on,293,2026-12-03 17:26:46.375,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0134 | turnover 343216/12722 | stop=on
+behavior-mm-overconfident-on,293,2026-12-03 17:26:46.375,overconfident#3,BUY,4,0.55,"downside averaging: lossPct=7.61% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.40 (-10%)"
+behavior-mm-overconfident-on,293,2026-12-03 17:26:46.375,overconfident#4,BUY,2,0.55,"downside averaging: lossPct=6.10% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.40 (-10%)"
+behavior-mm-overconfident-on,293,2026-12-03 17:26:46.375,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.16 / ask 135.20 (half-spread 0.02, inventory -346, sentiment +0.45 shifts centre to 134.49)"
+behavior-mm-overconfident-on,294,2026-12-03 17:26:46.376,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0133 | turnover 136748/12906 | stop=on
+behavior-mm-overconfident-on,294,2026-12-03 17:26:46.376,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0133 | turnover 343216/12778 | stop=on
+behavior-mm-overconfident-on,294,2026-12-03 17:26:46.376,overconfident#3,BUY,5,0.55,"downside averaging: lossPct=7.89% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.04 (-10%)"
+behavior-mm-overconfident-on,294,2026-12-03 17:26:46.377,overconfident#4,BUY,3,0.55,"downside averaging: lossPct=6.38% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.04 (-10%)"
+behavior-mm-overconfident-on,294,2026-12-03 17:26:46.377,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.74 / ask 134.78 (half-spread 0.02, inventory -346, sentiment +0.41 shifts centre to 134.07)"
+behavior-mm-overconfident-on,295,2026-12-03 17:26:46.377,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0107 | turnover 136748/12966 | stop=on
+behavior-mm-overconfident-on,295,2026-12-03 17:26:46.377,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0107 | turnover 343216/12863 | stop=on
+behavior-mm-overconfident-on,295,2026-12-03 17:26:46.378,overconfident#3,BUY,2,0.55,"downside averaging: lossPct=5.72% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.89 (-10%)"
+behavior-mm-overconfident-on,295,2026-12-03 17:26:46.378,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0107 | turnover 309035/12691 | stop=on
+behavior-mm-overconfident-on,295,2026-12-03 17:26:46.378,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.88 / ask 137.92 (half-spread 0.02, inventory -346, sentiment +0.37 shifts centre to 137.21)"
+behavior-mm-overconfident-on,296,2026-12-03 17:26:46.378,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0106 | turnover 136748/13027 | stop=on
+behavior-mm-overconfident-on,296,2026-12-03 17:26:46.379,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0106 | turnover 343216/12923 | stop=on
+behavior-mm-overconfident-on,296,2026-12-03 17:26:46.379,overconfident#3,BUY,2,0.55,"downside averaging: lossPct=5.69% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.93 (-10%)"
+behavior-mm-overconfident-on,296,2026-12-03 17:26:46.379,overconfident#4,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0106 | turnover 309035/12751 | stop=on
+behavior-mm-overconfident-on,296,2026-12-03 17:26:46.380,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.92 / ask 137.96 (half-spread 0.02, inventory -346, sentiment +0.33 shifts centre to 137.25)"
+behavior-mm-overconfident-on,297,2026-12-03 17:26:46.380,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0139 | turnover 136748/13087 | stop=on
+behavior-mm-overconfident-on,297,2026-12-03 17:26:46.380,overconfident#2,BUY,45,0.55,"downside averaging: lossPct=6.02% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=119.65 (-10%)"
+behavior-mm-overconfident-on,297,2026-12-03 17:26:46.380,overconfident#3,BUY,6,0.55,"downside averaging: lossPct=8.95% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=119.65 (-10%)"
+behavior-mm-overconfident-on,297,2026-12-03 17:26:46.381,overconfident#4,BUY,4,0.55,"downside averaging: lossPct=7.45% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=119.65 (-10%)"
+behavior-mm-overconfident-on,297,2026-12-03 17:26:46.381,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 133.04 / ask 133.08 (half-spread 0.02, inventory -346, sentiment -0.15 shifts centre to 132.36)"
+behavior-mm-overconfident-on,298,2026-12-03 17:26:46.381,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0129 | turnover 136748/13147 | stop=on
+behavior-mm-overconfident-on,298,2026-12-03 17:26:46.381,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0129 | turnover 349198/13024 | stop=on
+behavior-mm-overconfident-on,298,2026-12-03 17:26:46.382,overconfident#3,BUY,4,0.55,"downside averaging: lossPct=7.31% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.80 (-10%)"
+behavior-mm-overconfident-on,298,2026-12-03 17:26:46.382,overconfident#4,BUY,2,0.55,"downside averaging: lossPct=5.79% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.80 (-10%)"
+behavior-mm-overconfident-on,298,2026-12-03 17:26:46.382,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.42 / ask 135.46 (half-spread 0.02, inventory -346, sentiment -0.14 shifts centre to 134.75)"
+behavior-mm-overconfident-on,299,2026-12-03 17:26:46.382,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0127 | turnover 136748/13208 | stop=on
+behavior-mm-overconfident-on,299,2026-12-03 17:26:46.383,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0127 | turnover 349198/13087 | stop=on
+behavior-mm-overconfident-on,299,2026-12-03 17:26:46.383,overconfident#3,BUY,4,0.55,"downside averaging: lossPct=7.00% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.20 (-10%)"
+behavior-mm-overconfident-on,299,2026-12-03 17:26:46.383,overconfident#4,BUY,2,0.55,"downside averaging: lossPct=5.47% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.20 (-10%)"
+behavior-mm-overconfident-on,299,2026-12-03 17:26:46.383,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.87 / ask 135.91 (half-spread 0.02, inventory -346, sentiment -0.12 shifts centre to 135.20)"
+behavior-mm-overconfident-on,300,2026-12-03 17:26:46.384,overconfident#1,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0125 | turnover 136748/13268 | stop=on
+behavior-mm-overconfident-on,300,2026-12-03 17:26:46.384,overconfident#2,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0125 | turnover 349198/13145 | stop=on
+behavior-mm-overconfident-on,300,2026-12-03 17:26:46.384,overconfident#3,BUY,4,0.55,"downside averaging: lossPct=6.86% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.39 (-10%)"
+behavior-mm-overconfident-on,300,2026-12-03 17:26:46.384,overconfident#4,BUY,1,0.55,"downside averaging: lossPct=5.33% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.39 (-10%)"
+behavior-mm-overconfident-on,300,2026-12-03 17:26:46.385,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.13 / ask 136.17 (half-spread 0.02, inventory -366, sentiment -0.11 shifts centre to 135.42)"

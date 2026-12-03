@@ -1,0 +1,10 @@
+experiment,tick,time,symbol,price,quantity,buyer,seller,reason
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.47,33,contrarian#3,contrarian#1,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.46,5,contrarian#2,contrarian#1,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.46,28,contrarian#2,contrarian#2,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.46,10,contrarian#4,contrarian#2,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.46,23,contrarian#4,contrarian#3,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.45,15,contrarian#1,contrarian#3,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.45,18,contrarian#1,contrarian#4,"stop-loss triggered, converted to market order"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.35,10,LIQUIDITY_POOL,contrarian#4,"slippage: order book depth exhausted, virtual level 1"
+behavior-mm-contrarian-off,189,2026-12-03 17:26:47.080,AAPL,148.25,10,LIQUIDITY_POOL,contrarian#4,"slippage: order book depth exhausted, virtual level 2"

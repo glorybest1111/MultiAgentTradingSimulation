@@ -47,7 +47,7 @@ public class ValueTrader implements TraderAgent {
 
         if (effectiveDeviation < -DEVIATION_THRESHOLD) {
             double confidence = Math.min(0.9, 0.5 + (-effectiveDeviation - DEVIATION_THRESHOLD) * 20);
-            int quantity = (int) Math.min(BASE_QUANTITY * (1 + confidence),
+            int quantity = (int) Math.min(BASE_QUANTITY * (1 + confidence) * snapshot.buyBudgetFactor(),
                     snapshot.getCash() / snapshot.getPrice());
             quantity = Math.min(quantity, Math.max(0, MAX_POSITION - snapshot.getPosition()));
             if (quantity <= 0) {

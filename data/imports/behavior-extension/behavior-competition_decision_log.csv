@@ -1,0 +1,1101 @@
+experiment,tick,time,agent,action,quantity,confidence,reason
+behavior-competition,1,2026-12-03 17:26:45.289,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0000 | turnover 0/60 | stop=off
+behavior-competition,1,2026-12-03 17:26:45.292,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0000 | turnover 0/10 | stop=off
+behavior-competition,1,2026-12-03 17:26:45.293,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0000 | turnover 0/47 | stop=off
+behavior-competition,1,2026-12-03 17:26:45.293,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0000 | turnover 0/20 | stop=off
+behavior-competition,1,2026-12-03 17:26:45.294,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.63 / ask 151.67 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.65)"
+behavior-competition,2,2026-12-03 17:26:45.295,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 0/120 | stop=off
+behavior-competition,2,2026-12-03 17:26:45.295,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 0/20 | stop=off
+behavior-competition,2,2026-12-03 17:26:45.296,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0009 | turnover 0/93 | stop=off
+behavior-competition,2,2026-12-03 17:26:45.297,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 0/40 | stop=off
+behavior-competition,2,2026-12-03 17:26:45.300,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.88 / ask 149.92 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 149.90)"
+behavior-competition,3,2026-12-03 17:26:45.300,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/180 | stop=off
+behavior-competition,3,2026-12-03 17:26:45.301,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/30 | stop=off
+behavior-competition,3,2026-12-03 17:26:45.302,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0003 | turnover 0/140 | stop=off
+behavior-competition,3,2026-12-03 17:26:45.302,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/60 | stop=off
+behavior-competition,3,2026-12-03 17:26:45.303,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.08 / ask 151.12 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.06)"
+behavior-competition,4,2026-12-03 17:26:45.304,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 0/240 | stop=off
+behavior-competition,4,2026-12-03 17:26:45.304,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 0/40 | stop=off
+behavior-competition,4,2026-12-03 17:26:45.305,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0005 | turnover 0/187 | stop=off
+behavior-competition,4,2026-12-03 17:26:45.306,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 0/80 | stop=off
+behavior-competition,4,2026-12-03 17:26:45.306,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.70 / ask 150.74 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.68)"
+behavior-competition,5,2026-12-03 17:26:45.307,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 0/300 | stop=off
+behavior-competition,5,2026-12-03 17:26:45.307,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 0/50 | stop=off
+behavior-competition,5,2026-12-03 17:26:45.308,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0008 | turnover 0/233 | stop=off
+behavior-competition,5,2026-12-03 17:26:45.308,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 0/100 | stop=off
+behavior-competition,5,2026-12-03 17:26:45.309,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.10 / ask 150.14 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.08)"
+behavior-competition,6,2026-12-03 17:26:45.310,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0004 | turnover 0/360 | stop=off
+behavior-competition,6,2026-12-03 17:26:45.310,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0004 | turnover 0/60 | stop=off
+behavior-competition,6,2026-12-03 17:26:45.311,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0004 | turnover 0/280 | stop=off
+behavior-competition,6,2026-12-03 17:26:45.311,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0004 | turnover 0/120 | stop=off
+behavior-competition,6,2026-12-03 17:26:45.312,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.51 / ask 152.55 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 152.45)"
+behavior-competition,7,2026-12-03 17:26:45.313,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 0/420 | stop=off
+behavior-competition,7,2026-12-03 17:26:45.314,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 0/70 | stop=off
+behavior-competition,7,2026-12-03 17:26:45.314,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0008 | turnover 0/327 | stop=off
+behavior-competition,7,2026-12-03 17:26:45.314,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 0/140 | stop=off
+behavior-competition,7,2026-12-03 17:26:45.315,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.13 / ask 153.17 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 153.11)"
+behavior-competition,8,2026-12-03 17:26:45.316,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 0/480 | stop=off
+behavior-competition,8,2026-12-03 17:26:45.317,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 0/80 | stop=off
+behavior-competition,8,2026-12-03 17:26:45.317,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0003 | turnover 0/373 | stop=off
+behavior-competition,8,2026-12-03 17:26:45.318,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/160 | stop=off
+behavior-competition,8,2026-12-03 17:26:45.318,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.04 / ask 151.08 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.06)"
+behavior-competition,9,2026-12-03 17:26:45.319,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 0/540 | stop=off
+behavior-competition,9,2026-12-03 17:26:45.319,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 0/90 | stop=off
+behavior-competition,9,2026-12-03 17:26:45.320,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0001 | turnover 0/420 | stop=off
+behavior-competition,9,2026-12-03 17:26:45.320,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 0/180 | stop=off
+behavior-competition,9,2026-12-03 17:26:45.321,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.87 / ask 151.91 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.85)"
+behavior-competition,10,2026-12-03 17:26:45.322,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 0/601 | stop=off
+behavior-competition,10,2026-12-03 17:26:45.323,LossAverseTrader,BUY,25,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=3 bars | stop=139.28 (-10%)
+behavior-competition,10,2026-12-03 17:26:45.324,GamblerTrader,BUY,48,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=1 bars | stop=139.28 (-10%)
+behavior-competition,10,2026-12-03 17:26:45.324,ContrarianTrader,BUY,38,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=2 bars | stop=139.28 (-10%)
+behavior-competition,10,2026-12-03 17:26:45.325,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.19 / ask 154.23 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.13)"
+behavior-competition,11,2026-12-03 17:26:45.326,OverconfidentTrader,BUY,39,0.70,"add-on: price above avg cost, combinedSignal=+0.0031 | stop=138.58 (-10%)"
+behavior-competition,11,2026-12-03 17:26:45.327,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 3869/110 | stop=on
+behavior-competition,11,2026-12-03 17:26:45.328,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0031 | turnover 7428/513 | stop=on
+behavior-competition,11,2026-12-03 17:26:45.329,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 5881/220 | stop=on
+behavior-competition,11,2026-12-03 17:26:45.331,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.43 / ask 153.47 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 153.37)"
+behavior-competition,12,2026-12-03 17:26:45.331,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0022 | turnover 6005/721 | stop=on
+behavior-competition,12,2026-12-03 17:26:45.332,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0022 | turnover 3869/120 | stop=on
+behavior-competition,12,2026-12-03 17:26:45.332,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0022 | turnover 7428/560 | stop=on
+behavior-competition,12,2026-12-03 17:26:45.333,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 5881/240 | stop=on
+behavior-competition,12,2026-12-03 17:26:45.334,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.16 / ask 155.20 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 155.06)"
+behavior-competition,13,2026-12-03 17:26:45.334,OverconfidentTrader,SELL,40,0.80,"take-gain 3.17% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-competition,13,2026-12-03 17:26:45.334,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 3869/130 | stop=on
+behavior-competition,13,2026-12-03 17:26:45.335,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0007 | turnover 7428/607 | stop=on
+behavior-competition,13,2026-12-03 17:26:45.335,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 5881/260 | stop=on
+behavior-competition,13,2026-12-03 17:26:45.336,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.96 / ask 158.00 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 157.90)"
+behavior-competition,14,2026-12-03 17:26:45.337,OverconfidentTrader,SELL,20,0.80,"take-gain 3.00% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-competition,14,2026-12-03 17:26:45.337,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 3869/140 | stop=on
+behavior-competition,14,2026-12-03 17:26:45.338,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0008 | turnover 7428/653 | stop=on
+behavior-competition,14,2026-12-03 17:26:45.338,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 5881/280 | stop=on
+behavior-competition,14,2026-12-03 17:26:45.339,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.66 / ask 157.70 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 157.64)"
+behavior-competition,15,2026-12-03 17:26:45.339,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 15474/902 | stop=off
+behavior-competition,15,2026-12-03 17:26:45.340,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 3869/150 | stop=on
+behavior-competition,15,2026-12-03 17:26:45.340,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0001 | turnover 7428/700 | stop=on
+behavior-competition,15,2026-12-03 17:26:45.341,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 5881/300 | stop=on
+behavior-competition,15,2026-12-03 17:26:45.341,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.36 / ask 159.40 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 159.38)"
+behavior-competition,16,2026-12-03 17:26:45.342,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0015 | turnover 15474/962 | stop=off
+behavior-competition,16,2026-12-03 17:26:45.342,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0015 | turnover 3869/160 | stop=on
+behavior-competition,16,2026-12-03 17:26:45.343,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0015 | turnover 7428/747 | stop=on
+behavior-competition,16,2026-12-03 17:26:45.343,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0015 | turnover 5881/320 | stop=on
+behavior-competition,16,2026-12-03 17:26:45.343,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.11 / ask 160.15 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 160.13)"
+behavior-competition,17,2026-12-03 17:26:45.344,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0015 | turnover 15474/1022 | stop=off
+behavior-competition,17,2026-12-03 17:26:45.344,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0015 | turnover 3869/170 | stop=on
+behavior-competition,17,2026-12-03 17:26:45.345,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0015 | turnover 7428/793 | stop=on
+behavior-competition,17,2026-12-03 17:26:45.345,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0015 | turnover 5881/340 | stop=on
+behavior-competition,17,2026-12-03 17:26:45.346,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.46 / ask 156.50 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 156.48)"
+behavior-competition,18,2026-12-03 17:26:45.346,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0027 | turnover 15474/1082 | stop=off
+behavior-competition,18,2026-12-03 17:26:45.347,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0027 | turnover 3869/180 | stop=on
+behavior-competition,18,2026-12-03 17:26:45.347,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0027 | turnover 7428/840 | stop=on
+behavior-competition,18,2026-12-03 17:26:45.347,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0027 | turnover 5881/360 | stop=on
+behavior-competition,18,2026-12-03 17:26:45.348,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.17 / ask 154.21 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 154.15)"
+behavior-competition,19,2026-12-03 17:26:45.349,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 15474/1143 | stop=off
+behavior-competition,19,2026-12-03 17:26:45.349,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 3869/190 | stop=on
+behavior-competition,19,2026-12-03 17:26:45.349,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0024 | turnover 7428/886 | stop=on
+behavior-competition,19,2026-12-03 17:26:45.350,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 5881/380 | stop=on
+behavior-competition,19,2026-12-03 17:26:45.350,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.65 / ask 154.69 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.59)"
+behavior-competition,20,2026-12-03 17:26:45.350,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 15474/1203 | stop=off
+behavior-competition,20,2026-12-03 17:26:45.351,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0018 | turnover 3869/200 | stop=on
+behavior-competition,20,2026-12-03 17:26:45.351,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0018 | turnover 7428/933 | stop=on
+behavior-competition,20,2026-12-03 17:26:45.352,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0018 | turnover 5881/399 | stop=on
+behavior-competition,20,2026-12-03 17:26:45.352,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.22 / ask 154.26 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 154.12)"
+behavior-competition,21,2026-12-03 17:26:45.353,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 15474/1263 | stop=off
+behavior-competition,21,2026-12-03 17:26:45.353,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0048 | turnover 3869/210 | stop=on
+behavior-competition,21,2026-12-03 17:26:45.354,GamblerTrader,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-competition,21,2026-12-03 17:26:45.355,ContrarianTrader,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-competition,21,2026-12-03 17:26:45.356,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.25 / ask 153.29 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 153.15)"
+behavior-competition,32,2026-12-03 17:26:45.357,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 15474/1323 | stop=off
+behavior-competition,32,2026-12-03 17:26:45.357,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 3869/220 | stop=on
+behavior-competition,32,2026-12-03 17:26:45.357,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0024 | turnover 11410/1026 | stop=on
+behavior-competition,32,2026-12-03 17:26:45.358,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 9862/439 | stop=on
+behavior-competition,32,2026-12-03 17:26:45.358,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.75 / ask 154.79 (half-spread 0.02, inventory -80, sentiment +0.00 shifts centre to 154.61)"
+behavior-competition,33,2026-12-03 17:26:45.358,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 15474/1383 | stop=off
+behavior-competition,33,2026-12-03 17:26:45.360,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 3869/230 | stop=on
+behavior-competition,33,2026-12-03 17:26:45.360,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0026 | turnover 11410/1073 | stop=on
+behavior-competition,33,2026-12-03 17:26:45.360,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 9862/459 | stop=on
+behavior-competition,33,2026-12-03 17:26:45.361,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.40 / ask 154.44 (half-spread 0.02, inventory -80, sentiment +0.00 shifts centre to 154.26)"
+behavior-competition,34,2026-12-03 17:26:45.362,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 15474/1443 | stop=off
+behavior-competition,34,2026-12-03 17:26:45.362,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 3869/240 | stop=on
+behavior-competition,34,2026-12-03 17:26:45.363,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0009 | turnover 11410/1121 | stop=on
+behavior-competition,34,2026-12-03 17:26:45.363,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 9862/480 | stop=on
+behavior-competition,34,2026-12-03 17:26:45.364,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.75 / ask 157.79 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 157.57)"
+behavior-competition,35,2026-12-03 17:26:45.364,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 15474/1503 | stop=off
+behavior-competition,35,2026-12-03 17:26:45.364,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 3869/250 | stop=on
+behavior-competition,35,2026-12-03 17:26:45.365,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0019 | turnover 11410/1166 | stop=on
+behavior-competition,35,2026-12-03 17:26:45.365,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 9862/500 | stop=on
+behavior-competition,35,2026-12-03 17:26:45.365,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.77 / ask 155.81 (half-spread 0.02, inventory -80, sentiment +0.00 shifts centre to 155.63)"
+behavior-competition,36,2026-12-03 17:26:45.366,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 15474/1563 | stop=off
+behavior-competition,36,2026-12-03 17:26:45.366,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 3869/260 | stop=on
+behavior-competition,36,2026-12-03 17:26:45.367,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0006 | turnover 11410/1214 | stop=on
+behavior-competition,36,2026-12-03 17:26:45.367,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 9862/520 | stop=on
+behavior-competition,36,2026-12-03 17:26:45.368,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.24 / ask 158.28 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 158.06)"
+behavior-competition,37,2026-12-03 17:26:45.369,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0006 | turnover 15474/1624 | stop=off
+behavior-competition,37,2026-12-03 17:26:45.369,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0006 | turnover 3869/270 | stop=on
+behavior-competition,37,2026-12-03 17:26:45.369,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0006 | turnover 11410/1261 | stop=on
+behavior-competition,37,2026-12-03 17:26:45.370,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 9862/540 | stop=on
+behavior-competition,37,2026-12-03 17:26:45.370,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.31 / ask 158.35 (half-spread 0.02, inventory -80, sentiment +0.00 shifts centre to 158.17)"
+behavior-competition,38,2026-12-03 17:26:45.371,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0039 | turnover 15474/1684 | stop=off
+behavior-competition,38,2026-12-03 17:26:45.371,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0042 | turnover 3869/280 | stop=on
+behavior-competition,38,2026-12-03 17:26:45.372,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0031 | turnover 11410/1306 | stop=on
+behavior-competition,38,2026-12-03 17:26:45.372,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0054 | turnover 9862/558 | stop=on
+behavior-competition,38,2026-12-03 17:26:45.373,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.31 / ask 151.35 (half-spread 0.02, inventory -60, sentiment -0.46 shifts centre to 151.21)"
+behavior-competition,39,2026-12-03 17:26:45.373,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 15474/1744 | stop=off
+behavior-competition,39,2026-12-03 17:26:45.374,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0047 | turnover 3869/290 | stop=on
+behavior-competition,39,2026-12-03 17:26:45.374,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0047 | turnover 11410/1353 | stop=on
+behavior-competition,39,2026-12-03 17:26:45.375,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0047 | turnover 9862/577 | stop=on
+behavior-competition,39,2026-12-03 17:26:45.376,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.38 / ask 150.42 (half-spread 0.02, inventory -80, sentiment -0.41 shifts centre to 150.24)"
+behavior-competition,40,2026-12-03 17:26:45.376,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0040 | turnover 15474/1804 | stop=off
+behavior-competition,40,2026-12-03 17:26:45.376,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0040 | turnover 3869/300 | stop=on
+behavior-competition,40,2026-12-03 17:26:45.377,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0040 | turnover 11410/1400 | stop=on
+behavior-competition,40,2026-12-03 17:26:45.377,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0040 | turnover 9862/597 | stop=on
+behavior-competition,40,2026-12-03 17:26:45.378,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.70 / ask 151.74 (half-spread 0.02, inventory -100, sentiment -0.37 shifts centre to 151.52)"
+behavior-competition,41,2026-12-03 17:26:45.378,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0038 | turnover 15474/1865 | stop=off
+behavior-competition,41,2026-12-03 17:26:45.378,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0038 | turnover 3869/310 | stop=on
+behavior-competition,41,2026-12-03 17:26:45.378,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0038 | turnover 11410/1446 | stop=on
+behavior-competition,41,2026-12-03 17:26:45.380,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0038 | turnover 9862/617 | stop=on
+behavior-competition,41,2026-12-03 17:26:45.380,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.35 / ask 151.39 (half-spread 0.02, inventory -120, sentiment -0.34 shifts centre to 151.13)"
+behavior-competition,42,2026-12-03 17:26:45.381,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0045 | turnover 15474/1925 | stop=off
+behavior-competition,42,2026-12-03 17:26:45.381,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0045 | turnover 3869/320 | stop=on
+behavior-competition,42,2026-12-03 17:26:45.382,GamblerTrader,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-competition,42,2026-12-03 17:26:45.383,ContrarianTrader,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-competition,42,2026-12-03 17:26:45.383,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.76 / ask 152.80 (half-spread 0.02, inventory -140, sentiment -0.30 shifts centre to 152.50)"
+behavior-competition,43,2026-12-03 17:26:45.384,OverconfidentTrader,SELL,20,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-competition,43,2026-12-03 17:26:45.384,LossAverseTrader,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-competition,43,2026-12-03 17:26:45.385,GamblerTrader,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-competition,43,2026-12-03 17:26:45.385,ContrarianTrader,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-competition,43,2026-12-03 17:26:45.386,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.22 / ask 153.26 (half-spread 0.02, inventory -120, sentiment -0.27 shifts centre to 153.00)"
+behavior-competition,44,2026-12-03 17:26:45.386,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0046 | turnover 18536/2045 | stop=off
+behavior-competition,44,2026-12-03 17:26:45.387,LossAverseTrader,SELL,12,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-competition,44,2026-12-03 17:26:45.387,GamblerTrader,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-competition,44,2026-12-03 17:26:45.387,ContrarianTrader,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-competition,44,2026-12-03 17:26:45.388,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.93 / ask 152.97 (half-spread 0.02, inventory -100, sentiment -0.24 shifts centre to 152.75)"
+behavior-competition,45,2026-12-03 17:26:45.389,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0046 | turnover 18536/2105 | stop=off
+behavior-competition,45,2026-12-03 17:26:45.389,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0046 | turnover 9683/350 | stop=on
+behavior-competition,45,2026-12-03 17:26:45.389,GamblerTrader,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-competition,45,2026-12-03 17:26:45.390,ContrarianTrader,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-competition,45,2026-12-03 17:26:45.390,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.81 / ask 152.85 (half-spread 0.02, inventory -80, sentiment -0.22 shifts centre to 152.67)"
+behavior-competition,46,2026-12-03 17:26:45.391,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0047 | turnover 18536/2166 | stop=off
+behavior-competition,46,2026-12-03 17:26:45.391,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0047 | turnover 9683/360 | stop=on
+behavior-competition,46,2026-12-03 17:26:45.391,GamblerTrader,SELL,7,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-competition,46,2026-12-03 17:26:45.392,ContrarianTrader,SELL,26,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-competition,46,2026-12-03 17:26:45.393,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.08 / ask 153.12 (half-spread 0.02, inventory -60, sentiment -0.20 shifts centre to 152.98)"
+behavior-competition,47,2026-12-03 17:26:45.393,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0033 | turnover 18536/2226 | stop=off
+behavior-competition,47,2026-12-03 17:26:45.394,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0033 | turnover 9683/370 | stop=on
+behavior-competition,47,2026-12-03 17:26:45.394,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0033 | turnover 28373/1726 | stop=on
+behavior-competition,47,2026-12-03 17:26:45.395,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0033 | turnover 29733/737 | stop=on
+behavior-competition,47,2026-12-03 17:26:45.395,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.28 / ask 150.32 (half-spread 0.02, inventory -40, sentiment -0.18 shifts centre to 150.22)"
+behavior-competition,48,2026-12-03 17:26:45.396,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0037 | turnover 18536/2286 | stop=off
+behavior-competition,48,2026-12-03 17:26:45.396,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0037 | turnover 9683/380 | stop=on
+behavior-competition,48,2026-12-03 17:26:45.396,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0037 | turnover 28373/1772 | stop=on
+behavior-competition,48,2026-12-03 17:26:45.397,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0037 | turnover 29733/757 | stop=on
+behavior-competition,48,2026-12-03 17:26:45.397,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.13 / ask 151.17 (half-spread 0.02, inventory -60, sentiment -0.16 shifts centre to 151.03)"
+behavior-competition,49,2026-12-03 17:26:45.397,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0045 | turnover 18536/2346 | stop=off
+behavior-competition,49,2026-12-03 17:26:45.398,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0045 | turnover 9683/390 | stop=on
+behavior-competition,49,2026-12-03 17:26:45.398,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0045 | turnover 28373/1819 | stop=on
+behavior-competition,49,2026-12-03 17:26:45.398,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0045 | turnover 29733/777 | stop=on
+behavior-competition,49,2026-12-03 17:26:45.400,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.82 / ask 150.86 (half-spread 0.02, inventory -60, sentiment -0.14 shifts centre to 150.72)"
+behavior-competition,60,2026-12-03 17:26:45.409,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0047 | turnover 18536/2406 | stop=off
+behavior-competition,60,2026-12-03 17:26:45.409,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0053 | turnover 9683/400 | stop=on
+behavior-competition,60,2026-12-03 17:26:45.410,GamblerTrader,BUY,20,0.50,"hard-negative → averaging down (gambler bets on rebound, high lottery preference)"
+behavior-competition,60,2026-12-03 17:26:45.411,ContrarianTrader,SELL,60,0.95,hard-negative → immediate full liquidation (informed contrarian cuts losses)
+behavior-competition,60,2026-12-03 17:26:45.412,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.14 / ask 149.18 (half-spread 0.02, inventory -60, sentiment -0.22 shifts centre to 149.04)"
+behavior-competition,61,2026-12-03 17:26:45.412,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0048 | turnover 18536/2466 | stop=off
+behavior-competition,61,2026-12-03 17:26:45.413,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0048 | turnover 9683/410 | stop=on
+behavior-competition,61,2026-12-03 17:26:45.413,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0048 | turnover 31355/1912 | stop=on
+behavior-competition,61,2026-12-03 17:26:45.414,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0048 | turnover 38680/816 | stop=off
+behavior-competition,61,2026-12-03 17:26:45.414,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.16 / ask 150.20 (half-spread 0.02, inventory -80, sentiment -0.20 shifts centre to 150.02)"
+behavior-competition,62,2026-12-03 17:26:45.415,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0041 | turnover 18536/2527 | stop=off
+behavior-competition,62,2026-12-03 17:26:45.415,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 9683/420 | stop=on
+behavior-competition,62,2026-12-03 17:26:45.415,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0041 | turnover 31355/1959 | stop=on
+behavior-competition,62,2026-12-03 17:26:45.416,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 38680/836 | stop=off
+behavior-competition,62,2026-12-03 17:26:45.416,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.50 / ask 151.54 (half-spread 0.02, inventory -100, sentiment -0.18 shifts centre to 151.32)"
+behavior-competition,63,2026-12-03 17:26:45.417,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0024 | turnover 18536/2588 | stop=off
+behavior-competition,63,2026-12-03 17:26:45.418,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 9683/430 | stop=on
+behavior-competition,63,2026-12-03 17:26:45.418,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0024 | turnover 31355/2007 | stop=on
+behavior-competition,63,2026-12-03 17:26:45.420,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 38680/856 | stop=off
+behavior-competition,63,2026-12-03 17:26:45.420,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.85 / ask 154.89 (half-spread 0.02, inventory -100, sentiment -0.16 shifts centre to 154.67)"
+behavior-competition,64,2026-12-03 17:26:45.421,OverconfidentTrader,SELL,33,0.80,"take-gain 3.17% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-competition,64,2026-12-03 17:26:45.421,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0007 | turnover 9683/441 | stop=on
+behavior-competition,64,2026-12-03 17:26:45.422,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0007 | turnover 31355/2055 | stop=on
+behavior-competition,64,2026-12-03 17:26:45.422,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 38680/876 | stop=off
+behavior-competition,64,2026-12-03 17:26:45.423,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.10 / ask 156.14 (half-spread 0.02, inventory -80, sentiment -0.14 shifts centre to 155.96)"
+behavior-competition,65,2026-12-03 17:26:45.423,OverconfidentTrader,SELL,33,0.80,"take-gain 3.74% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-competition,65,2026-12-03 17:26:45.424,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 9683/451 | stop=on
+behavior-competition,65,2026-12-03 17:26:45.424,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0003 | turnover 31355/2102 | stop=on
+behavior-competition,65,2026-12-03 17:26:45.425,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 38680/896 | stop=off
+behavior-competition,65,2026-12-03 17:26:45.425,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.92 / ask 156.96 (half-spread 0.02, inventory -60, sentiment -0.13 shifts centre to 156.82)"
+behavior-competition,66,2026-12-03 17:26:45.426,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 28860/2770 | stop=off
+behavior-competition,66,2026-12-03 17:26:45.426,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 9683/461 | stop=on
+behavior-competition,66,2026-12-03 17:26:45.426,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0019 | turnover 31355/2147 | stop=on
+behavior-competition,66,2026-12-03 17:26:45.427,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 38680/916 | stop=off
+behavior-competition,66,2026-12-03 17:26:45.427,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.81 / ask 153.85 (half-spread 0.02, inventory -40, sentiment -0.12 shifts centre to 153.75)"
+behavior-competition,67,2026-12-03 17:26:45.428,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0011 | turnover 28860/2831 | stop=off
+behavior-competition,67,2026-12-03 17:26:45.428,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0011 | turnover 9683/471 | stop=on
+behavior-competition,67,2026-12-03 17:26:45.429,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0011 | turnover 31355/2196 | stop=on
+behavior-competition,67,2026-12-03 17:26:45.429,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0011 | turnover 38680/936 | stop=off
+behavior-competition,67,2026-12-03 17:26:45.430,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.23 / ask 155.27 (half-spread 0.02, inventory -60, sentiment -0.11 shifts centre to 155.13)"
+behavior-competition,68,2026-12-03 17:26:45.430,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0013 | turnover 28860/2891 | stop=off
+behavior-competition,68,2026-12-03 17:26:45.430,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0013 | turnover 9683/481 | stop=on
+behavior-competition,68,2026-12-03 17:26:45.430,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0013 | turnover 31355/2242 | stop=on
+behavior-competition,68,2026-12-03 17:26:45.430,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0013 | turnover 38680/956 | stop=off
+behavior-competition,68,2026-12-03 17:26:45.431,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.90 / ask 154.94 (half-spread 0.02, inventory -40, sentiment -0.09 shifts centre to 154.84)"
+behavior-competition,69,2026-12-03 17:26:45.431,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0014 | turnover 28860/2951 | stop=off
+behavior-competition,69,2026-12-03 17:26:45.431,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0014 | turnover 9683/491 | stop=on
+behavior-competition,69,2026-12-03 17:26:45.432,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0014 | turnover 31355/2288 | stop=on
+behavior-competition,69,2026-12-03 17:26:45.432,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0014 | turnover 38680/975 | stop=off
+behavior-competition,69,2026-12-03 17:26:45.432,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.73 / ask 154.77 (half-spread 0.02, inventory -40, sentiment -0.09 shifts centre to 154.67)"
+behavior-competition,70,2026-12-03 17:26:45.433,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 28860/3011 | stop=off
+behavior-competition,70,2026-12-03 17:26:45.433,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 9683/501 | stop=on
+behavior-competition,70,2026-12-03 17:26:45.433,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0019 | turnover 31355/2334 | stop=on
+behavior-competition,70,2026-12-03 17:26:45.434,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 38680/995 | stop=off
+behavior-competition,70,2026-12-03 17:26:45.434,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.79 / ask 153.83 (half-spread 0.02, inventory -40, sentiment -0.08 shifts centre to 153.73)"
+behavior-competition,71,2026-12-03 17:26:45.435,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0034 | turnover 28860/3071 | stop=off
+behavior-competition,71,2026-12-03 17:26:45.435,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0034 | turnover 9683/511 | stop=on
+behavior-competition,71,2026-12-03 17:26:45.435,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0034 | turnover 31355/2379 | stop=on
+behavior-competition,71,2026-12-03 17:26:45.436,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0034 | turnover 38680/1015 | stop=off
+behavior-competition,71,2026-12-03 17:26:45.437,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.82 / ask 152.86 (half-spread 0.02, inventory -60, sentiment -0.07 shifts centre to 152.72)"
+behavior-competition,72,2026-12-03 17:26:45.437,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0003 | turnover 28860/3132 | stop=off
+behavior-competition,72,2026-12-03 17:26:45.438,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0003 | turnover 9683/521 | stop=on
+behavior-competition,72,2026-12-03 17:26:45.438,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0003 | turnover 31355/2433 | stop=on
+behavior-competition,72,2026-12-03 17:26:45.438,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 38680/1035 | stop=off
+behavior-competition,72,2026-12-03 17:26:45.438,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.94 / ask 156.98 (half-spread 0.02, inventory -80, sentiment -0.06 shifts centre to 156.80)"
+behavior-competition,73,2026-12-03 17:26:45.440,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 28860/3192 | stop=off
+behavior-competition,73,2026-12-03 17:26:45.440,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 9683/531 | stop=on
+behavior-competition,73,2026-12-03 17:26:45.440,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0001 | turnover 31355/2480 | stop=on
+behavior-competition,73,2026-12-03 17:26:45.441,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 38680/1055 | stop=off
+behavior-competition,73,2026-12-03 17:26:45.441,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.59 / ask 157.63 (half-spread 0.02, inventory -60, sentiment -0.06 shifts centre to 157.49)"
+behavior-competition,74,2026-12-03 17:26:45.442,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0008 | turnover 28860/3252 | stop=off
+behavior-competition,74,2026-12-03 17:26:45.442,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0008 | turnover 9683/541 | stop=on
+behavior-competition,74,2026-12-03 17:26:45.443,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0008 | turnover 31355/2528 | stop=on
+behavior-competition,74,2026-12-03 17:26:45.443,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 38680/1075 | stop=off
+behavior-competition,74,2026-12-03 17:26:45.444,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.93 / ask 158.97 (half-spread 0.02, inventory -40, sentiment -0.05 shifts centre to 158.87)"
+behavior-competition,75,2026-12-03 17:26:45.444,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0059 | turnover 28860/3312 | stop=off
+behavior-competition,75,2026-12-03 17:26:45.444,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0059 | turnover 9683/551 | stop=on
+behavior-competition,75,2026-12-03 17:26:45.445,GamblerTrader,SELL,20,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-competition,75,2026-12-03 17:26:45.445,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-competition,75,2026-12-03 17:26:45.446,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.22 / ask 155.26 (half-spread 0.02, inventory -20, sentiment -0.05 shifts centre to 155.20)"
+behavior-competition,76,2026-12-03 17:26:45.447,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 28860/3372 | stop=off
+behavior-competition,76,2026-12-03 17:26:45.447,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 9683/561 | stop=on
+behavior-competition,76,2026-12-03 17:26:45.447,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0020 | turnover 34460/2619 | stop=on
+behavior-competition,76,2026-12-03 17:26:45.448,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 41784/1115 | stop=off
+behavior-competition,76,2026-12-03 17:26:45.448,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.40 / ask 155.44 (half-spread 0.02, inventory -40, sentiment -0.04 shifts centre to 155.34)"
+behavior-competition,77,2026-12-03 17:26:45.449,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 28860/3433 | stop=off
+behavior-competition,77,2026-12-03 17:26:45.449,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 9683/571 | stop=on
+behavior-competition,77,2026-12-03 17:26:45.449,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0019 | turnover 34460/2666 | stop=on
+behavior-competition,77,2026-12-03 17:26:45.450,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 41784/1134 | stop=off
+behavior-competition,77,2026-12-03 17:26:45.450,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.74 / ask 155.78 (half-spread 0.02, inventory -60, sentiment -0.04 shifts centre to 155.64)"
+behavior-competition,78,2026-12-03 17:26:45.451,OverconfidentTrader,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-competition,78,2026-12-03 17:26:45.451,LossAverseTrader,SELL,8,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-competition,78,2026-12-03 17:26:45.452,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0053 | turnover 34460/2713 | stop=on
+behavior-competition,78,2026-12-03 17:26:45.453,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-competition,78,2026-12-03 17:26:45.453,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.13 / ask 154.17 (half-spread 0.02, inventory -40, sentiment -0.03 shifts centre to 154.07)"
+behavior-competition,79,2026-12-03 17:26:45.454,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0023 | turnover 32866/3553 | stop=off
+behavior-competition,79,2026-12-03 17:26:45.454,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0023 | turnover 10915/591 | stop=on
+behavior-competition,79,2026-12-03 17:26:45.454,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0023 | turnover 34460/2759 | stop=on
+behavior-competition,79,2026-12-03 17:26:45.455,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0023 | turnover 45636/1174 | stop=off
+behavior-competition,79,2026-12-03 17:26:45.456,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.01 / ask 155.05 (half-spread 0.02, inventory -60, sentiment -0.03 shifts centre to 154.91)"
+behavior-competition,80,2026-12-03 17:26:45.456,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0010 | turnover 32866/3615 | stop=off
+behavior-competition,80,2026-12-03 17:26:45.456,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0010 | turnover 10915/601 | stop=on
+behavior-competition,80,2026-12-03 17:26:45.457,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0010 | turnover 34460/2808 | stop=on
+behavior-competition,80,2026-12-03 17:26:45.457,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0010 | turnover 45636/1195 | stop=off
+behavior-competition,80,2026-12-03 17:26:45.458,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.56 / ask 157.60 (half-spread 0.02, inventory -80, sentiment -0.03 shifts centre to 157.42)"
+behavior-competition,81,2026-12-03 17:26:45.458,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0002 | turnover 32866/3676 | stop=off
+behavior-competition,81,2026-12-03 17:26:45.458,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0002 | turnover 10915/611 | stop=on
+behavior-competition,81,2026-12-03 17:26:45.459,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0002 | turnover 34460/2854 | stop=on
+behavior-competition,81,2026-12-03 17:26:45.459,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0002 | turnover 45636/1215 | stop=off
+behavior-competition,81,2026-12-03 17:26:45.460,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.90 / ask 158.94 (half-spread 0.02, inventory -60, sentiment -0.02 shifts centre to 158.80)"
+behavior-competition,82,2026-12-03 17:26:45.460,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0005 | turnover 32866/3736 | stop=off
+behavior-competition,82,2026-12-03 17:26:45.460,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0005 | turnover 10915/621 | stop=on
+behavior-competition,82,2026-12-03 17:26:45.461,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0005 | turnover 34460/2901 | stop=on
+behavior-competition,82,2026-12-03 17:26:45.461,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 45636/1235 | stop=off
+behavior-competition,82,2026-12-03 17:26:45.462,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.40 / ask 158.44 (half-spread 0.02, inventory -40, sentiment -0.02 shifts centre to 158.34)"
+behavior-competition,83,2026-12-03 17:26:45.462,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0010 | turnover 32866/3796 | stop=off
+behavior-competition,83,2026-12-03 17:26:45.463,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0010 | turnover 10915/631 | stop=on
+behavior-competition,83,2026-12-03 17:26:45.463,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0010 | turnover 34460/2947 | stop=on
+behavior-competition,83,2026-12-03 17:26:45.463,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0010 | turnover 45636/1254 | stop=off
+behavior-competition,83,2026-12-03 17:26:45.464,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.18 / ask 161.22 (half-spread 0.02, inventory -20, sentiment -0.02 shifts centre to 161.16)"
+behavior-competition,84,2026-12-03 17:26:45.464,OverconfidentTrader,SELL,20,0.80,"take-gain 3.39% >= 2.88% (disposition=0.70, archetype=OVERCONFIDENT)"
+behavior-competition,84,2026-12-03 17:26:45.464,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0032 | turnover 10915/641 | stop=on
+behavior-competition,84,2026-12-03 17:26:45.465,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0032 | turnover 34460/2994 | stop=on
+behavior-competition,84,2026-12-03 17:26:45.465,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0032 | turnover 45636/1274 | stop=off
+behavior-competition,84,2026-12-03 17:26:45.465,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.37 / ask 163.41 (half-spread 0.02, inventory -20, sentiment -0.02 shifts centre to 163.35)"
+behavior-competition,85,2026-12-03 17:26:45.466,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0036 | turnover 36133/3920 | stop=off
+behavior-competition,85,2026-12-03 17:26:45.466,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0036 | turnover 10915/651 | stop=on
+behavior-competition,85,2026-12-03 17:26:45.466,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0036 | turnover 34460/3041 | stop=on
+behavior-competition,85,2026-12-03 17:26:45.467,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0036 | turnover 45636/1294 | stop=off
+behavior-competition,85,2026-12-03 17:26:45.467,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.07 / ask 164.11 (half-spread 0.02, inventory 0, sentiment -0.02 shifts centre to 164.09)"
+behavior-competition,86,2026-12-03 17:26:45.467,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0048 | turnover 36133/3980 | stop=off
+behavior-competition,86,2026-12-03 17:26:45.468,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0048 | turnover 10915/661 | stop=on
+behavior-competition,86,2026-12-03 17:26:45.468,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0048 | turnover 34460/3088 | stop=on
+behavior-competition,86,2026-12-03 17:26:45.468,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 45636/1314 | stop=off
+behavior-competition,86,2026-12-03 17:26:45.469,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.35 / ask 166.39 (half-spread 0.02, inventory 0, sentiment -0.01 shifts centre to 166.37)"
+behavior-competition,87,2026-12-03 17:26:45.469,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0018 | turnover 36133/4041 | stop=off
+behavior-competition,87,2026-12-03 17:26:45.469,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0012 | turnover 10915/671 | stop=on
+behavior-competition,87,2026-12-03 17:26:45.470,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0041 | turnover 34460/3135 | stop=on
+behavior-competition,87,2026-12-03 17:26:45.470,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 45636/1334 | stop=off
+behavior-competition,87,2026-12-03 17:26:45.470,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.45 / ask 161.49 (half-spread 0.02, inventory 0, sentiment -0.43 shifts centre to 161.47)"
+behavior-competition,88,2026-12-03 17:26:45.471,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 36133/4101 | stop=off
+behavior-competition,88,2026-12-03 17:26:45.471,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 10915/681 | stop=on
+behavior-competition,88,2026-12-03 17:26:45.471,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0020 | turnover 34460/3181 | stop=on
+behavior-competition,88,2026-12-03 17:26:45.472,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 45636/1354 | stop=off
+behavior-competition,88,2026-12-03 17:26:45.472,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.01 / ask 163.05 (half-spread 0.02, inventory -20, sentiment -0.39 shifts centre to 162.99)"
+behavior-competition,89,2026-12-03 17:26:45.472,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0020 | turnover 36133/4161 | stop=off
+behavior-competition,89,2026-12-03 17:26:45.473,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0020 | turnover 10915/691 | stop=on
+behavior-competition,89,2026-12-03 17:26:45.473,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0020 | turnover 34460/3228 | stop=on
+behavior-competition,89,2026-12-03 17:26:45.473,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 45636/1374 | stop=off
+behavior-competition,89,2026-12-03 17:26:45.474,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.94 / ask 162.98 (half-spread 0.02, inventory -20, sentiment -0.35 shifts centre to 162.92)"
+behavior-competition,90,2026-12-03 17:26:45.474,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0024 | turnover 36133/4222 | stop=off
+behavior-competition,90,2026-12-03 17:26:45.474,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0024 | turnover 10915/701 | stop=on
+behavior-competition,90,2026-12-03 17:26:45.475,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0024 | turnover 34460/3275 | stop=on
+behavior-competition,90,2026-12-03 17:26:45.475,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0024 | turnover 45636/1394 | stop=off
+behavior-competition,90,2026-12-03 17:26:45.476,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.73 / ask 163.77 (half-spread 0.02, inventory -20, sentiment -0.31 shifts centre to 163.71)"
+behavior-competition,91,2026-12-03 17:26:45.476,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0021 | turnover 36133/4282 | stop=off
+behavior-competition,91,2026-12-03 17:26:45.476,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0021 | turnover 10915/711 | stop=on
+behavior-competition,91,2026-12-03 17:26:45.476,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0021 | turnover 34460/3322 | stop=on
+behavior-competition,91,2026-12-03 17:26:45.477,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0021 | turnover 45636/1414 | stop=off
+behavior-competition,91,2026-12-03 17:26:45.477,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.09 / ask 163.13 (half-spread 0.02, inventory 0, sentiment -0.28 shifts centre to 163.11)"
+behavior-competition,92,2026-12-03 17:26:45.477,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0031 | turnover 36133/4342 | stop=off
+behavior-competition,92,2026-12-03 17:26:45.478,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0031 | turnover 10915/721 | stop=on
+behavior-competition,92,2026-12-03 17:26:45.478,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0031 | turnover 34460/3369 | stop=on
+behavior-competition,92,2026-12-03 17:26:45.478,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0031 | turnover 45636/1434 | stop=off
+behavior-competition,92,2026-12-03 17:26:45.478,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.02 / ask 163.06 (half-spread 0.02, inventory 0, sentiment -0.25 shifts centre to 163.04)"
+behavior-competition,93,2026-12-03 17:26:45.478,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 36133/4403 | stop=off
+behavior-competition,93,2026-12-03 17:26:45.479,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0087 | turnover 10915/731 | stop=on
+behavior-competition,93,2026-12-03 17:26:45.479,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0087 | turnover 34460/3415 | stop=on
+behavior-competition,93,2026-12-03 17:26:45.479,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 45636/1454 | stop=off
+behavior-competition,93,2026-12-03 17:26:45.480,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.49 / ask 160.53 (half-spread 0.02, inventory 0, sentiment -0.23 shifts centre to 160.51)"
+behavior-competition,94,2026-12-03 17:26:45.480,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0085 | turnover 36133/4463 | stop=off
+behavior-competition,94,2026-12-03 17:26:45.480,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0085 | turnover 10915/741 | stop=on
+behavior-competition,94,2026-12-03 17:26:45.481,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0085 | turnover 34460/3462 | stop=on
+behavior-competition,94,2026-12-03 17:26:45.481,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0085 < -0.004
+behavior-competition,94,2026-12-03 17:26:45.482,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.06 / ask 160.10 (half-spread 0.02, inventory -20, sentiment -0.20 shifts centre to 160.04)"
+behavior-competition,95,2026-12-03 17:26:45.482,OverconfidentTrader,SELL,9,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-competition,95,2026-12-03 17:26:45.483,LossAverseTrader,SELL,24,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-competition,95,2026-12-03 17:26:45.483,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0096 | turnover 34460/3509 | stop=on
+behavior-competition,95,2026-12-03 17:26:45.483,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0096 | turnover 48838/1493 | stop=off
+behavior-competition,95,2026-12-03 17:26:45.484,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.29 / ask 162.33 (half-spread 0.02, inventory -40, sentiment -0.18 shifts centre to 162.23)"
+behavior-competition,96,2026-12-03 17:26:45.484,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0108 | turnover 37594/4584 | stop=off
+behavior-competition,96,2026-12-03 17:26:45.484,LossAverseTrader,SELL,20,0.65,trim: combinedSignal=-0.0108 < -0.004
+behavior-competition,96,2026-12-03 17:26:45.485,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0108 | turnover 34460/3556 | stop=on
+behavior-competition,96,2026-12-03 17:26:45.485,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0108 | turnover 48838/1513 | stop=off
+behavior-competition,96,2026-12-03 17:26:45.486,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.57 / ask 164.61 (half-spread 0.02, inventory -20, sentiment -0.17 shifts centre to 164.55)"
+behavior-competition,97,2026-12-03 17:26:45.486,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0040 | turnover 37594/4644 | stop=off
+behavior-competition,97,2026-12-03 17:26:45.486,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0040 | turnover 18102/771 | stop=on
+behavior-competition,97,2026-12-03 17:26:45.487,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0040 | turnover 34460/3602 | stop=on
+behavior-competition,97,2026-12-03 17:26:45.487,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0040 | turnover 48838/1533 | stop=off
+behavior-competition,97,2026-12-03 17:26:45.487,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.75 / ask 166.79 (half-spread 0.02, inventory 0, sentiment -0.15 shifts centre to 166.77)"
+behavior-competition,98,2026-12-03 17:26:45.487,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 37594/4704 | stop=off
+behavior-competition,98,2026-12-03 17:26:45.488,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 18102/781 | stop=on
+behavior-competition,98,2026-12-03 17:26:45.488,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0034 | turnover 34460/3649 | stop=on
+behavior-competition,98,2026-12-03 17:26:45.488,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 48838/1553 | stop=off
+behavior-competition,98,2026-12-03 17:26:45.488,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.69 / ask 165.73 (half-spread 0.02, inventory 0, sentiment -0.13 shifts centre to 165.71)"
+behavior-competition,99,2026-12-03 17:26:45.489,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0089 | turnover 37594/4765 | stop=off
+behavior-competition,99,2026-12-03 17:26:45.489,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 18102/791 | stop=on
+behavior-competition,99,2026-12-03 17:26:45.489,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0089 | turnover 34460/3696 | stop=on
+behavior-competition,99,2026-12-03 17:26:45.491,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0089 | turnover 48838/1573 | stop=off
+behavior-competition,99,2026-12-03 17:26:45.491,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.87 / ask 160.91 (half-spread 0.02, inventory 0, sentiment -0.12 shifts centre to 160.89)"
+behavior-competition,100,2026-12-03 17:26:45.492,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0059 | turnover 37594/4825 | stop=off
+behavior-competition,100,2026-12-03 17:26:45.492,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0062 | turnover 18102/801 | stop=on
+behavior-competition,100,2026-12-03 17:26:45.492,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0048 | turnover 34460/3743 | stop=on
+behavior-competition,100,2026-12-03 17:26:45.492,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0079 < -0.004
+behavior-competition,100,2026-12-03 17:26:45.493,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.16 / ask 171.20 (half-spread 0.02, inventory -20, sentiment +0.39 shifts centre to 171.14)"
+behavior-competition,101,2026-12-03 17:26:45.497,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 37594/4885 | stop=off
+behavior-competition,101,2026-12-03 17:26:45.497,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 18102/812 | stop=on
+behavior-competition,101,2026-12-03 17:26:45.498,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0065 | turnover 34460/3790 | stop=on
+behavior-competition,101,2026-12-03 17:26:45.498,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-competition,101,2026-12-03 17:26:45.498,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.77 / ask 171.81 (half-spread 0.02, inventory -20, sentiment +0.35 shifts centre to 171.75)"
+behavior-competition,102,2026-12-03 17:26:45.499,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0066 | turnover 37594/4946 | stop=off
+behavior-competition,102,2026-12-03 17:26:45.499,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 18102/822 | stop=on
+behavior-competition,102,2026-12-03 17:26:45.500,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0066 | turnover 34460/3836 | stop=on
+behavior-competition,102,2026-12-03 17:26:45.500,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-competition,102,2026-12-03 17:26:45.500,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.80 / ask 171.84 (half-spread 0.02, inventory -20, sentiment +0.32 shifts centre to 171.78)"
+behavior-competition,103,2026-12-03 17:26:45.500,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0067 | turnover 37594/5006 | stop=off
+behavior-competition,103,2026-12-03 17:26:45.500,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0067 | turnover 18102/832 | stop=on
+behavior-competition,103,2026-12-03 17:26:45.501,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0067 | turnover 34460/3883 | stop=on
+behavior-competition,103,2026-12-03 17:26:45.501,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0067 < -0.004
+behavior-competition,103,2026-12-03 17:26:45.501,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.09 / ask 172.13 (half-spread 0.02, inventory -20, sentiment +0.29 shifts centre to 172.07)"
+behavior-competition,104,2026-12-03 17:26:45.502,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0072 | turnover 37594/5066 | stop=off
+behavior-competition,104,2026-12-03 17:26:45.502,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0072 | turnover 18102/842 | stop=on
+behavior-competition,104,2026-12-03 17:26:45.502,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0072 | turnover 34460/3930 | stop=on
+behavior-competition,104,2026-12-03 17:26:45.502,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-competition,104,2026-12-03 17:26:45.503,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.95 / ask 172.99 (half-spread 0.02, inventory -20, sentiment +0.26 shifts centre to 172.93)"
+behavior-competition,105,2026-12-03 17:26:45.503,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 37594/5127 | stop=off
+behavior-competition,105,2026-12-03 17:26:45.503,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 18102/852 | stop=on
+behavior-competition,105,2026-12-03 17:26:45.503,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0065 | turnover 34460/3977 | stop=on
+behavior-competition,105,2026-12-03 17:26:45.504,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-competition,105,2026-12-03 17:26:45.504,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.65 / ask 171.69 (half-spread 0.02, inventory -20, sentiment +0.23 shifts centre to 171.63)"
+behavior-competition,106,2026-12-03 17:26:45.504,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0069 | turnover 37594/5187 | stop=off
+behavior-competition,106,2026-12-03 17:26:45.505,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 18102/862 | stop=on
+behavior-competition,106,2026-12-03 17:26:45.505,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0069 | turnover 34460/4024 | stop=on
+behavior-competition,106,2026-12-03 17:26:45.505,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,106,2026-12-03 17:26:45.506,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.34 / ask 172.38 (half-spread 0.02, inventory -20, sentiment +0.21 shifts centre to 172.32)"
+behavior-competition,107,2026-12-03 17:26:45.506,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0076 | turnover 37594/5247 | stop=off
+behavior-competition,107,2026-12-03 17:26:45.506,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 18102/872 | stop=on
+behavior-competition,107,2026-12-03 17:26:45.506,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0076 | turnover 34460/4070 | stop=on
+behavior-competition,107,2026-12-03 17:26:45.507,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-competition,107,2026-12-03 17:26:45.507,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.89 / ask 171.93 (half-spread 0.02, inventory -20, sentiment +0.19 shifts centre to 171.87)"
+behavior-competition,108,2026-12-03 17:26:45.507,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 37594/5308 | stop=off
+behavior-competition,108,2026-12-03 17:26:45.507,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 18102/882 | stop=on
+behavior-competition,108,2026-12-03 17:26:45.508,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0078 | turnover 34460/4117 | stop=on
+behavior-competition,108,2026-12-03 17:26:45.508,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-competition,108,2026-12-03 17:26:45.508,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.13 / ask 172.17 (half-spread 0.02, inventory -20, sentiment +0.17 shifts centre to 172.11)"
+behavior-competition,109,2026-12-03 17:26:45.508,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0066 | turnover 37594/5368 | stop=off
+behavior-competition,109,2026-12-03 17:26:45.508,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0066 | turnover 18102/892 | stop=on
+behavior-competition,109,2026-12-03 17:26:45.510,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0066 | turnover 34460/4164 | stop=on
+behavior-competition,109,2026-12-03 17:26:45.510,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-competition,109,2026-12-03 17:26:45.510,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.72 / ask 171.76 (half-spread 0.02, inventory -20, sentiment +0.15 shifts centre to 171.70)"
+behavior-competition,110,2026-12-03 17:26:45.511,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0127 | turnover 37594/5428 | stop=off
+behavior-competition,110,2026-12-03 17:26:45.511,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0127 | turnover 18102/902 | stop=on
+behavior-competition,110,2026-12-03 17:26:45.511,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0127 | turnover 34460/4211 | stop=on
+behavior-competition,110,2026-12-03 17:26:45.511,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0127 < -0.004
+behavior-competition,110,2026-12-03 17:26:45.512,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 168.15 / ask 168.19 (half-spread 0.02, inventory -20, sentiment +0.14 shifts centre to 168.13)"
+behavior-competition,111,2026-12-03 17:26:45.512,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0110 | turnover 37594/5488 | stop=off
+behavior-competition,111,2026-12-03 17:26:45.512,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0110 | turnover 18102/912 | stop=on
+behavior-competition,111,2026-12-03 17:26:45.512,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0110 | turnover 34460/4257 | stop=on
+behavior-competition,111,2026-12-03 17:26:45.513,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0110 < -0.004
+behavior-competition,111,2026-12-03 17:26:45.513,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.07 / ask 165.11 (half-spread 0.02, inventory -20, sentiment +0.12 shifts centre to 165.05)"
+behavior-competition,112,2026-12-03 17:26:45.513,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0113 | turnover 37594/5549 | stop=off
+behavior-competition,112,2026-12-03 17:26:45.514,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0113 | turnover 18102/922 | stop=on
+behavior-competition,112,2026-12-03 17:26:45.514,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0113 | turnover 34460/4304 | stop=on
+behavior-competition,112,2026-12-03 17:26:45.514,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0113 < -0.004
+behavior-competition,112,2026-12-03 17:26:45.515,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.46 / ask 165.50 (half-spread 0.02, inventory -20, sentiment +0.11 shifts centre to 165.44)"
+behavior-competition,113,2026-12-03 17:26:45.515,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0114 | turnover 37594/5609 | stop=off
+behavior-competition,113,2026-12-03 17:26:45.515,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0114 | turnover 18102/932 | stop=on
+behavior-competition,113,2026-12-03 17:26:45.516,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0114 | turnover 34460/4351 | stop=on
+behavior-competition,113,2026-12-03 17:26:45.516,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0114 < -0.004
+behavior-competition,113,2026-12-03 17:26:45.516,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.71 / ask 165.75 (half-spread 0.02, inventory -20, sentiment +0.10 shifts centre to 165.69)"
+behavior-competition,114,2026-12-03 17:26:45.516,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0105 | turnover 37594/5669 | stop=off
+behavior-competition,114,2026-12-03 17:26:45.517,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0105 | turnover 18102/942 | stop=on
+behavior-competition,114,2026-12-03 17:26:45.517,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0105 | turnover 34460/4398 | stop=on
+behavior-competition,114,2026-12-03 17:26:45.517,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0105 < -0.004
+behavior-competition,114,2026-12-03 17:26:45.518,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.00 / ask 166.04 (half-spread 0.02, inventory -20, sentiment +0.09 shifts centre to 165.98)"
+behavior-competition,125,2026-12-03 17:26:45.518,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0022 | turnover 37594/5730 | stop=off
+behavior-competition,125,2026-12-03 17:26:45.519,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0025 | turnover 18102/952 | stop=on
+behavior-competition,125,2026-12-03 17:26:45.519,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0011 | turnover 34460/4445 | stop=on
+behavior-competition,125,2026-12-03 17:26:45.520,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0042 < -0.004
+behavior-competition,125,2026-12-03 17:26:45.521,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.12 / ask 164.16 (half-spread 0.02, inventory -20, sentiment +0.17 shifts centre to 164.10)"
+behavior-competition,126,2026-12-03 17:26:45.521,OverconfidentTrader,SELL,10,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-competition,126,2026-12-03 17:26:45.522,LossAverseTrader,SELL,10,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-competition,126,2026-12-03 17:26:45.522,GamblerTrader,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-competition,126,2026-12-03 17:26:45.523,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0099 | turnover 103092/1912 | stop=off
+behavior-competition,126,2026-12-03 17:26:45.523,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.92 / ask 162.96 (half-spread 0.02, inventory -20, sentiment +0.15 shifts centre to 162.90)"
+behavior-competition,127,2026-12-03 17:26:45.523,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0080 | turnover 39222/5850 | stop=off
+behavior-competition,127,2026-12-03 17:26:45.523,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 19731/972 | stop=on
+behavior-competition,127,2026-12-03 17:26:45.524,GamblerTrader,SELL,6,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-competition,127,2026-12-03 17:26:45.524,ContrarianTrader,SELL,14,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-competition,127,2026-12-03 17:26:45.525,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.78 / ask 158.82 (half-spread 0.02, inventory 0, sentiment -0.22 shifts centre to 158.80)"
+behavior-competition,128,2026-12-03 17:26:45.526,OverconfidentTrader,SELL,20,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-competition,128,2026-12-03 17:26:45.526,LossAverseTrader,SELL,20,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-competition,128,2026-12-03 17:26:45.526,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0074 | turnover 39321/4582 | stop=on
+behavior-competition,128,2026-12-03 17:26:45.527,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 105316/1952 | stop=off
+behavior-competition,128,2026-12-03 17:26:45.527,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.07 / ask 158.11 (half-spread 0.02, inventory 0, sentiment -0.20 shifts centre to 158.09)"
+behavior-competition,129,2026-12-03 17:26:45.528,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0074 | turnover 42385/5970 | stop=off
+behavior-competition,129,2026-12-03 17:26:45.528,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0074 | turnover 22894/991 | stop=on
+behavior-competition,129,2026-12-03 17:26:45.528,GamblerTrader,SELL,20,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-competition,129,2026-12-03 17:26:45.529,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 105316/1972 | stop=off
+behavior-competition,129,2026-12-03 17:26:45.530,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.15 / ask 158.19 (half-spread 0.02, inventory -20, sentiment -0.18 shifts centre to 158.13)"
+behavior-competition,130,2026-12-03 17:26:45.530,OverconfidentTrader,SELL,25,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-competition,130,2026-12-03 17:26:45.531,LossAverseTrader,SELL,25,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-competition,130,2026-12-03 17:26:45.531,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0072 | turnover 42485/4674 | stop=on
+behavior-competition,130,2026-12-03 17:26:45.531,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-competition,130,2026-12-03 17:26:45.532,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.74 / ask 157.78 (half-spread 0.02, inventory -40, sentiment -0.16 shifts centre to 157.68)"
+behavior-competition,131,2026-12-03 17:26:45.532,OverconfidentTrader,SELL,6,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-competition,131,2026-12-03 17:26:45.533,LossAverseTrader,SELL,6,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-competition,131,2026-12-03 17:26:45.533,GamblerTrader,SELL,25,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-competition,131,2026-12-03 17:26:45.533,ContrarianTrader,SELL,3,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-competition,131,2026-12-03 17:26:45.534,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.49 / ask 159.53 (half-spread 0.02, inventory -46, sentiment -0.14 shifts centre to 159.42)"
+behavior-competition,132,2026-12-03 17:26:45.536,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0091 | turnover 47285/6150 | stop=off
+behavior-competition,132,2026-12-03 17:26:45.536,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0091 | turnover 27794/1020 | stop=on
+behavior-competition,132,2026-12-03 17:26:45.537,GamblerTrader,SELL,6,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-competition,132,2026-12-03 17:26:45.537,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0091 | turnover 109738/2032 | stop=off
+behavior-competition,132,2026-12-03 17:26:45.537,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.39 / ask 161.43 (half-spread 0.02, inventory -46, sentiment -0.13 shifts centre to 161.32)"
+behavior-competition,133,2026-12-03 17:26:45.538,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0001 | turnover 47285/6210 | stop=off
+behavior-competition,133,2026-12-03 17:26:45.538,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0001 | turnover 27794/1030 | stop=on
+behavior-competition,133,2026-12-03 17:26:45.538,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0001 | turnover 47439/4811 | stop=on
+behavior-competition,133,2026-12-03 17:26:45.538,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 109738/2052 | stop=off
+behavior-competition,133,2026-12-03 17:26:45.540,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.51 / ask 159.55 (half-spread 0.02, inventory -26, sentiment -0.12 shifts centre to 159.47)"
+behavior-competition,134,2026-12-03 17:26:45.540,OverconfidentTrader,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,134,2026-12-03 17:26:45.541,LossAverseTrader,SELL,15,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,134,2026-12-03 17:26:45.542,GamblerTrader,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,134,2026-12-03 17:26:45.542,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,134,2026-12-03 17:26:45.543,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.26 / ask 159.30 (half-spread 0.02, inventory -26, sentiment -0.11 shifts centre to 159.23)"
+behavior-competition,135,2026-12-03 17:26:45.543,OverconfidentTrader,SELL,6,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-competition,135,2026-12-03 17:26:45.543,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0089 | turnover 30183/1050 | stop=on
+behavior-competition,135,2026-12-03 17:26:45.544,GamblerTrader,SELL,6,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-competition,135,2026-12-03 17:26:45.544,ContrarianTrader,SELL,6,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-competition,135,2026-12-03 17:26:45.545,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.94 / ask 160.98 (half-spread 0.02, inventory -38, sentiment -0.10 shifts centre to 160.88)"
+behavior-competition,136,2026-12-03 17:26:45.545,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0090 | turnover 52232/6393 | stop=off
+behavior-competition,136,2026-12-03 17:26:45.546,LossAverseTrader,SELL,20,0.65,trim: combinedSignal=-0.0090 < -0.004
+behavior-competition,136,2026-12-03 17:26:45.546,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0090 | turnover 52386/4950 | stop=on
+behavior-competition,136,2026-12-03 17:26:45.546,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0090 | turnover 114685/2112 | stop=off
+behavior-competition,136,2026-12-03 17:26:45.547,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.03 / ask 161.07 (half-spread 0.02, inventory -18, sentiment -0.09 shifts centre to 161.01)"
+behavior-competition,137,2026-12-03 17:26:45.547,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 52232/6454 | stop=off
+behavior-competition,137,2026-12-03 17:26:45.548,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0064 | turnover 33403/1070 | stop=on
+behavior-competition,137,2026-12-03 17:26:45.548,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0049 | turnover 52386/4996 | stop=on
+behavior-competition,137,2026-12-03 17:26:45.548,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 114685/2132 | stop=off
+behavior-competition,137,2026-12-03 17:26:45.549,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.53 / ask 169.57 (half-spread 0.02, inventory 0, sentiment +0.42 shifts centre to 169.55)"
+behavior-competition,138,2026-12-03 17:26:45.549,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0057 | turnover 52232/6514 | stop=off
+behavior-competition,138,2026-12-03 17:26:45.549,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0057 | turnover 33403/1080 | stop=on
+behavior-competition,138,2026-12-03 17:26:45.550,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0057 | turnover 52386/5043 | stop=on
+behavior-competition,138,2026-12-03 17:26:45.550,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0057 | turnover 114685/2152 | stop=off
+behavior-competition,138,2026-12-03 17:26:45.550,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 170.08 / ask 170.12 (half-spread 0.02, inventory 0, sentiment +0.38 shifts centre to 170.10)"
+behavior-competition,139,2026-12-03 17:26:45.550,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 52232/6574 | stop=off
+behavior-competition,139,2026-12-03 17:26:45.551,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0063 | turnover 33403/1090 | stop=on
+behavior-competition,139,2026-12-03 17:26:45.551,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0063 | turnover 52386/5090 | stop=on
+behavior-competition,139,2026-12-03 17:26:45.551,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 114685/2171 | stop=off
+behavior-competition,139,2026-12-03 17:26:45.552,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.33 / ask 171.37 (half-spread 0.02, inventory 0, sentiment +0.34 shifts centre to 171.35)"
+behavior-competition,140,2026-12-03 17:26:45.552,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0063 | turnover 52232/6635 | stop=off
+behavior-competition,140,2026-12-03 17:26:45.552,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0063 | turnover 33403/1100 | stop=on
+behavior-competition,140,2026-12-03 17:26:45.552,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0063 | turnover 52386/5136 | stop=on
+behavior-competition,140,2026-12-03 17:26:45.553,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 114685/2191 | stop=off
+behavior-competition,140,2026-12-03 17:26:45.553,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.29 / ask 171.33 (half-spread 0.02, inventory 0, sentiment +0.31 shifts centre to 171.31)"
+behavior-competition,141,2026-12-03 17:26:45.553,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0078 | turnover 52232/6695 | stop=off
+behavior-competition,141,2026-12-03 17:26:45.554,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0078 | turnover 33403/1110 | stop=on
+behavior-competition,141,2026-12-03 17:26:45.554,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0078 | turnover 52386/5183 | stop=on
+behavior-competition,141,2026-12-03 17:26:45.554,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0078 | turnover 114685/2211 | stop=off
+behavior-competition,141,2026-12-03 17:26:45.554,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.17 / ask 172.21 (half-spread 0.02, inventory 0, sentiment +0.28 shifts centre to 172.19)"
+behavior-competition,142,2026-12-03 17:26:45.555,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 52232/6755 | stop=off
+behavior-competition,142,2026-12-03 17:26:45.555,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0075 | turnover 33403/1120 | stop=on
+behavior-competition,142,2026-12-03 17:26:45.555,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0075 | turnover 52386/5230 | stop=on
+behavior-competition,142,2026-12-03 17:26:45.556,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 114685/2231 | stop=off
+behavior-competition,142,2026-12-03 17:26:45.556,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.53 / ask 171.58 (half-spread 0.02, inventory 0, sentiment +0.25 shifts centre to 171.55)"
+behavior-competition,143,2026-12-03 17:26:45.556,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0065 | turnover 52232/6816 | stop=off
+behavior-competition,143,2026-12-03 17:26:45.556,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0065 | turnover 33403/1130 | stop=on
+behavior-competition,143,2026-12-03 17:26:45.557,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0065 | turnover 52386/5277 | stop=on
+behavior-competition,143,2026-12-03 17:26:45.557,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 114685/2251 | stop=off
+behavior-competition,143,2026-12-03 17:26:45.557,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.63 / ask 169.67 (half-spread 0.02, inventory 0, sentiment +0.22 shifts centre to 169.65)"
+behavior-competition,144,2026-12-03 17:26:45.558,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0061 | turnover 52232/6876 | stop=off
+behavior-competition,144,2026-12-03 17:26:45.558,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0061 | turnover 33403/1140 | stop=on
+behavior-competition,144,2026-12-03 17:26:45.558,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0061 | turnover 52386/5323 | stop=on
+behavior-competition,144,2026-12-03 17:26:45.558,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0061 | turnover 114685/2271 | stop=off
+behavior-competition,144,2026-12-03 17:26:45.559,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.02 / ask 169.06 (half-spread 0.02, inventory 0, sentiment +0.20 shifts centre to 169.04)"
+behavior-competition,145,2026-12-03 17:26:45.559,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0044 | turnover 52232/6936 | stop=off
+behavior-competition,145,2026-12-03 17:26:45.559,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0044 | turnover 33403/1150 | stop=on
+behavior-competition,145,2026-12-03 17:26:45.559,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0044 | turnover 52386/5370 | stop=on
+behavior-competition,145,2026-12-03 17:26:45.560,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0044 | turnover 114685/2291 | stop=off
+behavior-competition,145,2026-12-03 17:26:45.560,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.64 / ask 167.68 (half-spread 0.02, inventory 0, sentiment +0.18 shifts centre to 167.66)"
+behavior-competition,146,2026-12-03 17:26:45.560,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0043 | turnover 52232/6997 | stop=off
+behavior-competition,146,2026-12-03 17:26:45.560,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0043 | turnover 33403/1160 | stop=on
+behavior-competition,146,2026-12-03 17:26:45.561,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0043 | turnover 52386/5417 | stop=on
+behavior-competition,146,2026-12-03 17:26:45.561,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0043 | turnover 114685/2311 | stop=off
+behavior-competition,146,2026-12-03 17:26:45.561,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.44 / ask 167.48 (half-spread 0.02, inventory 0, sentiment +0.16 shifts centre to 167.46)"
+behavior-competition,147,2026-12-03 17:26:45.562,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0134 | turnover 52232/7057 | stop=off
+behavior-competition,147,2026-12-03 17:26:45.562,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0134 | turnover 33403/1171 | stop=on
+behavior-competition,147,2026-12-03 17:26:45.562,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0134 | turnover 52386/5463 | stop=on
+behavior-competition,147,2026-12-03 17:26:45.562,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0134 | turnover 114685/2331 | stop=off
+behavior-competition,147,2026-12-03 17:26:45.563,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.57 / ask 167.61 (half-spread 0.02, inventory 0, sentiment +0.15 shifts centre to 167.59)"
+behavior-competition,148,2026-12-03 17:26:45.563,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0132 | turnover 52232/7117 | stop=off
+behavior-competition,148,2026-12-03 17:26:45.563,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0132 | turnover 33403/1181 | stop=on
+behavior-competition,148,2026-12-03 17:26:45.564,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0132 | turnover 52386/5510 | stop=on
+behavior-competition,148,2026-12-03 17:26:45.564,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0132 | turnover 114685/2351 | stop=off
+behavior-competition,148,2026-12-03 17:26:45.564,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.19 / ask 167.23 (half-spread 0.02, inventory 0, sentiment +0.13 shifts centre to 167.21)"
+behavior-competition,149,2026-12-03 17:26:45.564,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0103 | turnover 52232/7178 | stop=off
+behavior-competition,149,2026-12-03 17:26:45.565,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0103 | turnover 33403/1191 | stop=on
+behavior-competition,149,2026-12-03 17:26:45.565,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0103 | turnover 52386/5557 | stop=on
+behavior-competition,149,2026-12-03 17:26:45.565,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0103 | turnover 114685/2371 | stop=off
+behavior-competition,149,2026-12-03 17:26:45.565,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.53 / ask 163.57 (half-spread 0.02, inventory 0, sentiment +0.12 shifts centre to 163.55)"
+behavior-competition,160,2026-12-03 17:26:45.569,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0034 | turnover 52232/7238 | stop=off
+behavior-competition,160,2026-12-03 17:26:45.570,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0034 | turnover 33403/1201 | stop=on
+behavior-competition,160,2026-12-03 17:26:45.570,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0034 | turnover 52386/5603 | stop=on
+behavior-competition,160,2026-12-03 17:26:45.570,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 114685/2391 | stop=off
+behavior-competition,160,2026-12-03 17:26:45.571,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.93 / ask 159.97 (half-spread 0.02, inventory 0, sentiment +0.04 shifts centre to 159.95)"
+behavior-competition,161,2026-12-03 17:26:45.571,OverconfidentTrader,SELL,20,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-competition,161,2026-12-03 17:26:45.572,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0076 | turnover 33403/1211 | stop=on
+behavior-competition,161,2026-12-03 17:26:45.572,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0076 | turnover 52386/5650 | stop=on
+behavior-competition,161,2026-12-03 17:26:45.572,ContrarianTrader,SELL,20,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-competition,161,2026-12-03 17:26:45.573,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.42 / ask 158.46 (half-spread 0.02, inventory -20, sentiment +0.03 shifts centre to 158.40)"
+behavior-competition,162,2026-12-03 17:26:45.574,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0054 | turnover 55400/7358 | stop=off
+behavior-competition,162,2026-12-03 17:26:45.574,LossAverseTrader,SELL,10,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-competition,162,2026-12-03 17:26:45.575,GamblerTrader,SELL,25,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-competition,162,2026-12-03 17:26:45.575,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0054 | turnover 117852/2429 | stop=off
+behavior-competition,162,2026-12-03 17:26:45.576,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.30 / ask 156.34 (half-spread 0.02, inventory -36, sentiment +0.03 shifts centre to 156.25)"
+behavior-competition,163,2026-12-03 17:26:45.577,OverconfidentTrader,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-competition,163,2026-12-03 17:26:45.577,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0053 | turnover 34966/1230 | stop=on
+behavior-competition,163,2026-12-03 17:26:45.578,GamblerTrader,SELL,5,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-competition,163,2026-12-03 17:26:45.578,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-competition,163,2026-12-03 17:26:45.579,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.26 / ask 154.30 (half-spread 0.02, inventory -40, sentiment +0.03 shifts centre to 154.20)"
+behavior-competition,164,2026-12-03 17:26:45.579,OverconfidentTrader,SELL,5,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-competition,164,2026-12-03 17:26:45.579,LossAverseTrader,SELL,25,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-competition,164,2026-12-03 17:26:45.581,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0065 | turnover 57063/5788 | stop=on
+behavior-competition,164,2026-12-03 17:26:45.582,ContrarianTrader,SELL,5,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-competition,164,2026-12-03 17:26:45.582,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.54 / ask 156.58 (half-spread 0.02, inventory -60, sentiment +0.02 shifts centre to 156.44)"
+behavior-competition,165,2026-12-03 17:26:45.583,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0071 | turnover 60191/7530 | stop=off
+behavior-competition,165,2026-12-03 17:26:45.584,LossAverseTrader,SELL,6,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-competition,165,2026-12-03 17:26:45.584,GamblerTrader,SELL,25,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-competition,165,2026-12-03 17:26:45.585,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0071 | turnover 122489/2487 | stop=off
+behavior-competition,165,2026-12-03 17:26:45.585,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.55 / ask 157.59 (half-spread 0.02, inventory -60, sentiment +0.02 shifts centre to 157.45)"
+behavior-competition,166,2026-12-03 17:26:45.586,OverconfidentTrader,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,166,2026-12-03 17:26:45.586,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 39821/1259 | stop=on
+behavior-competition,166,2026-12-03 17:26:45.587,GamblerTrader,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,166,2026-12-03 17:26:45.587,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,166,2026-12-03 17:26:45.588,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.26 / ask 157.30 (half-spread 0.02, inventory -60, sentiment +0.02 shifts centre to 157.16)"
+behavior-competition,167,2026-12-03 17:26:45.588,OverconfidentTrader,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,167,2026-12-03 17:26:45.588,LossAverseTrader,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,167,2026-12-03 17:26:45.589,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0080 | turnover 61942/5931 | stop=on
+behavior-competition,167,2026-12-03 17:26:45.590,ContrarianTrader,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-competition,167,2026-12-03 17:26:45.590,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.27 / ask 159.31 (half-spread 0.02, inventory -63, sentiment +0.02 shifts centre to 159.17)"
+behavior-competition,168,2026-12-03 17:26:45.590,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0087 | turnover 65075/7711 | stop=off
+behavior-competition,168,2026-12-03 17:26:45.591,LossAverseTrader,SELL,6,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-competition,168,2026-12-03 17:26:45.591,GamblerTrader,SELL,24,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-competition,168,2026-12-03 17:26:45.591,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 127373/2546 | stop=off
+behavior-competition,168,2026-12-03 17:26:45.592,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.73 / ask 160.77 (half-spread 0.02, inventory -63, sentiment +0.02 shifts centre to 160.62)"
+behavior-competition,169,2026-12-03 17:26:45.592,OverconfidentTrader,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-competition,169,2026-12-03 17:26:45.593,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0074 | turnover 44764/1290 | stop=on
+behavior-competition,169,2026-12-03 17:26:45.593,GamblerTrader,SELL,17,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-competition,169,2026-12-03 17:26:45.594,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-competition,169,2026-12-03 17:26:45.594,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.11 / ask 158.15 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 158.04)"
+behavior-competition,170,2026-12-03 17:26:45.595,OverconfidentTrader,SELL,1,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,170,2026-12-03 17:26:45.595,LossAverseTrader,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,170,2026-12-03 17:26:45.596,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=-0.0069 | turnover 68484/6074 | stop=on
+behavior-competition,170,2026-12-03 17:26:45.596,ContrarianTrader,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,170,2026-12-03 17:26:45.597,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.25 / ask 157.29 (half-spread 0.02, inventory -43, sentiment +0.01 shifts centre to 157.18)"
+behavior-competition,171,2026-12-03 17:26:45.597,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=-0.0075 | turnover 69183/7892 | stop=off
+behavior-competition,171,2026-12-03 17:26:45.598,LossAverseTrader,SELL,6,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-competition,171,2026-12-03 17:26:45.598,GamblerTrader,SELL,25,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-competition,171,2026-12-03 17:26:45.600,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 132267/2604 | stop=off
+behavior-competition,171,2026-12-03 17:26:45.600,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.37 / ask 158.41 (half-spread 0.02, inventory -57, sentiment +0.01 shifts centre to 158.27)"
+behavior-competition,172,2026-12-03 17:26:45.601,OverconfidentTrader,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-competition,172,2026-12-03 17:26:45.601,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0061 | turnover 49643/1319 | stop=on
+behavior-competition,172,2026-12-03 17:26:45.602,GamblerTrader,SELL,6,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-competition,172,2026-12-03 17:26:45.602,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-competition,172,2026-12-03 17:26:45.603,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.75 / ask 155.79 (half-spread 0.02, inventory -48, sentiment +0.01 shifts centre to 155.67)"
+behavior-competition,173,2026-12-03 17:26:45.603,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 73075/8010 | stop=off
+behavior-competition,173,2026-12-03 17:26:45.604,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 49643/1329 | stop=on
+behavior-competition,173,2026-12-03 17:26:45.604,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0019 | turnover 73375/6213 | stop=on
+behavior-competition,173,2026-12-03 17:26:45.605,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 136159/2642 | stop=off
+behavior-competition,173,2026-12-03 17:26:45.605,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.83 / ask 155.87 (half-spread 0.02, inventory -63, sentiment +0.01 shifts centre to 155.72)"
+behavior-competition,174,2026-12-03 17:26:45.606,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0009 | turnover 73075/8074 | stop=off
+behavior-competition,174,2026-12-03 17:26:45.606,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0009 | turnover 49643/1340 | stop=on
+behavior-competition,174,2026-12-03 17:26:45.606,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0009 | turnover 73375/6260 | stop=on
+behavior-competition,174,2026-12-03 17:26:45.606,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 136159/2662 | stop=off
+behavior-competition,174,2026-12-03 17:26:45.607,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.74 / ask 157.78 (half-spread 0.02, inventory -83, sentiment +0.01 shifts centre to 157.59)"
+behavior-competition,175,2026-12-03 17:26:45.607,OverconfidentTrader,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,175,2026-12-03 17:26:45.608,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=-0.0069 | turnover 49643/1350 | stop=on
+behavior-competition,175,2026-12-03 17:26:45.609,GamblerTrader,SELL,20,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,175,2026-12-03 17:26:45.609,ContrarianTrader,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-competition,175,2026-12-03 17:26:45.610,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.21 / ask 157.25 (half-spread 0.02, inventory -63, sentiment +0.01 shifts centre to 157.10)"
+behavior-competition,176,2026-12-03 17:26:45.610,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0008 | turnover 77002/8194 | stop=off
+behavior-competition,176,2026-12-03 17:26:45.611,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0008 | turnover 49643/1360 | stop=on
+behavior-competition,176,2026-12-03 17:26:45.611,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0008 | turnover 76517/6353 | stop=on
+behavior-competition,176,2026-12-03 17:26:45.611,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 140086/2701 | stop=off
+behavior-competition,176,2026-12-03 17:26:45.612,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.95 / ask 157.99 (half-spread 0.02, inventory -83, sentiment +0.01 shifts centre to 157.80)"
+behavior-competition,187,2026-12-03 17:26:45.612,OverconfidentTrader,BUY,42,0.55,"downside averaging: lossPct=9.98% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=127.76 (-10%)"
+behavior-competition,187,2026-12-03 17:26:45.613,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0024 | turnover 49643/1369 | stop=on
+behavior-competition,187,2026-12-03 17:26:45.613,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0013 | turnover 76517/6400 | stop=on
+behavior-competition,187,2026-12-03 17:26:45.613,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0037 | turnover 140086/2707 | stop=off
+behavior-competition,187,2026-12-03 17:26:45.614,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.37 / ask 141.41 (half-spread 0.02, inventory -63, sentiment -0.41 shifts centre to 141.27)"
+behavior-competition,188,2026-12-03 17:26:45.614,OverconfidentTrader,BUY,42,0.55,"downside averaging: lossPct=10.75% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=126.67 (-10%)"
+behavior-competition,188,2026-12-03 17:26:45.614,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0031 | turnover 49643/1380 | stop=on
+behavior-competition,188,2026-12-03 17:26:45.615,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0031 | turnover 76517/6447 | stop=on
+behavior-competition,188,2026-12-03 17:26:45.615,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 140086/2719 | stop=off
+behavior-competition,188,2026-12-03 17:26:45.615,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.21 / ask 140.25 (half-spread 0.02, inventory -83, sentiment -0.37 shifts centre to 140.07)"
+behavior-competition,189,2026-12-03 17:26:45.617,OverconfidentTrader,BUY,43,0.55,"downside averaging: lossPct=11.38% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.78 (-10%)"
+behavior-competition,189,2026-12-03 17:26:45.617,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 49643/1389 | stop=on
+behavior-competition,189,2026-12-03 17:26:45.617,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0036 | turnover 76517/6501 | stop=on
+behavior-competition,189,2026-12-03 17:26:45.618,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 140086/2728 | stop=off
+behavior-competition,189,2026-12-03 17:26:45.618,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.28 / ask 139.32 (half-spread 0.02, inventory -103, sentiment -0.33 shifts centre to 139.09)"
+behavior-competition,190,2026-12-03 17:26:45.619,OverconfidentTrader,BUY,43,0.55,"downside averaging: lossPct=13.08% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.36 (-10%)"
+behavior-competition,190,2026-12-03 17:26:45.619,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 49643/1399 | stop=on
+behavior-competition,190,2026-12-03 17:26:45.620,GamblerTrader,BUY,32,0.55,"downside averaging: lossPct=6.42% (archetype=GAMBLER, lotteryPref=0.90) | stop=123.36 (-10%)"
+behavior-competition,190,2026-12-03 17:26:45.620,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 140086/2741 | stop=off
+behavior-competition,190,2026-12-03 17:26:45.621,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.66 / ask 136.70 (half-spread 0.02, inventory -123, sentiment -0.30 shifts centre to 136.43)"
+behavior-competition,191,2026-12-03 17:26:45.621,OverconfidentTrader,BUY,43,0.55,"downside averaging: lossPct=13.18% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.23 (-10%)"
+behavior-competition,191,2026-12-03 17:26:45.621,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0051 | turnover 49643/1408 | stop=on
+behavior-competition,191,2026-12-03 17:26:45.621,GamblerTrader,BUY,33,0.55,"downside averaging: lossPct=6.53% (archetype=GAMBLER, lotteryPref=0.90) | stop=123.23 (-10%)"
+behavior-competition,191,2026-12-03 17:26:45.622,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0051 | turnover 140086/2760 | stop=off
+behavior-competition,191,2026-12-03 17:26:45.623,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.56 / ask 136.60 (half-spread 0.02, inventory -143, sentiment -0.27 shifts centre to 136.29)"
+behavior-competition,192,2026-12-03 17:26:45.623,OverconfidentTrader,BUY,43,0.55,"downside averaging: lossPct=12.04% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=124.84 (-10%)"
+behavior-competition,192,2026-12-03 17:26:45.623,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0041 | turnover 49643/1418 | stop=on
+behavior-competition,192,2026-12-03 17:26:45.624,GamblerTrader,BUY,32,0.55,"downside averaging: lossPct=5.30% (archetype=GAMBLER, lotteryPref=0.90) | stop=124.84 (-10%)"
+behavior-competition,192,2026-12-03 17:26:45.624,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 140086/2784 | stop=off
+behavior-competition,192,2026-12-03 17:26:45.625,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.39 / ask 138.43 (half-spread 0.02, inventory -163, sentiment -0.24 shifts centre to 138.09)"
+behavior-competition,193,2026-12-03 17:26:45.625,OverconfidentTrader,BUY,43,0.55,"downside averaging: lossPct=12.74% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=123.41 (-10%)"
+behavior-competition,193,2026-12-03 17:26:45.626,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0050 | turnover 49643/1426 | stop=on
+behavior-competition,193,2026-12-03 17:26:45.626,GamblerTrader,BUY,32,0.55,"downside averaging: lossPct=6.39% (archetype=GAMBLER, lotteryPref=0.90) | stop=123.41 (-10%)"
+behavior-competition,193,2026-12-03 17:26:45.626,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 140086/2800 | stop=off
+behavior-competition,193,2026-12-03 17:26:45.627,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.85 / ask 136.89 (half-spread 0.02, inventory -183, sentiment -0.22 shifts centre to 136.50)"
+behavior-competition,194,2026-12-03 17:26:45.627,OverconfidentTrader,BUY,43,0.55,"downside averaging: lossPct=6.94% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=125.65 (-10%)"
+behavior-competition,194,2026-12-03 17:26:45.627,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 49643/1438 | stop=on
+behavior-competition,194,2026-12-03 17:26:45.628,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0026 | turnover 94248/6725 | stop=on
+behavior-competition,194,2026-12-03 17:26:45.628,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 140086/2826 | stop=off
+behavior-competition,194,2026-12-03 17:26:45.629,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.38 / ask 139.42 (half-spread 0.02, inventory -203, sentiment -0.20 shifts centre to 138.99)"
+behavior-competition,195,2026-12-03 17:26:45.630,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0091 | turnover 124531/8709 | stop=on
+behavior-competition,195,2026-12-03 17:26:45.630,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0088 | turnover 49643/1449 | stop=on
+behavior-competition,195,2026-12-03 17:26:45.631,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0102 | turnover 94248/6780 | stop=on
+behavior-competition,195,2026-12-03 17:26:45.631,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0071 | turnover 140086/2851 | stop=off
+behavior-competition,195,2026-12-03 17:26:45.632,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.11 / ask 143.15 (half-spread 0.02, inventory -223, sentiment +0.23 shifts centre to 142.68)"
+behavior-competition,196,2026-12-03 17:26:45.633,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0082 | turnover 124531/8786 | stop=on
+behavior-competition,196,2026-12-03 17:26:45.633,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0082 | turnover 49643/1459 | stop=on
+behavior-competition,196,2026-12-03 17:26:45.633,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0082 | turnover 94248/6834 | stop=on
+behavior-competition,196,2026-12-03 17:26:45.634,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0082 | turnover 140086/2870 | stop=off
+behavior-competition,196,2026-12-03 17:26:45.634,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.15 / ask 144.19 (half-spread 0.02, inventory -223, sentiment +0.21 shifts centre to 143.72)"
+behavior-competition,197,2026-12-03 17:26:45.635,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 124531/8829 | stop=on
+behavior-competition,197,2026-12-03 17:26:45.635,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 49643/1469 | stop=on
+behavior-competition,197,2026-12-03 17:26:45.635,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0090 | turnover 94248/6872 | stop=on
+behavior-competition,197,2026-12-03 17:26:45.636,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 140086/2890 | stop=off
+behavior-competition,197,2026-12-03 17:26:45.636,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.61 / ask 142.65 (half-spread 0.02, inventory -206, sentiment +0.19 shifts centre to 142.22)"
+behavior-competition,198,2026-12-03 17:26:45.636,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0091 | turnover 124531/8886 | stop=on
+behavior-competition,198,2026-12-03 17:26:45.637,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0091 | turnover 49643/1479 | stop=on
+behavior-competition,198,2026-12-03 17:26:45.637,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0091 | turnover 94248/6918 | stop=on
+behavior-competition,198,2026-12-03 17:26:45.637,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0091 | turnover 140086/2910 | stop=off
+behavior-competition,198,2026-12-03 17:26:45.638,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.43 / ask 142.47 (half-spread 0.02, inventory -226, sentiment +0.17 shifts centre to 142.00)"
+behavior-competition,199,2026-12-03 17:26:45.638,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0094 | turnover 124531/8940 | stop=on
+behavior-competition,199,2026-12-03 17:26:45.638,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0094 | turnover 49643/1489 | stop=on
+behavior-competition,199,2026-12-03 17:26:45.638,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0094 | turnover 94248/6960 | stop=on
+behavior-competition,199,2026-12-03 17:26:45.638,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0094 | turnover 140086/2929 | stop=off
+behavior-competition,199,2026-12-03 17:26:45.640,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.01 / ask 142.05 (half-spread 0.02, inventory -246, sentiment +0.15 shifts centre to 141.54)"
+behavior-competition,200,2026-12-03 17:26:45.641,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 124531/8987 | stop=on
+behavior-competition,200,2026-12-03 17:26:45.641,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 49643/1499 | stop=on
+behavior-competition,200,2026-12-03 17:26:45.641,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0099 | turnover 94248/7000 | stop=on
+behavior-competition,200,2026-12-03 17:26:45.641,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140086/2949 | stop=off
+behavior-competition,200,2026-12-03 17:26:45.642,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.04 / ask 141.08 (half-spread 0.02, inventory -248, sentiment +0.14 shifts centre to 140.56)"
+behavior-competition,201,2026-12-03 17:26:45.647,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 124531/9036 | stop=on
+behavior-competition,201,2026-12-03 17:26:45.647,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 49643/1509 | stop=on
+behavior-competition,201,2026-12-03 17:26:45.647,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0103 | turnover 94248/7040 | stop=on
+behavior-competition,201,2026-12-03 17:26:45.648,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 140086/2967 | stop=off
+behavior-competition,201,2026-12-03 17:26:45.648,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.20 / ask 140.24 (half-spread 0.02, inventory -268, sentiment +0.12 shifts centre to 139.69)"
+behavior-competition,202,2026-12-03 17:26:45.648,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0108 | turnover 124531/9085 | stop=on
+behavior-competition,202,2026-12-03 17:26:45.648,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0108 | turnover 49643/1519 | stop=on
+behavior-competition,202,2026-12-03 17:26:45.650,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0108 | turnover 94248/7080 | stop=on
+behavior-competition,202,2026-12-03 17:26:45.650,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0108 | turnover 140086/2985 | stop=off
+behavior-competition,202,2026-12-03 17:26:45.651,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.43 / ask 139.47 (half-spread 0.02, inventory -288, sentiment +0.11 shifts centre to 138.87)"
+behavior-competition,203,2026-12-03 17:26:45.651,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0115 | turnover 124531/9126 | stop=on
+behavior-competition,203,2026-12-03 17:26:45.651,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0115 | turnover 49643/1529 | stop=on
+behavior-competition,203,2026-12-03 17:26:45.651,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0115 | turnover 94248/7116 | stop=on
+behavior-competition,203,2026-12-03 17:26:45.652,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0115 | turnover 140086/3001 | stop=off
+behavior-competition,203,2026-12-03 17:26:45.663,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.03 / ask 138.07 (half-spread 0.02, inventory -308, sentiment +0.10 shifts centre to 137.43)"
+behavior-competition,204,2026-12-03 17:26:45.664,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 124531/9215 | stop=on
+behavior-competition,204,2026-12-03 17:26:45.664,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 49643/1539 | stop=on
+behavior-competition,204,2026-12-03 17:26:45.664,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0103 | turnover 94248/7179 | stop=on
+behavior-competition,204,2026-12-03 17:26:45.665,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 140086/3025 | stop=off
+behavior-competition,204,2026-12-03 17:26:45.665,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.30 / ask 140.34 (half-spread 0.02, inventory -328, sentiment +0.09 shifts centre to 139.67)"
+behavior-competition,205,2026-12-03 17:26:45.665,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0020 | turnover 124531/9284 | stop=on
+behavior-competition,205,2026-12-03 17:26:45.665,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0020 | turnover 49643/1549 | stop=on
+behavior-competition,205,2026-12-03 17:26:45.666,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0020 | turnover 94248/7231 | stop=on
+behavior-competition,205,2026-12-03 17:26:45.666,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 140086/3046 | stop=off
+behavior-competition,205,2026-12-03 17:26:45.666,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.00 / ask 141.04 (half-spread 0.02, inventory -328, sentiment +0.08 shifts centre to 140.36)"
+behavior-competition,206,2026-12-03 17:26:45.667,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0036 | turnover 124531/9302 | stop=on
+behavior-competition,206,2026-12-03 17:26:45.667,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 49643/1559 | stop=on
+behavior-competition,206,2026-12-03 17:26:45.667,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0036 | turnover 94248/7254 | stop=on
+behavior-competition,206,2026-12-03 17:26:45.667,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 140086/3060 | stop=off
+behavior-competition,206,2026-12-03 17:26:45.668,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.86 / ask 137.90 (half-spread 0.02, inventory -308, sentiment +0.07 shifts centre to 137.26)"
+behavior-competition,207,2026-12-03 17:26:45.668,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 124531/9453 | stop=on
+behavior-competition,207,2026-12-03 17:26:45.670,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0081 | turnover 49643/1569 | stop=on
+behavior-competition,207,2026-12-03 17:26:45.670,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0095 | turnover 94248/7353 | stop=on
+behavior-competition,207,2026-12-03 17:26:45.670,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 140086/3090 | stop=off
+behavior-competition,207,2026-12-03 17:26:45.671,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.77 / ask 144.81 (half-spread 0.02, inventory -328, sentiment +0.57 shifts centre to 144.13)"
+behavior-competition,208,2026-12-03 17:26:45.671,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 124531/9499 | stop=on
+behavior-competition,208,2026-12-03 17:26:45.671,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 49643/1580 | stop=on
+behavior-competition,208,2026-12-03 17:26:45.671,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0086 | turnover 94248/7392 | stop=on
+behavior-competition,208,2026-12-03 17:26:45.672,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 140086/3107 | stop=off
+behavior-competition,208,2026-12-03 17:26:45.672,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.62 / ask 143.66 (half-spread 0.02, inventory -308, sentiment +0.51 shifts centre to 143.02)"
+behavior-competition,209,2026-12-03 17:26:45.672,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0083 | turnover 124531/9568 | stop=on
+behavior-competition,209,2026-12-03 17:26:45.673,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 49643/1591 | stop=on
+behavior-competition,209,2026-12-03 17:26:45.673,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0083 | turnover 94248/7444 | stop=on
+behavior-competition,209,2026-12-03 17:26:45.673,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 140086/3127 | stop=off
+behavior-competition,209,2026-12-03 17:26:45.674,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.25 / ask 144.29 (half-spread 0.02, inventory -288, sentiment +0.46 shifts centre to 143.70)"
+behavior-competition,210,2026-12-03 17:26:45.674,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0077 | turnover 124531/9643 | stop=on
+behavior-competition,210,2026-12-03 17:26:45.674,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0077 | turnover 49643/1601 | stop=on
+behavior-competition,210,2026-12-03 17:26:45.675,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0077 | turnover 94248/7499 | stop=on
+behavior-competition,210,2026-12-03 17:26:45.675,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0077 | turnover 140086/3146 | stop=off
+behavior-competition,210,2026-12-03 17:26:45.675,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.27 / ask 145.31 (half-spread 0.02, inventory -268, sentiment +0.41 shifts centre to 144.75)"
+behavior-competition,211,2026-12-03 17:26:45.676,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0064 | turnover 124531/9731 | stop=on
+behavior-competition,211,2026-12-03 17:26:45.676,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0064 | turnover 49643/1611 | stop=on
+behavior-competition,211,2026-12-03 17:26:45.677,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0064 | turnover 94248/7557 | stop=on
+behavior-competition,211,2026-12-03 17:26:45.677,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 140086/3166 | stop=off
+behavior-competition,211,2026-12-03 17:26:45.677,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 147.67 / ask 147.71 (half-spread 0.02, inventory -248, sentiment +0.37 shifts centre to 147.19)"
+behavior-competition,212,2026-12-03 17:26:45.678,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0072 | turnover 124531/9773 | stop=on
+behavior-competition,212,2026-12-03 17:26:45.678,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0072 | turnover 49643/1622 | stop=on
+behavior-competition,212,2026-12-03 17:26:45.678,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0072 | turnover 94248/7595 | stop=on
+behavior-competition,212,2026-12-03 17:26:45.678,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0072 | turnover 140086/3186 | stop=off
+behavior-competition,212,2026-12-03 17:26:45.679,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 146.04 / ask 146.08 (half-spread 0.02, inventory -228, sentiment +0.33 shifts centre to 145.60)"
+behavior-competition,213,2026-12-03 17:26:45.679,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0074 | turnover 124531/9829 | stop=on
+behavior-competition,213,2026-12-03 17:26:45.679,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0074 | turnover 49643/1631 | stop=on
+behavior-competition,213,2026-12-03 17:26:45.680,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0074 | turnover 94248/7640 | stop=on
+behavior-competition,213,2026-12-03 17:26:45.680,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0074 | turnover 140086/3205 | stop=off
+behavior-competition,213,2026-12-03 17:26:45.680,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.62 / ask 145.66 (half-spread 0.02, inventory -208, sentiment +0.30 shifts centre to 145.22)"
+behavior-competition,214,2026-12-03 17:26:45.681,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 124531/9868 | stop=on
+behavior-competition,214,2026-12-03 17:26:45.681,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 49643/1640 | stop=on
+behavior-competition,214,2026-12-03 17:26:45.681,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0087 | turnover 94248/7674 | stop=on
+behavior-competition,214,2026-12-03 17:26:45.681,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 140086/3225 | stop=off
+behavior-competition,214,2026-12-03 17:26:45.682,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.25 / ask 143.29 (half-spread 0.02, inventory -188, sentiment +0.27 shifts centre to 142.89)"
+behavior-competition,215,2026-12-03 17:26:45.682,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0086 | turnover 124531/9934 | stop=on
+behavior-competition,215,2026-12-03 17:26:45.683,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0086 | turnover 49643/1650 | stop=on
+behavior-competition,215,2026-12-03 17:26:45.683,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0086 | turnover 94248/7719 | stop=on
+behavior-competition,215,2026-12-03 17:26:45.683,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 140086/3245 | stop=off
+behavior-competition,215,2026-12-03 17:26:45.684,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.36 / ask 143.40 (half-spread 0.02, inventory -208, sentiment +0.24 shifts centre to 142.96)"
+behavior-competition,216,2026-12-03 17:26:45.685,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 124531/9974 | stop=on
+behavior-competition,216,2026-12-03 17:26:45.685,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 49643/1659 | stop=on
+behavior-competition,216,2026-12-03 17:26:45.685,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0098 | turnover 94248/7747 | stop=on
+behavior-competition,216,2026-12-03 17:26:45.686,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140086/3260 | stop=off
+behavior-competition,216,2026-12-03 17:26:45.687,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.17 / ask 141.21 (half-spread 0.02, inventory -228, sentiment +0.22 shifts centre to 140.74)"
+behavior-competition,217,2026-12-03 17:26:45.687,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0016 | turnover 124531/10046 | stop=on
+behavior-competition,217,2026-12-03 17:26:45.688,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0016 | turnover 49643/1669 | stop=on
+behavior-competition,217,2026-12-03 17:26:45.688,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0016 | turnover 94248/7795 | stop=on
+behavior-competition,217,2026-12-03 17:26:45.688,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0016 | turnover 140086/3279 | stop=off
+behavior-competition,217,2026-12-03 17:26:45.689,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.48 / ask 141.52 (half-spread 0.02, inventory -248, sentiment +0.20 shifts centre to 141.00)"
+behavior-competition,218,2026-12-03 17:26:45.689,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0019 | turnover 124531/10104 | stop=on
+behavior-competition,218,2026-12-03 17:26:45.689,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0019 | turnover 49643/1678 | stop=on
+behavior-competition,218,2026-12-03 17:26:45.689,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0019 | turnover 94248/7839 | stop=on
+behavior-competition,218,2026-12-03 17:26:45.690,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 140086/3296 | stop=off
+behavior-competition,218,2026-12-03 17:26:45.690,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.10 / ask 141.14 (half-spread 0.02, inventory -268, sentiment +0.18 shifts centre to 140.58)"
+behavior-competition,229,2026-12-03 17:26:45.691,OverconfidentTrader,BUY,44,0.55,"downside averaging: lossPct=5.60% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.60 (-10%)"
+behavior-competition,229,2026-12-03 17:26:45.691,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 49643/1685 | stop=on
+behavior-competition,229,2026-12-03 17:26:45.692,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0033 | turnover 94248/7845 | stop=on
+behavior-competition,229,2026-12-03 17:26:45.692,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0057 | turnover 140086/3302 | stop=off
+behavior-competition,229,2026-12-03 17:26:45.693,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.12 / ask 136.16 (half-spread 0.02, inventory -268, sentiment -0.24 shifts centre to 135.61)"
+behavior-competition,230,2026-12-03 17:26:45.693,OverconfidentTrader,BUY,44,0.55,"downside averaging: lossPct=5.60% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=122.59 (-10%)"
+behavior-competition,230,2026-12-03 17:26:45.693,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0044 | turnover 49643/1696 | stop=on
+behavior-competition,230,2026-12-03 17:26:45.693,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0044 | turnover 94248/7890 | stop=on
+behavior-competition,230,2026-12-03 17:26:45.694,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0044 | turnover 140086/3321 | stop=off
+behavior-competition,230,2026-12-03 17:26:45.694,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.16 / ask 136.20 (half-spread 0.02, inventory -288, sentiment -0.22 shifts centre to 135.61)"
+behavior-competition,231,2026-12-03 17:26:45.695,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0036 | turnover 136517/10262 | stop=on
+behavior-competition,231,2026-12-03 17:26:45.695,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0036 | turnover 49643/1708 | stop=on
+behavior-competition,231,2026-12-03 17:26:45.695,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0036 | turnover 94248/7951 | stop=on
+behavior-competition,231,2026-12-03 17:26:45.696,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 140086/3345 | stop=off
+behavior-competition,231,2026-12-03 17:26:45.696,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.82 / ask 137.86 (half-spread 0.02, inventory -308, sentiment -0.19 shifts centre to 137.22)"
+behavior-competition,232,2026-12-03 17:26:45.697,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136517/10335 | stop=on
+behavior-competition,232,2026-12-03 17:26:45.697,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 49643/1718 | stop=on
+behavior-competition,232,2026-12-03 17:26:45.698,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0099 | turnover 94248/8015 | stop=on
+behavior-competition,232,2026-12-03 17:26:45.698,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140086/3371 | stop=off
+behavior-competition,232,2026-12-03 17:26:45.698,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.03 / ask 140.07 (half-spread 0.02, inventory -328, sentiment -0.17 shifts centre to 139.40)"
+behavior-competition,233,2026-12-03 17:26:45.698,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0026 | turnover 136517/10393 | stop=on
+behavior-competition,233,2026-12-03 17:26:45.699,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0026 | turnover 49643/1728 | stop=on
+behavior-competition,233,2026-12-03 17:26:45.699,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0026 | turnover 94248/8060 | stop=on
+behavior-competition,233,2026-12-03 17:26:45.699,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 140086/3390 | stop=off
+behavior-competition,233,2026-12-03 17:26:45.701,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.72 / ask 139.76 (half-spread 0.02, inventory -308, sentiment -0.16 shifts centre to 139.12)"
+behavior-competition,234,2026-12-03 17:26:45.701,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0101 | turnover 136517/10468 | stop=on
+behavior-competition,234,2026-12-03 17:26:45.702,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 49643/1739 | stop=on
+behavior-competition,234,2026-12-03 17:26:45.702,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0101 | turnover 94248/8111 | stop=on
+behavior-competition,234,2026-12-03 17:26:45.702,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 140086/3413 | stop=off
+behavior-competition,234,2026-12-03 17:26:45.703,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.69 / ask 140.73 (half-spread 0.02, inventory -288, sentiment -0.14 shifts centre to 140.14)"
+behavior-competition,235,2026-12-03 17:26:45.703,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0098 | turnover 136517/10536 | stop=on
+behavior-competition,235,2026-12-03 17:26:45.703,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 49643/1749 | stop=on
+behavior-competition,235,2026-12-03 17:26:45.704,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0098 | turnover 94248/8158 | stop=on
+behavior-competition,235,2026-12-03 17:26:45.704,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140086/3434 | stop=off
+behavior-competition,235,2026-12-03 17:26:45.704,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.19 / ask 141.23 (half-spread 0.02, inventory -268, sentiment -0.13 shifts centre to 140.67)"
+behavior-competition,236,2026-12-03 17:26:45.705,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0116 | turnover 136517/10538 | stop=on
+behavior-competition,236,2026-12-03 17:26:45.705,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 49643/1758 | stop=on
+behavior-competition,236,2026-12-03 17:26:45.705,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0107 | turnover 94248/8198 | stop=on
+behavior-competition,236,2026-12-03 17:26:45.705,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0131 | turnover 140086/3444 | stop=off
+behavior-competition,236,2026-12-03 17:26:45.706,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.24 / ask 137.28 (half-spread 0.02, inventory -248, sentiment -0.47 shifts centre to 136.77)"
+behavior-competition,237,2026-12-03 17:26:45.706,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0118 | turnover 136517/10598 | stop=on
+behavior-competition,237,2026-12-03 17:26:45.707,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0118 | turnover 49643/1768 | stop=on
+behavior-competition,237,2026-12-03 17:26:45.707,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0118 | turnover 94248/8244 | stop=on
+behavior-competition,237,2026-12-03 17:26:45.707,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0118 | turnover 140086/3463 | stop=off
+behavior-competition,237,2026-12-03 17:26:45.708,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.34 / ask 137.38 (half-spread 0.02, inventory -268, sentiment -0.43 shifts centre to 136.82)"
+behavior-competition,248,2026-12-03 17:26:45.708,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 136517/10721 | stop=on
+behavior-competition,248,2026-12-03 17:26:45.708,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 49643/1779 | stop=on
+behavior-competition,248,2026-12-03 17:26:45.709,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0096 | turnover 94248/8302 | stop=on
+behavior-competition,248,2026-12-03 17:26:45.709,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140086/3494 | stop=off
+behavior-competition,248,2026-12-03 17:26:45.709,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.54 / ask 141.58 (half-spread 0.02, inventory -288, sentiment -0.13 shifts centre to 140.98)"
+behavior-competition,249,2026-12-03 17:26:45.710,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0090 | turnover 136517/10798 | stop=on
+behavior-competition,249,2026-12-03 17:26:45.711,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 49643/1789 | stop=on
+behavior-competition,249,2026-12-03 17:26:45.711,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0090 | turnover 94248/8347 | stop=on
+behavior-competition,249,2026-12-03 17:26:45.711,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 140086/3515 | stop=off
+behavior-competition,249,2026-12-03 17:26:45.712,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.56 / ask 142.60 (half-spread 0.02, inventory -268, sentiment -0.12 shifts centre to 142.04)"
+behavior-competition,250,2026-12-03 17:26:45.712,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0103 | turnover 136517/10821 | stop=on
+behavior-competition,250,2026-12-03 17:26:45.713,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0103 | turnover 49643/1798 | stop=on
+behavior-competition,250,2026-12-03 17:26:45.713,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0103 | turnover 94248/8392 | stop=on
+behavior-competition,250,2026-12-03 17:26:45.713,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 140086/3531 | stop=off
+behavior-competition,250,2026-12-03 17:26:45.714,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.14 / ask 140.18 (half-spread 0.02, inventory -248, sentiment -0.11 shifts centre to 139.67)"
+behavior-competition,251,2026-12-03 17:26:45.718,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0099 | turnover 136517/10894 | stop=on
+behavior-competition,251,2026-12-03 17:26:45.719,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 49643/1809 | stop=on
+behavior-competition,251,2026-12-03 17:26:45.719,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0099 | turnover 94248/8439 | stop=on
+behavior-competition,251,2026-12-03 17:26:45.719,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140086/3552 | stop=off
+behavior-competition,251,2026-12-03 17:26:45.720,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.00 / ask 141.04 (half-spread 0.02, inventory -268, sentiment -0.10 shifts centre to 140.48)"
+behavior-competition,252,2026-12-03 17:26:45.720,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0096 | turnover 136517/10934 | stop=on
+behavior-competition,252,2026-12-03 17:26:45.720,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 49643/1818 | stop=on
+behavior-competition,252,2026-12-03 17:26:45.720,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0096 | turnover 94248/8485 | stop=on
+behavior-competition,252,2026-12-03 17:26:45.720,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140086/3569 | stop=off
+behavior-competition,252,2026-12-03 17:26:45.721,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.66 / ask 139.70 (half-spread 0.02, inventory -248, sentiment -0.09 shifts centre to 139.18)"
+behavior-competition,253,2026-12-03 17:26:45.721,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0087 | turnover 136517/11020 | stop=on
+behavior-competition,253,2026-12-03 17:26:45.722,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0087 | turnover 49643/1829 | stop=on
+behavior-competition,253,2026-12-03 17:26:45.722,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0087 | turnover 94248/8533 | stop=on
+behavior-competition,253,2026-12-03 17:26:45.722,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 140086/3592 | stop=off
+behavior-competition,253,2026-12-03 17:26:45.723,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.34 / ask 141.38 (half-spread 0.02, inventory -268, sentiment -0.08 shifts centre to 140.83)"
+behavior-competition,254,2026-12-03 17:26:45.723,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0084 | turnover 136517/11088 | stop=on
+behavior-competition,254,2026-12-03 17:26:45.723,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0084 | turnover 49643/1840 | stop=on
+behavior-competition,254,2026-12-03 17:26:45.724,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0084 | turnover 94248/8580 | stop=on
+behavior-competition,254,2026-12-03 17:26:45.724,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0084 | turnover 140086/3613 | stop=off
+behavior-competition,254,2026-12-03 17:26:45.724,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.86 / ask 141.90 (half-spread 0.02, inventory -248, sentiment -0.07 shifts centre to 141.39)"
+behavior-competition,265,2026-12-03 17:26:45.725,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=10.08% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.72 (-10%)"
+behavior-competition,265,2026-12-03 17:26:45.725,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 49643/1836 | stop=on
+behavior-competition,265,2026-12-03 17:26:45.725,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0089 | turnover 94248/8627 | stop=on
+behavior-competition,265,2026-12-03 17:26:45.725,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0113 | turnover 140086/3605 | stop=off
+behavior-competition,265,2026-12-03 17:26:45.726,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.34 / ask 127.38 (half-spread 0.02, inventory -228, sentiment -0.20 shifts centre to 126.90)"
+behavior-competition,266,2026-12-03 17:26:45.726,OverconfidentTrader,BUY,31,0.55,"downside averaging: lossPct=10.59% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.07 (-10%)"
+behavior-competition,266,2026-12-03 17:26:45.726,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0104 | turnover 49643/1845 | stop=on
+behavior-competition,266,2026-12-03 17:26:45.727,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0104 | turnover 94248/8673 | stop=on
+behavior-competition,266,2026-12-03 17:26:45.727,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0104 | turnover 140086/3623 | stop=off
+behavior-competition,266,2026-12-03 17:26:45.727,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.62 / ask 126.66 (half-spread 0.02, inventory -228, sentiment -0.18 shifts centre to 126.19)"
+behavior-competition,267,2026-12-03 17:26:45.727,OverconfidentTrader,BUY,32,0.55,"downside averaging: lossPct=11.29% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.18 (-10%)"
+behavior-competition,267,2026-12-03 17:26:45.728,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0109 | turnover 49643/1854 | stop=on
+behavior-competition,267,2026-12-03 17:26:45.728,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0109 | turnover 94248/8720 | stop=on
+behavior-competition,267,2026-12-03 17:26:45.728,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0109 | turnover 140086/3641 | stop=off
+behavior-competition,267,2026-12-03 17:26:45.728,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.65 / ask 125.69 (half-spread 0.02, inventory -228, sentiment -0.16 shifts centre to 125.21)"
+behavior-competition,268,2026-12-03 17:26:45.728,OverconfidentTrader,BUY,29,0.55,"downside averaging: lossPct=9.83% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.05 (-10%)"
+behavior-competition,268,2026-12-03 17:26:45.728,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 49643/1866 | stop=on
+behavior-competition,268,2026-12-03 17:26:45.730,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0098 | turnover 94248/8767 | stop=on
+behavior-competition,268,2026-12-03 17:26:45.730,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140086/3664 | stop=off
+behavior-competition,268,2026-12-03 17:26:45.730,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.71 / ask 127.75 (half-spread 0.02, inventory -228, sentiment -0.14 shifts centre to 127.28)"
+behavior-competition,269,2026-12-03 17:26:45.730,OverconfidentTrader,BUY,28,0.55,"downside averaging: lossPct=9.10% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-competition,269,2026-12-03 17:26:45.731,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0083 | turnover 49643/1877 | stop=on
+behavior-competition,269,2026-12-03 17:26:45.731,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0083 | turnover 94248/8813 | stop=on
+behavior-competition,269,2026-12-03 17:26:45.731,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 140086/3686 | stop=off
+behavior-competition,269,2026-12-03 17:26:45.731,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.74 / ask 128.78 (half-spread 0.02, inventory -228, sentiment -0.13 shifts centre to 128.30)"
+behavior-competition,270,2026-12-03 17:26:45.732,OverconfidentTrader,BUY,29,0.55,"downside averaging: lossPct=9.60% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.34 (-10%)"
+behavior-competition,270,2026-12-03 17:26:45.732,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0097 | turnover 49643/1886 | stop=on
+behavior-competition,270,2026-12-03 17:26:45.732,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0097 | turnover 94248/8860 | stop=on
+behavior-competition,270,2026-12-03 17:26:45.733,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0097 | turnover 140086/3704 | stop=off
+behavior-competition,270,2026-12-03 17:26:45.733,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.04 / ask 128.08 (half-spread 0.02, inventory -228, sentiment -0.12 shifts centre to 127.61)"
+behavior-competition,271,2026-12-03 17:26:45.733,OverconfidentTrader,BUY,28,0.55,"downside averaging: lossPct=9.02% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=116.07 (-10%)"
+behavior-competition,271,2026-12-03 17:26:45.734,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0092 | turnover 49643/1897 | stop=on
+behavior-competition,271,2026-12-03 17:26:45.734,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0092 | turnover 94248/8906 | stop=on
+behavior-competition,271,2026-12-03 17:26:45.734,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0092 | turnover 140086/3725 | stop=off
+behavior-competition,271,2026-12-03 17:26:45.734,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.86 / ask 128.90 (half-spread 0.02, inventory -228, sentiment -0.10 shifts centre to 128.43)"
+behavior-competition,272,2026-12-03 17:26:45.735,OverconfidentTrader,BUY,29,0.55,"downside averaging: lossPct=9.80% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.08 (-10%)"
+behavior-competition,272,2026-12-03 17:26:45.735,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 49643/1906 | stop=on
+behavior-competition,272,2026-12-03 17:26:45.735,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0098 | turnover 94248/8953 | stop=on
+behavior-competition,272,2026-12-03 17:26:45.736,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140086/3742 | stop=off
+behavior-competition,272,2026-12-03 17:26:45.736,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.77 / ask 127.81 (half-spread 0.02, inventory -228, sentiment -0.09 shifts centre to 127.33)"
+behavior-competition,273,2026-12-03 17:26:45.736,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=10.15% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.64 (-10%)"
+behavior-competition,273,2026-12-03 17:26:45.736,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0101 | turnover 49643/1915 | stop=on
+behavior-competition,273,2026-12-03 17:26:45.737,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0101 | turnover 94248/9000 | stop=on
+behavior-competition,273,2026-12-03 17:26:45.737,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 140086/3761 | stop=off
+behavior-competition,273,2026-12-03 17:26:45.737,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.28 / ask 127.32 (half-spread 0.02, inventory -228, sentiment -0.08 shifts centre to 126.84)"
+behavior-competition,274,2026-12-03 17:26:45.738,OverconfidentTrader,BUY,28,0.55,"downside averaging: lossPct=9.10% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.97 (-10%)"
+behavior-competition,274,2026-12-03 17:26:45.738,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0163 | turnover 49643/1927 | stop=on
+behavior-competition,274,2026-12-03 17:26:45.738,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0163 | turnover 94248/9046 | stop=on
+behavior-competition,274,2026-12-03 17:26:45.738,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0163 | turnover 140086/3783 | stop=off
+behavior-competition,274,2026-12-03 17:26:45.739,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.75 / ask 128.79 (half-spread 0.02, inventory -228, sentiment -0.08 shifts centre to 128.32)"
+behavior-competition,275,2026-12-03 17:26:45.739,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=10.12% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.68 (-10%)"
+behavior-competition,275,2026-12-03 17:26:45.739,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 49643/1935 | stop=on
+behavior-competition,275,2026-12-03 17:26:45.740,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0099 | turnover 94248/9093 | stop=on
+behavior-competition,275,2026-12-03 17:26:45.740,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140086/3800 | stop=off
+behavior-competition,275,2026-12-03 17:26:45.740,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.33 / ask 127.37 (half-spread 0.02, inventory -228, sentiment -0.07 shifts centre to 126.89)"
+behavior-competition,276,2026-12-03 17:26:45.740,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=10.44% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.26 (-10%)"
+behavior-competition,276,2026-12-03 17:26:45.740,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0173 | turnover 49643/1945 | stop=on
+behavior-competition,276,2026-12-03 17:26:45.741,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0173 | turnover 94248/9140 | stop=on
+behavior-competition,276,2026-12-03 17:26:45.741,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0173 | turnover 140086/3818 | stop=off
+behavior-competition,276,2026-12-03 17:26:45.741,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.87 / ask 126.91 (half-spread 0.02, inventory -228, sentiment -0.06 shifts centre to 126.43)"
+behavior-competition,277,2026-12-03 17:26:45.742,OverconfidentTrader,BUY,31,0.55,"downside averaging: lossPct=10.64% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.00 (-10%)"
+behavior-competition,277,2026-12-03 17:26:45.742,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0174 | turnover 49643/1954 | stop=on
+behavior-competition,277,2026-12-03 17:26:45.742,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0174 | turnover 94248/9186 | stop=on
+behavior-competition,277,2026-12-03 17:26:45.742,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0174 | turnover 140086/3837 | stop=off
+behavior-competition,277,2026-12-03 17:26:45.743,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.59 / ask 126.63 (half-spread 0.02, inventory -228, sentiment -0.06 shifts centre to 126.15)"
+behavior-competition,278,2026-12-03 17:26:45.743,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=9.98% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.85 (-10%)"
+behavior-competition,278,2026-12-03 17:26:45.743,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0090 | turnover 49643/1965 | stop=on
+behavior-competition,278,2026-12-03 17:26:45.744,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0090 | turnover 94248/9233 | stop=on
+behavior-competition,278,2026-12-03 17:26:45.744,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 140086/3859 | stop=off
+behavior-competition,278,2026-12-03 17:26:45.744,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.52 / ask 127.56 (half-spread 0.02, inventory -228, sentiment -0.05 shifts centre to 127.09)"
+behavior-competition,279,2026-12-03 17:26:45.744,OverconfidentTrader,BUY,31,0.55,"downside averaging: lossPct=10.87% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.72 (-10%)"
+behavior-competition,279,2026-12-03 17:26:45.745,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 49643/1974 | stop=on
+behavior-competition,279,2026-12-03 17:26:45.745,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0096 | turnover 94248/9279 | stop=on
+behavior-competition,279,2026-12-03 17:26:45.745,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140086/3876 | stop=off
+behavior-competition,279,2026-12-03 17:26:45.745,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.27 / ask 126.31 (half-spread 0.02, inventory -228, sentiment -0.04 shifts centre to 125.84)"
+behavior-competition,280,2026-12-03 17:26:45.746,OverconfidentTrader,BUY,32,0.55,"downside averaging: lossPct=11.39% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.06 (-10%)"
+behavior-competition,280,2026-12-03 17:26:45.746,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0100 | turnover 49643/1983 | stop=on
+behavior-competition,280,2026-12-03 17:26:45.746,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0100 | turnover 94248/9326 | stop=on
+behavior-competition,280,2026-12-03 17:26:45.746,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0100 | turnover 140086/3894 | stop=off
+behavior-competition,280,2026-12-03 17:26:45.747,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.54 / ask 125.58 (half-spread 0.02, inventory -228, sentiment -0.04 shifts centre to 125.11)"
+behavior-competition,281,2026-12-03 17:26:45.748,OverconfidentTrader,BUY,31,0.55,"downside averaging: lossPct=10.66% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.99 (-10%)"
+behavior-competition,281,2026-12-03 17:26:45.748,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0095 | turnover 49643/1994 | stop=on
+behavior-competition,281,2026-12-03 17:26:45.748,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0095 | turnover 94248/9373 | stop=on
+behavior-competition,281,2026-12-03 17:26:45.748,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0095 | turnover 140086/3915 | stop=off
+behavior-competition,281,2026-12-03 17:26:45.748,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.58 / ask 126.62 (half-spread 0.02, inventory -228, sentiment -0.04 shifts centre to 126.14)"
+behavior-competition,282,2026-12-03 17:26:45.750,OverconfidentTrader,BUY,33,0.55,"downside averaging: lossPct=12.38% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.79 (-10%)"
+behavior-competition,282,2026-12-03 17:26:45.750,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 49643/2001 | stop=on
+behavior-competition,282,2026-12-03 17:26:45.750,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0107 | turnover 94248/9419 | stop=on
+behavior-competition,282,2026-12-03 17:26:45.751,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 140086/3930 | stop=off
+behavior-competition,282,2026-12-03 17:26:45.751,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.15 / ask 124.19 (half-spread 0.02, inventory -228, sentiment -0.03 shifts centre to 123.71)"
+behavior-competition,283,2026-12-03 17:26:45.751,OverconfidentTrader,BUY,34,0.55,"downside averaging: lossPct=12.69% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=111.39 (-10%)"
+behavior-competition,283,2026-12-03 17:26:45.751,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0110 | turnover 49643/2011 | stop=on
+behavior-competition,283,2026-12-03 17:26:45.752,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0110 | turnover 94248/9466 | stop=on
+behavior-competition,283,2026-12-03 17:26:45.752,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0110 | turnover 140086/3948 | stop=off
+behavior-competition,283,2026-12-03 17:26:45.752,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 123.71 / ask 123.75 (half-spread 0.02, inventory -228, sentiment -0.03 shifts centre to 123.27)"
+behavior-competition,284,2026-12-03 17:26:45.752,OverconfidentTrader,BUY,32,0.55,"downside averaging: lossPct=11.69% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.67 (-10%)"
+behavior-competition,284,2026-12-03 17:26:45.753,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0102 | turnover 49643/2022 | stop=on
+behavior-competition,284,2026-12-03 17:26:45.753,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0102 | turnover 94248/9513 | stop=on
+behavior-competition,284,2026-12-03 17:26:45.753,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0102 | turnover 140086/3970 | stop=off
+behavior-competition,284,2026-12-03 17:26:45.754,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.12 / ask 125.16 (half-spread 0.02, inventory -228, sentiment -0.03 shifts centre to 124.68)"
+behavior-competition,285,2026-12-03 17:26:45.754,OverconfidentTrader,BUY,33,0.55,"downside averaging: lossPct=12.11% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.14 (-10%)"
+behavior-competition,285,2026-12-03 17:26:45.754,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 49643/2031 | stop=on
+behavior-competition,285,2026-12-03 17:26:45.755,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0105 | turnover 94248/9559 | stop=on
+behavior-competition,285,2026-12-03 17:26:45.755,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 140086/3989 | stop=off
+behavior-competition,285,2026-12-03 17:26:45.755,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.53 / ask 124.57 (half-spread 0.02, inventory -228, sentiment -0.02 shifts centre to 124.09)"
+behavior-competition,286,2026-12-03 17:26:45.755,OverconfidentTrader,BUY,33,0.55,"downside averaging: lossPct=12.06% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=112.19 (-10%)"
+behavior-competition,286,2026-12-03 17:26:45.756,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0105 | turnover 49643/2041 | stop=on
+behavior-competition,286,2026-12-03 17:26:45.756,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0105 | turnover 94248/9606 | stop=on
+behavior-competition,286,2026-12-03 17:26:45.756,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 140086/4008 | stop=off
+behavior-competition,286,2026-12-03 17:26:45.757,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.59 / ask 124.63 (half-spread 0.02, inventory -228, sentiment -0.02 shifts centre to 124.15)"
+behavior-competition,287,2026-12-03 17:26:45.757,OverconfidentTrader,BUY,31,0.55,"downside averaging: lossPct=10.82% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.78 (-10%)"
+behavior-competition,287,2026-12-03 17:26:45.757,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0096 | turnover 49643/2053 | stop=on
+behavior-competition,287,2026-12-03 17:26:45.757,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0096 | turnover 94248/9653 | stop=on
+behavior-competition,287,2026-12-03 17:26:45.758,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140086/4032 | stop=off
+behavior-competition,287,2026-12-03 17:26:45.758,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.35 / ask 126.39 (half-spread 0.02, inventory -228, sentiment -0.02 shifts centre to 125.91)"
+behavior-competition,288,2026-12-03 17:26:45.758,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=9.88% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=114.98 (-10%)"
+behavior-competition,288,2026-12-03 17:26:45.758,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 49643/2065 | stop=on
+behavior-competition,288,2026-12-03 17:26:45.759,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0169 | turnover 94248/9699 | stop=on
+behavior-competition,288,2026-12-03 17:26:45.759,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 140086/4054 | stop=off
+behavior-competition,288,2026-12-03 17:26:45.759,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.68 / ask 127.72 (half-spread 0.02, inventory -228, sentiment -0.02 shifts centre to 127.24)"
+behavior-competition,289,2026-12-03 17:26:45.759,OverconfidentTrader,BUY,31,0.55,"downside averaging: lossPct=11.17% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.34 (-10%)"
+behavior-competition,289,2026-12-03 17:26:45.760,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0098 | turnover 49643/2073 | stop=on
+behavior-competition,289,2026-12-03 17:26:45.760,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0098 | turnover 94248/9746 | stop=on
+behavior-competition,289,2026-12-03 17:26:45.760,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140086/4069 | stop=off
+behavior-competition,289,2026-12-03 17:26:45.760,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.86 / ask 125.90 (half-spread 0.02, inventory -228, sentiment -0.02 shifts centre to 125.43)"
+behavior-competition,290,2026-12-03 17:26:45.760,OverconfidentTrader,BUY,30,0.55,"downside averaging: lossPct=9.86% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.01 (-10%)"
+behavior-competition,290,2026-12-03 17:26:45.761,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0169 | turnover 49643/2084 | stop=on
+behavior-competition,290,2026-12-03 17:26:45.761,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0169 | turnover 94248/9792 | stop=on
+behavior-competition,290,2026-12-03 17:26:45.761,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 140086/4093 | stop=off
+behavior-competition,290,2026-12-03 17:26:45.761,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.71 / ask 127.75 (half-spread 0.02, inventory -228, sentiment -0.01 shifts centre to 127.28)"
+behavior-competition,291,2026-12-03 17:26:45.762,OverconfidentTrader,BUY,32,0.55,"downside averaging: lossPct=11.24% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=113.25 (-10%)"
+behavior-competition,291,2026-12-03 17:26:45.762,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0099 | turnover 49643/2092 | stop=on
+behavior-competition,291,2026-12-03 17:26:45.762,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0099 | turnover 94248/9839 | stop=on
+behavior-competition,291,2026-12-03 17:26:45.763,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140086/4108 | stop=off
+behavior-competition,291,2026-12-03 17:26:45.763,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.76 / ask 125.80 (half-spread 0.02, inventory -228, sentiment -0.01 shifts centre to 125.33)"
+behavior-competition,292,2026-12-03 17:26:45.763,OverconfidentTrader,BUY,29,0.55,"downside averaging: lossPct=9.72% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=115.18 (-10%)"
+behavior-competition,292,2026-12-03 17:26:45.764,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0168 | turnover 49643/2104 | stop=on
+behavior-competition,292,2026-12-03 17:26:45.764,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0168 | turnover 94248/9886 | stop=on
+behavior-competition,292,2026-12-03 17:26:45.764,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0168 | turnover 140086/4132 | stop=off
+behavior-competition,292,2026-12-03 17:26:45.764,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.90 / ask 127.94 (half-spread 0.02, inventory -228, sentiment -0.01 shifts centre to 127.47)"
+behavior-competition,293,2026-12-03 17:26:45.765,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0134 | turnover 245090/12722 | stop=on
+behavior-competition,293,2026-12-03 17:26:45.765,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0131 | turnover 49643/2122 | stop=on
+behavior-competition,293,2026-12-03 17:26:45.765,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0146 | turnover 94248/9932 | stop=on
+behavior-competition,293,2026-12-03 17:26:45.765,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0114 | turnover 140086/4167 | stop=off
+behavior-competition,293,2026-12-03 17:26:45.766,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.92 / ask 134.96 (half-spread 0.02, inventory -228, sentiment +0.45 shifts centre to 134.49)"
+behavior-competition,294,2026-12-03 17:26:45.766,OverconfidentTrader,BUY,23,0.55,"downside averaging: lossPct=5.13% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=121.04 (-10%)"
+behavior-competition,294,2026-12-03 17:26:45.766,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0133 | turnover 49643/2131 | stop=on
+behavior-competition,294,2026-12-03 17:26:45.767,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0133 | turnover 94248/9979 | stop=on
+behavior-competition,294,2026-12-03 17:26:45.767,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0133 | turnover 140086/4186 | stop=off
+behavior-competition,294,2026-12-03 17:26:45.767,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.51 / ask 134.55 (half-spread 0.02, inventory -228, sentiment +0.41 shifts centre to 134.07)"
+behavior-competition,295,2026-12-03 17:26:45.767,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0107 | turnover 248183/12886 | stop=on
+behavior-competition,295,2026-12-03 17:26:45.768,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0107 | turnover 49643/2145 | stop=on
+behavior-competition,295,2026-12-03 17:26:45.768,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0107 | turnover 94248/10026 | stop=on
+behavior-competition,295,2026-12-03 17:26:45.768,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 140086/4212 | stop=off
+behavior-competition,295,2026-12-03 17:26:45.768,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.65 / ask 137.69 (half-spread 0.02, inventory -228, sentiment +0.37 shifts centre to 137.21)"
+behavior-competition,296,2026-12-03 17:26:45.768,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0106 | turnover 248183/12943 | stop=on
+behavior-competition,296,2026-12-03 17:26:45.770,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0106 | turnover 49643/2155 | stop=on
+behavior-competition,296,2026-12-03 17:26:45.770,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0106 | turnover 94248/10072 | stop=on
+behavior-competition,296,2026-12-03 17:26:45.770,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0106 | turnover 140086/4232 | stop=off
+behavior-competition,296,2026-12-03 17:26:45.771,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.69 / ask 137.73 (half-spread 0.02, inventory -228, sentiment +0.33 shifts centre to 137.25)"
+behavior-competition,297,2026-12-03 17:26:45.771,OverconfidentTrader,BUY,4,0.55,"downside averaging: lossPct=5.98% (archetype=OVERCONFIDENT, lotteryPref=0.35) | stop=119.65 (-10%)"
+behavior-competition,297,2026-12-03 17:26:45.771,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0141 | turnover 49643/2162 | stop=on
+behavior-competition,297,2026-12-03 17:26:45.772,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0131 | turnover 94248/10119 | stop=on
+behavior-competition,297,2026-12-03 17:26:45.772,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0154 | turnover 140086/4243 | stop=off
+behavior-competition,297,2026-12-03 17:26:45.772,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 132.76 / ask 132.80 (half-spread 0.02, inventory -208, sentiment -0.15 shifts centre to 132.36)"
+behavior-competition,298,2026-12-03 17:26:45.772,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0129 | turnover 248715/13018 | stop=on
+behavior-competition,298,2026-12-03 17:26:45.773,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0129 | turnover 49643/2173 | stop=on
+behavior-competition,298,2026-12-03 17:26:45.773,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0129 | turnover 94248/10165 | stop=on
+behavior-competition,298,2026-12-03 17:26:45.773,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0129 | turnover 140086/4266 | stop=off
+behavior-competition,298,2026-12-03 17:26:45.773,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.14 / ask 135.18 (half-spread 0.02, inventory -208, sentiment -0.14 shifts centre to 134.75)"
+behavior-competition,299,2026-12-03 17:26:45.774,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0127 | turnover 248715/13086 | stop=on
+behavior-competition,299,2026-12-03 17:26:45.774,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0127 | turnover 49643/2184 | stop=on
+behavior-competition,299,2026-12-03 17:26:45.774,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0127 | turnover 94248/10212 | stop=on
+behavior-competition,299,2026-12-03 17:26:45.774,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0127 | turnover 140086/4286 | stop=off
+behavior-competition,299,2026-12-03 17:26:45.775,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.60 / ask 135.64 (half-spread 0.02, inventory -208, sentiment -0.12 shifts centre to 135.20)"
+behavior-competition,300,2026-12-03 17:26:45.775,OverconfidentTrader,HOLD,0,0.00,quoting | archetype=OVERCONFIDENT | combinedSignal=+0.0125 | turnover 248715/13150 | stop=on
+behavior-competition,300,2026-12-03 17:26:45.776,LossAverseTrader,HOLD,0,0.00,quoting | archetype=LOSS_AVERSE | combinedSignal=+0.0125 | turnover 49643/2194 | stop=on
+behavior-competition,300,2026-12-03 17:26:45.776,GamblerTrader,HOLD,0,0.00,quoting | archetype=GAMBLER | combinedSignal=+0.0125 | turnover 94248/10259 | stop=on
+behavior-competition,300,2026-12-03 17:26:45.776,ContrarianTrader,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0125 | turnover 140086/4306 | stop=off
+behavior-competition,300,2026-12-03 17:26:45.776,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.77 / ask 135.81 (half-spread 0.02, inventory -188, sentiment -0.11 shifts centre to 135.42)"

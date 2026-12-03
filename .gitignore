@@ -27,10 +27,8 @@ build/
 # 若后续确实要用 WebView，运行 scripts/download-javafx.ps1 重新下载即可。
 lib/mac/libjfxwebkit.dylib
 
-# 运行期产出（决策 / 成交日志、市场快照、账户存档）
-# 说明：data/ 当前作为实验示例数据随仓库发布，方便队友直接看到回测结果；
-# 本地每次运行会重写这些文件，如果不想让运行痕迹进提交，可在此处改回忽略 data/。
-# data/
+# 逐次运行的本地归档。已提交的旧版实验样本保存在 data/ 及 data/imports/。
+data/runs/
 
 # 系统文件
 .DS_Store

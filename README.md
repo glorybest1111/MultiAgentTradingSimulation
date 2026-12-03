@@ -7,6 +7,7 @@ Java 课程项目。本项目不仅是股票交易模拟器，而是一个结合
 ## 目录
 
 - [功能特性](#功能特性)
+- [情绪规则、论文依据与实测数据量](README-behavior.md)
 - [快速开始](#快速开始)
 - [项目结构](#项目结构)
 - [三大扩展模块](#三大扩展模块)
@@ -73,7 +74,7 @@ Java 课程项目。本项目不仅是股票交易模拟器，而是一个结合
 ### 依赖说明（通常无需操作）
 
 JavaFX 依赖已内置在项目里：macOS 用 `lib/mac/`，Windows 用 `lib/win/`（JavaFX 25.0.4，jar + 原生库；jar 内含平台专属类，**两个目录不能混用**）。
-只有从源码仓库全新克隆（`lib/` 被 `.gitignore` 忽略）时才需要执行一次：
+本地 JavaFX 文件缺失时，可重新下载依赖。
 
 ```powershell
 # 在项目根目录执行（Windows）
@@ -362,7 +363,7 @@ flowchart TD
 唯一能覆盖成本的是靠提供流动性赚钱的 MarketMaker。
 
 排行榜即时（每 50 期刷新一次）与最终名次均由 `Dashboard` / `PerformanceTracker` 输出；
-每个策略的决策理由可在 `data/exp1-competition_decision_log.csv` 中逐条追溯。
+每个策略的决策理由可在 `data/runs/exp1-competition-*/decisions.csv` 中逐条追溯。
 
 ### 实验 2：加入做市商前后对比（同一随机种子）
 
@@ -423,7 +424,7 @@ JavaFX GUI 通过 `--module-path` 方式启动。
 - **价格过程**：随机游走 + 新闻冲击 + 情绪漂移，按 0.01 最小变动价位取整；**订单流不会反作用于价格**（外生价格过程），这是研究策略相对表现的前提，也已在实验 2 中显式标注
 - **冰山单简化**：切片成交后自动补充，不做队尾重排（真实交易所会重排，作为未来扩展点）
 - **成交归因**：每笔成交都带 `reason`（`aggressor crossed the spread` / `stop-loss triggered` / `slippage: virtual level N`），使执行层同样可解释
-- **日志分实验**：一次 `Main` 运行会产生 3 个 `MarketSimulation`，各自写入 `<experiment>_decision_log.csv` 与 `<experiment>_trade_log.csv`，并在首列标注实验名，避免 tick 重复无法区分来源
+- **历史归档**：每个市场实例在 `data/runs/` 下创建独立目录，逐笔写入 `trades.csv` 与 `decisions.csv`。控制台与管理员界面显示各自的记录数和文件字节数。
 - **确定性**：全部实验使用固定随机种子，且并发层的加锁只做串行化、不改变判定顺序，因此多线程驱动下结果依然稳定
 
 ## 已知限制

@@ -9,7 +9,7 @@
     stdout.encoding / stderr.encoding explicitly (JDK 19+).
 
 .PARAMETER Task
-    build | main | test | smoke | innovation | human | gui          (default: main)
+    build | main | behavior | test | smoke | innovation | human | gui          (default: main)
 
 .PARAMETER Jdk
     JDK home directory (>= 25). Auto-detected when omitted.
@@ -23,7 +23,7 @@
     .\scripts\run.ps1 gui
 #>
 param(
-    [ValidateSet('build', 'main', 'test', 'smoke', 'innovation', 'human', 'gui')]
+    [ValidateSet('build', 'main', 'behavior', 'test', 'smoke', 'innovation', 'human', 'gui')]
     [string]$Task = 'main',
     [string]$Jdk = '',
     [switch]$Log
@@ -134,24 +134,27 @@ function Invoke-JavaTask([string[]]$taskArgs, [string]$cp) {
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
+# Build before a fresh launch or after a source update, including double-click launchers.
+$sources = @(Get-ChildItem -Path src -Recurse -Filter *.java)
+$stamp = Get-Item 'target\classes\.compiled' -ErrorAction SilentlyContinue
+if ($Task -eq 'build' -or !$stamp -or ($sources | Where-Object LastWriteTimeUtc -gt $stamp.LastWriteTimeUtc)) {
+    New-Item -ItemType Directory -Force -Path 'target\classes' | Out-Null
+    $javacArgs = @('--release', '25', '-encoding', 'UTF-8', '-Xlint:all', '-cp', $fxCp, '-d', 'target\classes') + $sources.FullName
+    & $javacExe $javacArgs
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+    New-Item -ItemType File -Path 'target\classes\.compiled' -Force | Out-Null
+    Write-Host "编译完成: $($sources.Count) 个源文件 -> target\classes" -ForegroundColor Green
+}
+if ($Task -eq 'build') { exit 0 }
+
 switch ($Task) {
-    'build' {
-        New-Item -ItemType Directory -Force -Path 'target\classes' | Out-Null
-        $src = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }
-        $javacArgs = @('--release', '25', '-encoding', 'UTF-8', '-Xlint:all', '-cp', $fxCp, '-d', 'target\classes') + $src
-        & $javacExe $javacArgs
-        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-        Write-Host "编译完成: $($src.Count) 个源文件 -> target\classes" -ForegroundColor Green
-    }
     'gui' {
         if (-not $fxCp) { Write-Host '[错误] lib\win 缺少 JavaFX，请先运行 .\scripts\download-javafx.ps1' -ForegroundColor Red; exit 3 }
         if (-not (Test-Path 'lib\win\glass.dll')) {
             Write-Host '[错误] lib\win 缺少 JavaFX 原生库（glass.dll）。请确认压缩包完整解压，或运行 .\scripts\download-javafx.ps1 重新下载。' -ForegroundColor Red; exit 5
         }
-        if (-not (Test-Path 'target\classes\com\trading\Main.class')) {
-            Write-Host '[错误] 尚未编译，请先运行 .\scripts\run.ps1 build' -ForegroundColor Red; exit 4
-        }
-        $all = $javaFlags + @('--module-path', $fxCp, '--add-modules', 'javafx.controls',
+        $fxNative = Join-Path $root 'lib\win'
+        $all = $javaFlags + @("-Djava.library.path=$fxNative", '--module-path', $fxCp, '--add-modules', 'javafx.controls',
             '--enable-native-access=javafx.graphics', '-cp', 'target\classes',
             'com.trading.ui.TradingPlatformApplication')
         Write-Host "[启动] $javaExe" -ForegroundColor DarkGray
@@ -160,6 +163,7 @@ switch ($Task) {
         if ($LASTEXITCODE -ne 0) { Write-Host "[错误] GUI 进程退出码 $LASTEXITCODE（Java 异常信息见上方）" -ForegroundColor Red; exit $LASTEXITCODE }
     }
     'main' { Invoke-JavaTask @('com.trading.Main') "target\classes;$fxCp" }
+    'behavior' { Invoke-JavaTask @('com.trading.Main', '--behavior') "target\classes;$fxCp" }
     'human' { Invoke-JavaTask @('com.trading.Main', '--human') "target\classes;$fxCp" }
     'test' { Invoke-JavaTask @('com.trading.test.CoreEngineTest') "target\classes;$fxCp" }
     'smoke' { Invoke-JavaTask @('com.trading.test.SimulationSmokeTest') "target\classes;$fxCp" }

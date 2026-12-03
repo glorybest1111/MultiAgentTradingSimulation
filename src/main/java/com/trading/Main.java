@@ -38,6 +38,9 @@ public class Main {
                 java.nio.charset.StandardCharsets.UTF_8));
         String mode = args.length > 0 ? args[0] : "";
         switch (mode) {
+            case "--behavior":
+                com.trading.behavior.BehaviorExperimentMain.main(new String[0]);
+                return;
             case "--human":
                 runHumanDemo();
                 return;
@@ -285,7 +288,7 @@ public class Main {
 
     private static void printExplainableSamples(MarketSimulation.Result result) {
         System.out.println("======================================================================");
-        System.out.println("【可解释 AI】每个 AI 的决策理由样本 (完整记录见 data/exp1-competition_decision_log.csv)");
+        System.out.println("【可解释 AI】每个 AI 的决策理由样本（完整记录见本次竞赛归档的 decisions.csv）");
         System.out.println("======================================================================");
         for (Map.Entry<String, List<Decision>> entry : result.decisionsByAgent.entrySet()) {
             System.out.println("-- " + entry.getKey() + " --");
@@ -315,7 +318,7 @@ public class Main {
             }
         }
         System.out.println();
-        System.out.println("最近成交记录 (完整记录见 data/exp1-competition_trade_log.csv):");
+        System.out.println("最近成交记录（完整记录见本次竞赛归档的 trades.csv）");
         for (Trade t : result.lastTrades) {
             System.out.println("   " + t);
         }
@@ -389,11 +392,8 @@ public class Main {
 
     private static void printReportGuide() {
         System.out.println("======================================================================");
-        System.out.println("运行产出 (按实验分文件):");
-        System.out.println("  data/exp1-competition_decision_log.csv - 竞赛决策日志");
-        System.out.println("  data/exp1-competition_trade_log.csv    - 竞赛成交日志");
-        System.out.println("  data/exp2-without-mm_*.csv             - 无做市商对照组");
-        System.out.println("  data/exp2-with-mm_*.csv                - 有做市商实验组");
+        System.out.println("每次运行的逐笔成交和决策保存在上方打印的 data/runs/ 子目录。");
+        System.out.println("查看历史累计笔数与字节数：python scripts/history_stats.py data");
         System.out.println("======================================================================");
     }
 }

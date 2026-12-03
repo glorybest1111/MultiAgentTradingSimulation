@@ -1,6 +1,7 @@
 package com.trading.agent;
 
 import com.trading.model.Decision;
+import com.trading.model.Trade;
 
 /**
  * 交易者统一接口：人类交易者、AI 策略、做市商都实现该接口。
@@ -15,6 +16,10 @@ public interface TraderAgent {
      * 通过 api 下单/撤单，返回本次决策记录（用于 AI 可解释日志）。
      */
     Decision onTick(MarketSnapshot snapshot, TradingApi api);
+
+    /** 每笔归属本交易者的实际成交，包括挂单被动成交和部分成交。 */
+    default void onFill(Trade trade) {
+    }
 
     /**
      * 市场整体重置（v2.2 退出登录「不保留」）时调用：清除策略内部状态

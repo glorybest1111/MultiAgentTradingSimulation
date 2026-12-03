@@ -1,0 +1,10 @@
+experiment,tick,time,symbol,price,quantity,buyer,seller,reason
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.938,AAPL,148.46,33,overconfident#3,overconfident#1,"stop-loss triggered, converted to market order"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.938,AAPL,148.45,31,overconfident#1,overconfident#1,"stop-loss triggered, converted to market order"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.938,AAPL,148.45,2,overconfident#1,overconfident#2,"stop-loss triggered, converted to market order"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.938,AAPL,148.45,33,overconfident#2,overconfident#2,"stop-loss triggered, converted to market order"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.938,AAPL,148.45,29,overconfident#4,overconfident#2,"stop-loss triggered, converted to market order"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.938,AAPL,148.45,4,overconfident#4,overconfident#3,"stop-loss triggered, converted to market order"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.939,AAPL,148.35,10,LIQUIDITY_POOL,overconfident#3,"slippage: order book depth exhausted, virtual level 1"
+behavior-mm-overconfident-off,189,2026-12-03 17:26:45.939,AAPL,148.25,10,LIQUIDITY_POOL,overconfident#3,"slippage: order book depth exhausted, virtual level 2"
+behavior-mm-overconfident-off,196,2026-12-03 17:26:45.950,AAPL,146.77,9,overconfident#4,overconfident#3,aggressor crossed the spread

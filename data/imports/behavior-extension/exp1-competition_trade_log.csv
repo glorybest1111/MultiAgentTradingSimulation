@@ -1,0 +1,681 @@
+experiment,tick,time,symbol,price,quantity,buyer,seller,reason
+exp1-competition,10,2026-12-03 17:27:45.314,AAPL,151.87,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,10,2026-12-03 17:27:45.314,AAPL,151.87,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,11,2026-12-03 17:27:45.317,AAPL,154.17,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,11,2026-12-03 17:27:45.318,AAPL,154.17,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,12,2026-12-03 17:27:45.321,AAPL,153.43,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,12,2026-12-03 17:27:45.321,AAPL,153.43,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,13,2026-12-03 17:27:45.324,AAPL,155.15,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,13,2026-12-03 17:27:45.325,AAPL,155.15,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,14,2026-12-03 17:27:45.326,AAPL,158.01,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,15,2026-12-03 17:27:45.328,AAPL,157.77,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,14,2026-12-03 17:27:45.328,AAPL,158.01,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,15,2026-12-03 17:27:45.329,AAPL,157.77,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,15,2026-12-03 17:27:45.330,AAPL,157.77,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,15,2026-12-03 17:27:45.330,AAPL,157.87,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,15,2026-12-03 17:27:45.331,AAPL,157.77,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,16,2026-12-03 17:27:45.332,AAPL,159.55,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,15,2026-12-03 17:27:45.331,AAPL,157.87,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,16,2026-12-03 17:27:45.333,AAPL,159.55,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,16,2026-12-03 17:27:45.334,AAPL,159.55,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,16,2026-12-03 17:27:45.334,AAPL,159.65,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,16,2026-12-03 17:27:45.336,AAPL,159.55,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,17,2026-12-03 17:27:45.336,AAPL,160.34,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,16,2026-12-03 17:27:45.336,AAPL,159.65,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,17,2026-12-03 17:27:45.337,AAPL,160.34,3,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,17,2026-12-03 17:27:45.337,AAPL,160.44,2,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,17,2026-12-03 17:27:45.338,AAPL,160.34,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,17,2026-12-03 17:27:45.340,AAPL,160.34,3,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,18,2026-12-03 17:27:45.340,AAPL,156.73,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,17,2026-12-03 17:27:45.340,AAPL,160.44,2,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,18,2026-12-03 17:27:45.342,AAPL,156.73,3,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,18,2026-12-03 17:27:45.342,AAPL,156.83,2,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,18,2026-12-03 17:27:45.343,AAPL,156.73,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,18,2026-12-03 17:27:45.344,AAPL,156.73,3,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,19,2026-12-03 17:27:45.344,AAPL,154.44,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,18,2026-12-03 17:27:45.344,AAPL,156.83,2,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,19,2026-12-03 17:27:45.347,AAPL,154.44,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,21,2026-12-03 17:27:45.350,AAPL,154.40,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,21,2026-12-03 17:27:45.352,AAPL,154.40,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.353,AAPL,153.45,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.355,AAPL,153.41,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.356,AAPL,153.45,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.356,AAPL,153.45,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.356,AAPL,153.55,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,32,2026-12-03 17:27:45.357,AAPL,153.41,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.358,AAPL,153.45,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,33,2026-12-03 17:27:45.358,AAPL,154.94,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,32,2026-12-03 17:27:45.358,AAPL,153.55,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,33,2026-12-03 17:27:45.360,AAPL,154.94,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,33,2026-12-03 17:27:45.361,AAPL,154.94,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,33,2026-12-03 17:27:45.361,AAPL,155.04,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,33,2026-12-03 17:27:45.362,AAPL,154.94,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,34,2026-12-03 17:27:45.363,AAPL,154.63,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,33,2026-12-03 17:27:45.362,AAPL,155.04,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,34,2026-12-03 17:27:45.364,AAPL,154.63,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,34,2026-12-03 17:27:45.364,AAPL,154.59,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,34,2026-12-03 17:27:45.365,AAPL,154.63,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,34,2026-12-03 17:27:45.366,AAPL,154.59,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,34,2026-12-03 17:27:45.365,AAPL,154.73,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,34,2026-12-03 17:27:45.367,AAPL,154.63,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,34,2026-12-03 17:27:45.367,AAPL,154.73,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,35,2026-12-03 17:27:45.368,AAPL,157.97,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,35,2026-12-03 17:27:45.369,AAPL,157.97,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,35,2026-12-03 17:27:45.370,AAPL,157.97,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,35,2026-12-03 17:27:45.370,AAPL,158.07,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,35,2026-12-03 17:27:45.371,AAPL,157.97,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,35,2026-12-03 17:27:45.371,AAPL,158.07,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,36,2026-12-03 17:27:45.371,AAPL,156.07,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,36,2026-12-03 17:27:45.373,AAPL,156.07,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,36,2026-12-03 17:27:45.373,AAPL,156.07,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,36,2026-12-03 17:27:45.373,AAPL,156.17,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,36,2026-12-03 17:27:45.375,AAPL,156.07,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,37,2026-12-03 17:27:45.375,AAPL,158.54,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,36,2026-12-03 17:27:45.375,AAPL,156.17,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,37,2026-12-03 17:27:45.377,AAPL,158.54,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,37,2026-12-03 17:27:45.377,AAPL,158.54,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,37,2026-12-03 17:27:45.377,AAPL,158.64,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,37,2026-12-03 17:27:45.379,AAPL,158.54,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,38,2026-12-03 17:27:45.379,AAPL,158.65,20,MarketMaker,MomentumTrader,"stop-loss triggered, converted to market order"
+exp1-competition,37,2026-12-03 17:27:45.379,AAPL,158.64,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,38,2026-12-03 17:27:45.379,AAPL,158.55,2,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,38,2026-12-03 17:27:45.379,AAPL,158.45,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,38,2026-12-03 17:27:45.380,AAPL,158.69,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,38,2026-12-03 17:27:45.381,AAPL,158.65,20,MarketMaker,MomentumTrader,"stop-loss triggered, converted to market order"
+exp1-competition,38,2026-12-03 17:27:45.381,AAPL,158.69,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,38,2026-12-03 17:27:45.381,AAPL,158.55,2,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,38,2026-12-03 17:27:45.381,AAPL,158.45,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,38,2026-12-03 17:27:45.382,AAPL,158.69,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,38,2026-12-03 17:27:45.384,AAPL,158.69,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,39,2026-12-03 17:27:45.384,AAPL,151.73,13,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,39,2026-12-03 17:27:45.386,AAPL,151.73,13,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,40,2026-12-03 17:27:45.387,AAPL,150.78,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,40,2026-12-03 17:27:45.388,AAPL,150.78,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,41,2026-12-03 17:27:45.389,AAPL,152.05,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,41,2026-12-03 17:27:45.391,AAPL,152.05,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,41,2026-12-03 17:27:45.391,AAPL,152.05,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,42,2026-12-03 17:27:45.392,AAPL,151.63,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,41,2026-12-03 17:27:45.392,AAPL,152.05,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,42,2026-12-03 17:27:45.394,AAPL,151.63,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,42,2026-12-03 17:27:45.394,AAPL,151.63,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,43,2026-12-03 17:27:45.395,AAPL,152.96,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,42,2026-12-03 17:27:45.396,AAPL,151.63,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,43,2026-12-03 17:27:45.397,AAPL,152.96,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,43,2026-12-03 17:27:45.398,AAPL,152.96,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,44,2026-12-03 17:27:45.399,AAPL,153.43,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,43,2026-12-03 17:27:45.399,AAPL,152.96,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,44,2026-12-03 17:27:45.400,AAPL,153.43,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,44,2026-12-03 17:27:45.401,AAPL,153.43,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,45,2026-12-03 17:27:45.402,AAPL,153.14,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,44,2026-12-03 17:27:45.403,AAPL,153.43,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,45,2026-12-03 17:27:45.404,AAPL,153.14,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,45,2026-12-03 17:27:45.404,AAPL,153.14,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,46,2026-12-03 17:27:45.405,AAPL,153.04,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,45,2026-12-03 17:27:45.406,AAPL,153.14,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,46,2026-12-03 17:27:45.407,AAPL,153.04,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,46,2026-12-03 17:27:45.407,AAPL,153.04,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,47,2026-12-03 17:27:45.408,AAPL,153.31,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,46,2026-12-03 17:27:45.409,AAPL,153.04,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,47,2026-12-03 17:27:45.411,AAPL,153.31,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,47,2026-12-03 17:27:45.411,AAPL,153.21,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,47,2026-12-03 17:27:45.412,AAPL,153.31,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,48,2026-12-03 17:27:45.413,AAPL,150.50,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,47,2026-12-03 17:27:45.414,AAPL,153.31,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,47,2026-12-03 17:27:45.414,AAPL,153.21,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,48,2026-12-03 17:27:45.416,AAPL,150.50,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,48,2026-12-03 17:27:45.416,AAPL,150.50,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,49,2026-12-03 17:27:45.418,AAPL,151.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,48,2026-12-03 17:27:45.418,AAPL,150.50,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,49,2026-12-03 17:27:45.420,AAPL,151.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,60,2026-12-03 17:27:45.429,AAPL,150.99,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,60,2026-12-03 17:27:45.431,AAPL,150.99,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,60,2026-12-03 17:27:45.431,AAPL,151.09,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,60,2026-12-03 17:27:45.431,AAPL,150.99,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,61,2026-12-03 17:27:45.433,AAPL,149.35,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,60,2026-12-03 17:27:45.434,AAPL,150.99,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,60,2026-12-03 17:27:45.434,AAPL,151.09,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,61,2026-12-03 17:27:45.435,AAPL,149.31,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,61,2026-12-03 17:27:45.436,AAPL,149.35,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,61,2026-12-03 17:27:45.436,AAPL,149.35,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,61,2026-12-03 17:27:45.436,AAPL,149.45,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,61,2026-12-03 17:27:45.437,AAPL,149.31,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,62,2026-12-03 17:27:45.438,AAPL,150.36,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,61,2026-12-03 17:27:45.438,AAPL,149.35,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,61,2026-12-03 17:27:45.438,AAPL,149.45,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,62,2026-12-03 17:27:45.440,AAPL,150.36,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,62,2026-12-03 17:27:45.440,AAPL,150.46,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,62,2026-12-03 17:27:45.440,AAPL,150.36,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,63,2026-12-03 17:27:45.442,AAPL,151.70,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,62,2026-12-03 17:27:45.442,AAPL,150.36,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,62,2026-12-03 17:27:45.442,AAPL,150.46,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,63,2026-12-03 17:27:45.443,AAPL,151.70,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,63,2026-12-03 17:27:45.443,AAPL,151.80,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,63,2026-12-03 17:27:45.443,AAPL,151.70,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,64,2026-12-03 17:27:45.445,AAPL,155.09,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,63,2026-12-03 17:27:45.445,AAPL,151.70,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,63,2026-12-03 17:27:45.445,AAPL,151.80,2,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,64,2026-12-03 17:27:45.447,AAPL,155.09,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,64,2026-12-03 17:27:45.447,AAPL,155.09,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,64,2026-12-03 17:27:45.447,AAPL,155.19,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,64,2026-12-03 17:27:45.448,AAPL,155.09,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,65,2026-12-03 17:27:45.448,AAPL,156.42,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,64,2026-12-03 17:27:45.448,AAPL,155.19,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,65,2026-12-03 17:27:45.451,AAPL,156.42,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,65,2026-12-03 17:27:45.451,AAPL,156.42,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,65,2026-12-03 17:27:45.451,AAPL,156.52,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,65,2026-12-03 17:27:45.453,AAPL,156.42,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,66,2026-12-03 17:27:45.453,AAPL,157.32,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,65,2026-12-03 17:27:45.453,AAPL,156.52,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,66,2026-12-03 17:27:45.454,AAPL,157.32,2,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,66,2026-12-03 17:27:45.455,AAPL,157.32,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,66,2026-12-03 17:27:45.454,AAPL,157.42,3,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,66,2026-12-03 17:27:45.456,AAPL,157.32,2,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,66,2026-12-03 17:27:45.456,AAPL,157.42,3,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,67,2026-12-03 17:27:45.456,AAPL,154.29,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,67,2026-12-03 17:27:45.457,AAPL,154.29,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,68,2026-12-03 17:27:45.459,AAPL,155.70,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,68,2026-12-03 17:27:45.461,AAPL,155.70,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,69,2026-12-03 17:27:45.462,AAPL,155.45,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,69,2026-12-03 17:27:45.463,AAPL,155.45,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,70,2026-12-03 17:27:45.464,AAPL,155.32,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,70,2026-12-03 17:27:45.465,AAPL,155.32,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,71,2026-12-03 17:27:45.467,AAPL,154.41,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,71,2026-12-03 17:27:45.468,AAPL,154.41,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.470,AAPL,153.44,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.471,AAPL,153.40,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.471,AAPL,153.44,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.472,AAPL,153.44,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.472,AAPL,153.54,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,72,2026-12-03 17:27:45.472,AAPL,153.40,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.473,AAPL,153.44,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,73,2026-12-03 17:27:45.474,AAPL,157.55,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,72,2026-12-03 17:27:45.473,AAPL,153.54,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,73,2026-12-03 17:27:45.475,AAPL,157.55,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,73,2026-12-03 17:27:45.475,AAPL,157.55,4,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,73,2026-12-03 17:27:45.475,AAPL,157.65,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,73,2026-12-03 17:27:45.477,AAPL,157.55,4,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,74,2026-12-03 17:27:45.477,AAPL,158.28,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,73,2026-12-03 17:27:45.477,AAPL,157.65,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,74,2026-12-03 17:27:45.478,AAPL,158.28,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,74,2026-12-03 17:27:45.479,AAPL,158.28,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,74,2026-12-03 17:27:45.479,AAPL,158.38,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,74,2026-12-03 17:27:45.480,AAPL,158.28,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,74,2026-12-03 17:27:45.480,AAPL,158.38,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,75,2026-12-03 17:27:45.482,AAPL,159.66,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,76,2026-12-03 17:27:45.483,AAPL,156.00,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,75,2026-12-03 17:27:45.483,AAPL,159.66,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,76,2026-12-03 17:27:45.485,AAPL,156.00,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,77,2026-12-03 17:27:45.486,AAPL,156.18,15,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,77,2026-12-03 17:27:45.487,AAPL,156.18,15,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,78,2026-12-03 17:27:45.490,AAPL,156.47,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,78,2026-12-03 17:27:45.491,AAPL,156.47,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,79,2026-12-03 17:27:45.491,AAPL,154.88,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,79,2026-12-03 17:27:45.492,AAPL,154.88,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,79,2026-12-03 17:27:45.492,AAPL,154.88,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,79,2026-12-03 17:27:45.494,AAPL,154.88,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,80,2026-12-03 17:27:45.494,AAPL,155.73,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,80,2026-12-03 17:27:45.496,AAPL,155.73,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,80,2026-12-03 17:27:45.496,AAPL,155.73,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,80,2026-12-03 17:27:45.496,AAPL,155.83,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,80,2026-12-03 17:27:45.497,AAPL,155.73,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,80,2026-12-03 17:27:45.497,AAPL,155.83,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,81,2026-12-03 17:27:45.498,AAPL,158.28,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,81,2026-12-03 17:27:45.498,AAPL,158.28,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,81,2026-12-03 17:27:45.500,AAPL,158.28,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,81,2026-12-03 17:27:45.500,AAPL,158.38,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,81,2026-12-03 17:27:45.501,AAPL,158.28,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,81,2026-12-03 17:27:45.501,AAPL,158.38,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,82,2026-12-03 17:27:45.501,AAPL,159.70,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,82,2026-12-03 17:27:45.502,AAPL,159.70,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,82,2026-12-03 17:27:45.503,AAPL,159.70,4,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,82,2026-12-03 17:27:45.503,AAPL,159.80,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,82,2026-12-03 17:27:45.504,AAPL,159.70,4,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,82,2026-12-03 17:27:45.504,AAPL,159.80,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,83,2026-12-03 17:27:45.505,AAPL,159.29,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,83,2026-12-03 17:27:45.506,AAPL,159.29,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,83,2026-12-03 17:27:45.506,AAPL,159.29,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,83,2026-12-03 17:27:45.506,AAPL,159.39,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,83,2026-12-03 17:27:45.507,AAPL,159.29,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,83,2026-12-03 17:27:45.507,AAPL,159.39,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,84,2026-12-03 17:27:45.508,AAPL,162.15,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,84,2026-12-03 17:27:45.509,AAPL,162.15,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,84,2026-12-03 17:27:45.509,AAPL,162.15,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,84,2026-12-03 17:27:45.509,AAPL,162.25,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,84,2026-12-03 17:27:45.510,AAPL,162.15,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,84,2026-12-03 17:27:45.510,AAPL,162.25,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,85,2026-12-03 17:27:45.511,AAPL,164.38,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,85,2026-12-03 17:27:45.512,AAPL,164.38,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,85,2026-12-03 17:27:45.512,AAPL,164.38,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,85,2026-12-03 17:27:45.512,AAPL,164.48,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,85,2026-12-03 17:27:45.513,AAPL,164.38,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,85,2026-12-03 17:27:45.513,AAPL,164.48,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,87,2026-12-03 17:27:45.516,AAPL,161.70,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,87,2026-12-03 17:27:45.516,AAPL,161.80,5,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,87,2026-12-03 17:27:45.517,AAPL,161.70,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,87,2026-12-03 17:27:45.517,AAPL,161.80,5,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,87,2026-12-03 17:27:45.518,AAPL,161.40,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,87,2026-12-03 17:27:45.519,AAPL,161.40,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,88,2026-12-03 17:27:45.519,AAPL,162.53,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,88,2026-12-03 17:27:45.520,AAPL,162.53,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,88,2026-12-03 17:27:45.521,AAPL,162.49,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,89,2026-12-03 17:27:45.522,AAPL,164.08,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,88,2026-12-03 17:27:45.522,AAPL,162.49,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,89,2026-12-03 17:27:45.524,AAPL,164.08,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,89,2026-12-03 17:27:45.524,AAPL,164.04,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,90,2026-12-03 17:27:45.525,AAPL,164.02,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,89,2026-12-03 17:27:45.525,AAPL,164.04,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,90,2026-12-03 17:27:45.526,AAPL,164.02,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,91,2026-12-03 17:27:45.527,AAPL,164.84,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,91,2026-12-03 17:27:45.528,AAPL,164.84,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,92,2026-12-03 17:27:45.529,AAPL,164.28,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,92,2026-12-03 17:27:45.531,AAPL,164.24,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,92,2026-12-03 17:27:45.531,AAPL,164.28,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,92,2026-12-03 17:27:45.532,AAPL,164.24,5,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,93,2026-12-03 17:27:45.533,AAPL,164.20,17,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,93,2026-12-03 17:27:45.534,AAPL,164.20,17,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,94,2026-12-03 17:27:45.535,AAPL,161.63,17,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,95,2026-12-03 17:27:45.536,AAPL,161.12,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,94,2026-12-03 17:27:45.537,AAPL,161.63,17,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,95,2026-12-03 17:27:45.539,AAPL,161.12,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,95,2026-12-03 17:27:45.539,AAPL,161.12,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,96,2026-12-03 17:27:45.540,AAPL,163.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,95,2026-12-03 17:27:45.541,AAPL,161.12,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,96,2026-12-03 17:27:45.542,AAPL,163.28,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,96,2026-12-03 17:27:45.542,AAPL,163.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,96,2026-12-03 17:27:45.543,AAPL,163.28,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,99,2026-12-03 17:27:45.547,AAPL,161.03,5,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,99,2026-12-03 17:27:45.548,AAPL,160.83,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,99,2026-12-03 17:27:45.548,AAPL,160.73,7,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,99,2026-12-03 17:27:45.550,AAPL,161.03,5,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,99,2026-12-03 17:27:45.551,AAPL,160.83,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,99,2026-12-03 17:27:45.551,AAPL,160.73,7,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,125,2026-12-03 17:27:45.585,AAPL,163.95,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,125,2026-12-03 17:27:45.586,AAPL,163.95,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,125,2026-12-03 17:27:45.586,AAPL,164.25,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,126,2026-12-03 17:27:45.588,AAPL,162.75,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,125,2026-12-03 17:27:45.588,AAPL,164.25,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,126,2026-12-03 17:27:45.590,AAPL,162.75,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,127,2026-12-03 17:27:45.591,AAPL,163.90,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.591,AAPL,163.94,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.592,AAPL,164.04,6,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,127,2026-12-03 17:27:45.592,AAPL,163.90,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.593,AAPL,163.94,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.593,AAPL,163.90,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.593,AAPL,164.04,6,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,127,2026-12-03 17:27:45.593,AAPL,163.80,4,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,127,2026-12-03 17:27:45.593,AAPL,163.70,2,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,127,2026-12-03 17:27:45.594,AAPL,163.90,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.594,AAPL,163.80,4,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,128,2026-12-03 17:27:45.595,AAPL,159.81,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,127,2026-12-03 17:27:45.594,AAPL,163.70,2,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,128,2026-12-03 17:27:45.595,AAPL,159.85,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,128,2026-12-03 17:27:45.595,AAPL,159.95,7,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,128,2026-12-03 17:27:45.596,AAPL,159.81,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,128,2026-12-03 17:27:45.597,AAPL,159.85,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,128,2026-12-03 17:27:45.597,AAPL,159.81,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,128,2026-12-03 17:27:45.597,AAPL,159.95,7,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,128,2026-12-03 17:27:45.597,AAPL,159.71,3,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,128,2026-12-03 17:27:45.597,AAPL,159.61,3,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,128,2026-12-03 17:27:45.599,AAPL,159.81,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,129,2026-12-03 17:27:45.599,AAPL,159.10,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,128,2026-12-03 17:27:45.599,AAPL,159.71,3,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,128,2026-12-03 17:27:45.599,AAPL,159.61,3,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,129,2026-12-03 17:27:45.600,AAPL,159.14,7,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,129,2026-12-03 17:27:45.600,AAPL,159.10,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,129,2026-12-03 17:27:45.601,AAPL,159.10,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,129,2026-12-03 17:27:45.601,AAPL,159.14,7,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,129,2026-12-03 17:27:45.601,AAPL,159.00,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,129,2026-12-03 17:27:45.603,AAPL,159.10,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,130,2026-12-03 17:27:45.603,AAPL,159.11,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,129,2026-12-03 17:27:45.603,AAPL,159.00,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,130,2026-12-03 17:27:45.604,AAPL,159.11,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,130,2026-12-03 17:27:45.604,AAPL,159.11,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,130,2026-12-03 17:27:45.604,AAPL,159.01,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,131,2026-12-03 17:27:45.606,AAPL,158.62,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,130,2026-12-03 17:27:45.606,AAPL,159.11,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,130,2026-12-03 17:27:45.606,AAPL,159.01,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,131,2026-12-03 17:27:45.608,AAPL,158.62,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,132,2026-12-03 17:27:45.609,AAPL,160.34,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,132,2026-12-03 17:27:45.610,AAPL,160.34,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,133,2026-12-03 17:27:45.611,AAPL,162.22,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,133,2026-12-03 17:27:45.612,AAPL,162.22,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,133,2026-12-03 17:27:45.612,AAPL,162.26,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,134,2026-12-03 17:27:45.614,AAPL,160.38,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,133,2026-12-03 17:27:45.614,AAPL,162.26,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,134,2026-12-03 17:27:45.615,AAPL,160.38,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,134,2026-12-03 17:27:45.615,AAPL,160.38,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,135,2026-12-03 17:27:45.616,AAPL,160.09,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,134,2026-12-03 17:27:45.617,AAPL,160.38,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,135,2026-12-03 17:27:45.618,AAPL,160.09,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,149,2026-12-03 17:27:45.644,AAPL,163.41,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,149,2026-12-03 17:27:45.645,AAPL,163.71,5,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,149,2026-12-03 17:27:45.646,AAPL,163.41,10,LIQUIDITY_POOL,MomentumTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,149,2026-12-03 17:27:45.646,AAPL,163.31,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,149,2026-12-03 17:27:45.647,AAPL,163.71,5,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,149,2026-12-03 17:27:45.648,AAPL,163.31,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,160,2026-12-03 17:27:45.653,AAPL,164.39,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,160,2026-12-03 17:27:45.654,AAPL,164.43,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,160,2026-12-03 17:27:45.653,AAPL,164.39,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,160,2026-12-03 17:27:45.655,AAPL,164.43,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,161,2026-12-03 17:27:45.655,AAPL,160.79,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,161,2026-12-03 17:27:45.656,AAPL,160.79,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,161,2026-12-03 17:27:45.656,AAPL,160.83,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,161,2026-12-03 17:27:45.657,AAPL,160.79,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,161,2026-12-03 17:27:45.657,AAPL,160.83,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,161,2026-12-03 17:27:45.658,AAPL,160.79,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,162,2026-12-03 17:27:45.658,AAPL,159.21,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,162,2026-12-03 17:27:45.659,AAPL,159.21,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,162,2026-12-03 17:27:45.660,AAPL,159.25,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,162,2026-12-03 17:27:45.661,AAPL,159.21,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,162,2026-12-03 17:27:45.661,AAPL,159.25,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,162,2026-12-03 17:27:45.661,AAPL,159.21,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,163,2026-12-03 17:27:45.662,AAPL,157.03,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,163,2026-12-03 17:27:45.663,AAPL,157.03,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,163,2026-12-03 17:27:45.663,AAPL,157.07,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,163,2026-12-03 17:27:45.663,AAPL,157.03,6,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,163,2026-12-03 17:27:45.663,AAPL,157.07,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,163,2026-12-03 17:27:45.664,AAPL,157.03,6,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,164,2026-12-03 17:27:45.664,AAPL,154.96,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,164,2026-12-03 17:27:45.665,AAPL,154.96,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,165,2026-12-03 17:27:45.667,AAPL,157.18,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,165,2026-12-03 17:27:45.668,AAPL,157.18,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,166,2026-12-03 17:27:45.670,AAPL,158.16,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,166,2026-12-03 17:27:45.671,AAPL,158.16,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,167,2026-12-03 17:27:45.673,AAPL,157.85,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,167,2026-12-03 17:27:45.674,AAPL,157.85,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,168,2026-12-03 17:27:45.675,AAPL,159.84,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,168,2026-12-03 17:27:45.677,AAPL,159.84,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,169,2026-12-03 17:27:45.678,AAPL,161.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,169,2026-12-03 17:27:45.679,AAPL,161.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,170,2026-12-03 17:27:45.680,AAPL,158.68,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,170,2026-12-03 17:27:45.682,AAPL,158.68,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,171,2026-12-03 17:27:45.682,AAPL,157.80,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,171,2026-12-03 17:27:45.684,AAPL,157.80,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,172,2026-12-03 17:27:45.684,AAPL,158.87,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,172,2026-12-03 17:27:45.686,AAPL,158.87,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,173,2026-12-03 17:27:45.687,AAPL,156.25,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,173,2026-12-03 17:27:45.688,AAPL,156.25,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,174,2026-12-03 17:27:45.689,AAPL,156.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,174,2026-12-03 17:27:45.690,AAPL,156.28,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,174,2026-12-03 17:27:45.690,AAPL,156.32,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,175,2026-12-03 17:27:45.692,AAPL,158.15,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,174,2026-12-03 17:27:45.692,AAPL,156.32,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,175,2026-12-03 17:27:45.693,AAPL,158.15,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,175,2026-12-03 17:27:45.693,AAPL,158.19,5,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,176,2026-12-03 17:27:45.694,AAPL,157.65,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,175,2026-12-03 17:27:45.694,AAPL,158.19,5,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,176,2026-12-03 17:27:45.696,AAPL,157.65,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,176,2026-12-03 17:27:45.696,AAPL,157.69,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,176,2026-12-03 17:27:45.697,AAPL,157.69,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,187,2026-12-03 17:27:45.697,AAPL,158.35,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,187,2026-12-03 17:27:45.699,AAPL,158.35,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,187,2026-12-03 17:27:45.700,AAPL,158.35,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,187,2026-12-03 17:27:45.700,AAPL,158.25,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,187,2026-12-03 17:27:45.701,AAPL,158.35,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,187,2026-12-03 17:27:45.701,AAPL,158.25,5,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,188,2026-12-03 17:27:45.701,AAPL,141.78,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,188,2026-12-03 17:27:45.702,AAPL,141.78,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,188,2026-12-03 17:27:45.703,AAPL,141.78,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,188,2026-12-03 17:27:45.703,AAPL,141.68,2,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,188,2026-12-03 17:27:45.703,AAPL,141.78,10,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,188,2026-12-03 17:27:45.703,AAPL,141.68,2,LIQUIDITY_POOL,DebateTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,189,2026-12-03 17:27:45.704,AAPL,140.54,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,189,2026-12-03 17:27:45.705,AAPL,140.54,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,190,2026-12-03 17:27:45.706,AAPL,139.54,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,190,2026-12-03 17:27:45.707,AAPL,139.58,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,190,2026-12-03 17:27:45.707,AAPL,139.54,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,190,2026-12-03 17:27:45.708,AAPL,139.58,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,191,2026-12-03 17:27:45.708,AAPL,136.87,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,191,2026-12-03 17:27:45.709,AAPL,136.91,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,191,2026-12-03 17:27:45.710,AAPL,136.87,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,191,2026-12-03 17:27:45.710,AAPL,136.91,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,192,2026-12-03 17:27:45.710,AAPL,136.72,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,192,2026-12-03 17:27:45.711,AAPL,136.72,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,192,2026-12-03 17:27:45.711,AAPL,136.72,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,192,2026-12-03 17:27:45.712,AAPL,136.72,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,193,2026-12-03 17:27:45.713,AAPL,138.49,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,193,2026-12-03 17:27:45.714,AAPL,138.49,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,194,2026-12-03 17:27:45.715,AAPL,136.89,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,194,2026-12-03 17:27:45.717,AAPL,136.89,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,195,2026-12-03 17:27:45.718,AAPL,139.35,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,195,2026-12-03 17:27:45.718,AAPL,139.35,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,195,2026-12-03 17:27:45.718,AAPL,139.35,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,195,2026-12-03 17:27:45.720,AAPL,139.39,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,195,2026-12-03 17:27:45.721,AAPL,139.35,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,196,2026-12-03 17:27:45.721,AAPL,143.03,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,195,2026-12-03 17:27:45.721,AAPL,139.39,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,196,2026-12-03 17:27:45.723,AAPL,143.07,17,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,196,2026-12-03 17:27:45.723,AAPL,143.03,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,197,2026-12-03 17:27:45.724,AAPL,144.13,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,196,2026-12-03 17:27:45.724,AAPL,143.07,17,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,197,2026-12-03 17:27:45.725,AAPL,144.13,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,197,2026-12-03 17:27:45.725,AAPL,144.13,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,197,2026-12-03 17:27:45.725,AAPL,144.23,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,197,2026-12-03 17:27:45.725,AAPL,144.33,4,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,197,2026-12-03 17:27:45.726,AAPL,144.13,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,198,2026-12-03 17:27:45.727,AAPL,142.66,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,197,2026-12-03 17:27:45.726,AAPL,144.23,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,197,2026-12-03 17:27:45.726,AAPL,144.33,4,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,198,2026-12-03 17:27:45.728,AAPL,142.66,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,198,2026-12-03 17:27:45.728,AAPL,142.66,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,198,2026-12-03 17:27:45.728,AAPL,142.76,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,198,2026-12-03 17:27:45.728,AAPL,142.86,4,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,198,2026-12-03 17:27:45.729,AAPL,142.66,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,199,2026-12-03 17:27:45.730,AAPL,142.49,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,198,2026-12-03 17:27:45.729,AAPL,142.76,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,198,2026-12-03 17:27:45.729,AAPL,142.86,4,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,199,2026-12-03 17:27:45.731,AAPL,142.49,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,199,2026-12-03 17:27:45.731,AAPL,142.49,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,199,2026-12-03 17:27:45.731,AAPL,142.59,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,199,2026-12-03 17:27:45.733,AAPL,142.49,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,200,2026-12-03 17:27:45.733,AAPL,142.06,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,199,2026-12-03 17:27:45.733,AAPL,142.59,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,200,2026-12-03 17:27:45.734,AAPL,142.06,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,201,2026-12-03 17:27:45.740,AAPL,141.13,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,201,2026-12-03 17:27:45.741,AAPL,141.13,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,202,2026-12-03 17:27:45.742,AAPL,140.29,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,202,2026-12-03 17:27:45.743,AAPL,140.29,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,203,2026-12-03 17:27:45.744,AAPL,139.47,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,203,2026-12-03 17:27:45.746,AAPL,139.47,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,204,2026-12-03 17:27:45.747,AAPL,138.00,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,204,2026-12-03 17:27:45.748,AAPL,138.00,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,204,2026-12-03 17:27:45.748,AAPL,138.04,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,205,2026-12-03 17:27:45.750,AAPL,140.24,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,204,2026-12-03 17:27:45.750,AAPL,138.04,11,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,205,2026-12-03 17:27:45.751,AAPL,140.24,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,205,2026-12-03 17:27:45.751,AAPL,140.24,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,205,2026-12-03 17:27:45.752,AAPL,140.24,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,206,2026-12-03 17:27:45.752,AAPL,140.91,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,206,2026-12-03 17:27:45.753,AAPL,140.95,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,206,2026-12-03 17:27:45.754,AAPL,140.91,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,206,2026-12-03 17:27:45.754,AAPL,140.91,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,206,2026-12-03 17:27:45.755,AAPL,140.95,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.756,AAPL,137.78,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,206,2026-12-03 17:27:45.756,AAPL,140.91,9,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.756,AAPL,137.78,10,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.756,AAPL,137.68,5,LIQUIDITY_POOL,ValueTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,207,2026-12-03 17:27:45.757,AAPL,137.78,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.757,AAPL,137.68,5,LIQUIDITY_POOL,HFTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,207,2026-12-03 17:27:45.758,AAPL,137.78,10,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.758,AAPL,137.82,16,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.758,AAPL,137.68,5,LIQUIDITY_POOL,ValueTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,207,2026-12-03 17:27:45.759,AAPL,137.68,5,LIQUIDITY_POOL,HFTrader,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,208,2026-12-03 17:27:45.759,AAPL,144.68,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,207,2026-12-03 17:27:45.760,AAPL,137.82,16,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,208,2026-12-03 17:27:45.760,AAPL,144.68,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,208,2026-12-03 17:27:45.761,AAPL,144.68,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,208,2026-12-03 17:27:45.760,AAPL,144.78,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,208,2026-12-03 17:27:45.760,AAPL,144.88,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,208,2026-12-03 17:27:45.762,AAPL,144.68,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,208,2026-12-03 17:27:45.762,AAPL,144.78,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,209,2026-12-03 17:27:45.763,AAPL,143.61,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,208,2026-12-03 17:27:45.762,AAPL,144.88,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,209,2026-12-03 17:27:45.764,AAPL,143.61,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,209,2026-12-03 17:27:45.764,AAPL,143.71,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,209,2026-12-03 17:27:45.764,AAPL,143.81,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,209,2026-12-03 17:27:45.765,AAPL,143.71,10,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,210,2026-12-03 17:27:45.766,AAPL,144.33,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,209,2026-12-03 17:27:45.765,AAPL,143.81,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,210,2026-12-03 17:27:45.766,AAPL,144.43,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,210,2026-12-03 17:27:45.767,AAPL,144.29,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,210,2026-12-03 17:27:45.767,AAPL,144.33,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,210,2026-12-03 17:27:45.767,AAPL,144.43,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,210,2026-12-03 17:27:45.768,AAPL,144.39,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,210,2026-12-03 17:27:45.768,AAPL,144.29,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,210,2026-12-03 17:27:45.768,AAPL,144.49,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,210,2026-12-03 17:27:45.770,AAPL,144.39,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,211,2026-12-03 17:27:45.770,AAPL,145.39,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,210,2026-12-03 17:27:45.770,AAPL,144.49,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,211,2026-12-03 17:27:45.770,AAPL,145.49,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,211,2026-12-03 17:27:45.771,AAPL,145.35,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,211,2026-12-03 17:27:45.771,AAPL,145.39,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,211,2026-12-03 17:27:45.771,AAPL,145.49,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,211,2026-12-03 17:27:45.772,AAPL,145.45,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,211,2026-12-03 17:27:45.772,AAPL,145.35,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,211,2026-12-03 17:27:45.772,AAPL,145.55,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,211,2026-12-03 17:27:45.773,AAPL,145.45,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,212,2026-12-03 17:27:45.774,AAPL,147.84,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,211,2026-12-03 17:27:45.773,AAPL,145.55,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,212,2026-12-03 17:27:45.774,AAPL,147.94,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,212,2026-12-03 17:27:45.775,AAPL,147.80,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,212,2026-12-03 17:27:45.775,AAPL,147.84,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,212,2026-12-03 17:27:45.775,AAPL,147.94,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,212,2026-12-03 17:27:45.776,AAPL,147.90,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,212,2026-12-03 17:27:45.776,AAPL,147.80,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,212,2026-12-03 17:27:45.776,AAPL,148.00,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,212,2026-12-03 17:27:45.777,AAPL,147.90,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,213,2026-12-03 17:27:45.777,AAPL,146.26,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,212,2026-12-03 17:27:45.777,AAPL,148.00,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,213,2026-12-03 17:27:45.777,AAPL,146.36,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,213,2026-12-03 17:27:45.778,AAPL,146.26,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,213,2026-12-03 17:27:45.778,AAPL,146.36,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,213,2026-12-03 17:27:45.778,AAPL,146.36,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,214,2026-12-03 17:27:45.779,AAPL,145.92,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,213,2026-12-03 17:27:45.779,AAPL,146.36,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,214,2026-12-03 17:27:45.780,AAPL,145.92,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,214,2026-12-03 17:27:45.781,AAPL,145.92,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,214,2026-12-03 17:27:45.781,AAPL,146.02,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,214,2026-12-03 17:27:45.782,AAPL,145.92,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,215,2026-12-03 17:27:45.782,AAPL,143.63,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,214,2026-12-03 17:27:45.782,AAPL,146.02,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,215,2026-12-03 17:27:45.783,AAPL,143.63,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,215,2026-12-03 17:27:45.783,AAPL,143.63,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,215,2026-12-03 17:27:45.783,AAPL,143.73,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,215,2026-12-03 17:27:45.785,AAPL,143.63,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,216,2026-12-03 17:27:45.785,AAPL,143.74,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,215,2026-12-03 17:27:45.785,AAPL,143.73,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,216,2026-12-03 17:27:45.786,AAPL,143.74,19,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,216,2026-12-03 17:27:45.787,AAPL,143.74,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,216,2026-12-03 17:27:45.787,AAPL,143.84,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,216,2026-12-03 17:27:45.788,AAPL,143.74,1,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,216,2026-12-03 17:27:45.788,AAPL,143.84,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,218,2026-12-03 17:27:45.790,AAPL,141.78,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,218,2026-12-03 17:27:45.791,AAPL,141.78,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,229,2026-12-03 17:27:45.793,AAPL,141.34,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,229,2026-12-03 17:27:45.794,AAPL,141.38,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,229,2026-12-03 17:27:45.794,AAPL,141.34,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,229,2026-12-03 17:27:45.794,AAPL,141.48,4,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,229,2026-12-03 17:27:45.794,AAPL,141.38,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,229,2026-12-03 17:27:45.794,AAPL,141.48,4,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,229,2026-12-03 17:27:45.795,AAPL,141.34,8,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,229,2026-12-03 17:27:45.796,AAPL,141.34,8,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,230,2026-12-03 17:27:45.796,AAPL,136.37,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,230,2026-12-03 17:27:45.797,AAPL,136.41,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,230,2026-12-03 17:27:45.797,AAPL,136.37,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,230,2026-12-03 17:27:45.797,AAPL,136.51,4,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,230,2026-12-03 17:27:45.798,AAPL,136.41,20,ValueTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,230,2026-12-03 17:27:45.798,AAPL,136.51,4,ValueTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,230,2026-12-03 17:27:45.798,AAPL,136.37,8,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,230,2026-12-03 17:27:45.799,AAPL,136.37,8,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,231,2026-12-03 17:27:45.799,AAPL,136.37,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,231,2026-12-03 17:27:45.801,AAPL,136.37,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,231,2026-12-03 17:27:45.802,AAPL,136.37,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,231,2026-12-03 17:27:45.802,AAPL,136.37,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,232,2026-12-03 17:27:45.803,AAPL,137.96,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,232,2026-12-03 17:27:45.804,AAPL,137.96,10,MarketMaker,MomentumTrader,aggressor crossed the spread
+exp1-competition,233,2026-12-03 17:27:45.806,AAPL,140.11,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,233,2026-12-03 17:27:45.807,AAPL,140.11,7,MarketMaker,DebateTrader,aggressor crossed the spread
+exp1-competition,234,2026-12-03 17:27:45.807,AAPL,139.86,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,234,2026-12-03 17:27:45.808,AAPL,139.86,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,234,2026-12-03 17:27:45.808,AAPL,139.86,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,234,2026-12-03 17:27:45.808,AAPL,139.96,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,234,2026-12-03 17:27:45.809,AAPL,139.86,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,234,2026-12-03 17:27:45.809,AAPL,139.96,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,235,2026-12-03 17:27:45.810,AAPL,140.92,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,235,2026-12-03 17:27:45.811,AAPL,140.92,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,235,2026-12-03 17:27:45.811,AAPL,140.92,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,235,2026-12-03 17:27:45.811,AAPL,141.02,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,235,2026-12-03 17:27:45.812,AAPL,140.92,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,235,2026-12-03 17:27:45.812,AAPL,141.02,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,236,2026-12-03 17:27:45.812,AAPL,141.49,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,236,2026-12-03 17:27:45.813,AAPL,141.49,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,236,2026-12-03 17:27:45.813,AAPL,141.49,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,236,2026-12-03 17:27:45.814,AAPL,141.49,5,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,237,2026-12-03 17:27:45.815,AAPL,137.63,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,237,2026-12-03 17:27:45.816,AAPL,137.63,14,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.817,AAPL,137.71,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.818,AAPL,137.67,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.818,AAPL,137.71,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.819,AAPL,137.67,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.819,AAPL,137.71,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.819,AAPL,137.81,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,248,2026-12-03 17:27:45.821,AAPL,137.71,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.821,AAPL,141.88,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,248,2026-12-03 17:27:45.821,AAPL,137.81,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,249,2026-12-03 17:27:45.823,AAPL,141.84,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.823,AAPL,141.88,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.823,AAPL,141.84,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.824,AAPL,141.84,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.824,AAPL,141.88,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.824,AAPL,141.84,5,MarketMaker,HFTrader,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.824,AAPL,141.98,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,249,2026-12-03 17:27:45.825,AAPL,141.88,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,249,2026-12-03 17:27:45.825,AAPL,141.98,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,250,2026-12-03 17:27:45.825,AAPL,142.94,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,250,2026-12-03 17:27:45.826,AAPL,142.94,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,250,2026-12-03 17:27:45.826,AAPL,142.94,2,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,250,2026-12-03 17:27:45.826,AAPL,143.04,3,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,250,2026-12-03 17:27:45.828,AAPL,142.94,2,HFTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,250,2026-12-03 17:27:45.828,AAPL,143.04,3,HFTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,251,2026-12-03 17:27:45.833,AAPL,140.60,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,251,2026-12-03 17:27:45.833,AAPL,140.60,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,252,2026-12-03 17:27:45.836,AAPL,141.45,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,252,2026-12-03 17:27:45.836,AAPL,141.45,16,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,253,2026-12-03 17:27:45.838,AAPL,140.19,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,253,2026-12-03 17:27:45.838,AAPL,140.19,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,253,2026-12-03 17:27:45.840,AAPL,140.19,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,253,2026-12-03 17:27:45.840,AAPL,140.19,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,253,2026-12-03 17:27:45.840,AAPL,140.29,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,253,2026-12-03 17:27:45.840,AAPL,140.29,8,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,254,2026-12-03 17:27:45.841,AAPL,141.87,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,254,2026-12-03 17:27:45.841,AAPL,141.87,17,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,254,2026-12-03 17:27:45.842,AAPL,141.83,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,254,2026-12-03 17:27:45.842,AAPL,141.83,15,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,254,2026-12-03 17:27:45.842,AAPL,141.87,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,254,2026-12-03 17:27:45.843,AAPL,141.87,3,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,254,2026-12-03 17:27:45.842,AAPL,141.97,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,254,2026-12-03 17:27:45.843,AAPL,141.97,6,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,295,2026-12-03 17:27:45.904,AAPL,137.20,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,295,2026-12-03 17:27:45.904,AAPL,137.30,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,295,2026-12-03 17:27:45.905,AAPL,137.20,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,295,2026-12-03 17:27:45.905,AAPL,137.30,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,296,2026-12-03 17:27:45.907,AAPL,138.26,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,296,2026-12-03 17:27:45.907,AAPL,138.36,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,296,2026-12-03 17:27:45.908,AAPL,138.26,20,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,296,2026-12-03 17:27:45.908,AAPL,138.36,1,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,296,2026-12-03 17:27:45.908,AAPL,138.22,3,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,296,2026-12-03 17:27:45.910,AAPL,138.22,3,MarketMaker,ValueTrader,aggressor crossed the spread
+exp1-competition,296,2026-12-03 17:27:45.910,AAPL,138.32,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,296,2026-12-03 17:27:45.910,AAPL,138.42,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,296,2026-12-03 17:27:45.911,AAPL,138.32,9,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,296,2026-12-03 17:27:45.911,AAPL,138.42,5,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,299,2026-12-03 17:27:45.916,AAPL,135.34,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,299,2026-12-03 17:27:45.916,AAPL,135.44,8,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,299,2026-12-03 17:27:45.917,AAPL,135.34,10,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,299,2026-12-03 17:27:45.917,AAPL,135.44,8,MomentumTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 2"
+exp1-competition,300,2026-12-03 17:27:45.919,AAPL,136.29,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,300,2026-12-03 17:27:45.920,AAPL,136.29,18,MomentumTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,300,2026-12-03 17:27:45.920,AAPL,136.29,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,300,2026-12-03 17:27:45.920,AAPL,136.39,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"
+exp1-competition,300,2026-12-03 17:27:45.921,AAPL,136.29,2,DebateTrader,MarketMaker,aggressor crossed the spread
+exp1-competition,300,2026-12-03 17:27:45.921,AAPL,136.39,7,DebateTrader,LIQUIDITY_POOL,"slippage: order book depth exhausted, virtual level 1"

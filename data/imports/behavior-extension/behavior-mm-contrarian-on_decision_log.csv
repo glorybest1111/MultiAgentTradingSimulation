@@ -1,0 +1,1101 @@
+experiment,tick,time,agent,action,quantity,confidence,reason
+behavior-mm-contrarian-on,1,2026-12-03 17:26:47.163,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0000 | turnover 0/20 | stop=off
+behavior-mm-contrarian-on,1,2026-12-03 17:26:47.164,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0000 | turnover 0/20 | stop=off
+behavior-mm-contrarian-on,1,2026-12-03 17:26:47.164,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0000 | turnover 0/20 | stop=off
+behavior-mm-contrarian-on,1,2026-12-03 17:26:47.164,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0000 | turnover 0/20 | stop=off
+behavior-mm-contrarian-on,1,2026-12-03 17:26:47.165,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.63 / ask 151.67 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.65)"
+behavior-mm-contrarian-on,2,2026-12-03 17:26:47.165,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 0/40 | stop=off
+behavior-mm-contrarian-on,2,2026-12-03 17:26:47.165,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 0/40 | stop=off
+behavior-mm-contrarian-on,2,2026-12-03 17:26:47.165,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 0/40 | stop=off
+behavior-mm-contrarian-on,2,2026-12-03 17:26:47.165,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 0/40 | stop=off
+behavior-mm-contrarian-on,2,2026-12-03 17:26:47.166,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.88 / ask 149.92 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 149.90)"
+behavior-mm-contrarian-on,3,2026-12-03 17:26:47.167,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/60 | stop=off
+behavior-mm-contrarian-on,3,2026-12-03 17:26:47.167,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/60 | stop=off
+behavior-mm-contrarian-on,3,2026-12-03 17:26:47.167,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/60 | stop=off
+behavior-mm-contrarian-on,3,2026-12-03 17:26:47.167,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/60 | stop=off
+behavior-mm-contrarian-on,3,2026-12-03 17:26:47.168,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.08 / ask 151.12 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.06)"
+behavior-mm-contrarian-on,4,2026-12-03 17:26:47.168,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 0/80 | stop=off
+behavior-mm-contrarian-on,4,2026-12-03 17:26:47.168,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 0/80 | stop=off
+behavior-mm-contrarian-on,4,2026-12-03 17:26:47.168,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 0/80 | stop=off
+behavior-mm-contrarian-on,4,2026-12-03 17:26:47.168,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 0/80 | stop=off
+behavior-mm-contrarian-on,4,2026-12-03 17:26:47.168,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.70 / ask 150.74 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.68)"
+behavior-mm-contrarian-on,5,2026-12-03 17:26:47.168,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 0/100 | stop=off
+behavior-mm-contrarian-on,5,2026-12-03 17:26:47.168,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 0/100 | stop=off
+behavior-mm-contrarian-on,5,2026-12-03 17:26:47.170,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 0/100 | stop=off
+behavior-mm-contrarian-on,5,2026-12-03 17:26:47.170,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 0/100 | stop=off
+behavior-mm-contrarian-on,5,2026-12-03 17:26:47.170,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.10 / ask 150.14 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 150.08)"
+behavior-mm-contrarian-on,6,2026-12-03 17:26:47.171,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0004 | turnover 0/120 | stop=off
+behavior-mm-contrarian-on,6,2026-12-03 17:26:47.171,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0004 | turnover 0/120 | stop=off
+behavior-mm-contrarian-on,6,2026-12-03 17:26:47.171,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0004 | turnover 0/120 | stop=off
+behavior-mm-contrarian-on,6,2026-12-03 17:26:47.171,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0004 | turnover 0/120 | stop=off
+behavior-mm-contrarian-on,6,2026-12-03 17:26:47.172,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.51 / ask 152.55 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 152.45)"
+behavior-mm-contrarian-on,7,2026-12-03 17:26:47.172,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 0/140 | stop=off
+behavior-mm-contrarian-on,7,2026-12-03 17:26:47.172,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 0/140 | stop=off
+behavior-mm-contrarian-on,7,2026-12-03 17:26:47.172,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 0/140 | stop=off
+behavior-mm-contrarian-on,7,2026-12-03 17:26:47.172,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 0/140 | stop=off
+behavior-mm-contrarian-on,7,2026-12-03 17:26:47.173,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.13 / ask 153.17 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 153.11)"
+behavior-mm-contrarian-on,8,2026-12-03 17:26:47.173,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/160 | stop=off
+behavior-mm-contrarian-on,8,2026-12-03 17:26:47.173,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/160 | stop=off
+behavior-mm-contrarian-on,8,2026-12-03 17:26:47.173,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/160 | stop=off
+behavior-mm-contrarian-on,8,2026-12-03 17:26:47.174,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 0/160 | stop=off
+behavior-mm-contrarian-on,8,2026-12-03 17:26:47.174,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.04 / ask 151.08 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 151.06)"
+behavior-mm-contrarian-on,9,2026-12-03 17:26:47.174,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 0/180 | stop=off
+behavior-mm-contrarian-on,9,2026-12-03 17:26:47.175,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 0/180 | stop=off
+behavior-mm-contrarian-on,9,2026-12-03 17:26:47.175,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 0/180 | stop=off
+behavior-mm-contrarian-on,9,2026-12-03 17:26:47.175,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 0/180 | stop=off
+behavior-mm-contrarian-on,9,2026-12-03 17:26:47.175,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.87 / ask 151.91 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 151.85)"
+behavior-mm-contrarian-on,10,2026-12-03 17:26:47.176,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0027 | turnover 0/200 | stop=off
+behavior-mm-contrarian-on,10,2026-12-03 17:26:47.176,contrarian#2,BUY,38,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=2 bars | stop=139.28 (-10%)
+behavior-mm-contrarian-on,10,2026-12-03 17:26:47.176,contrarian#3,BUY,38,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=2 bars | stop=139.28 (-10%)
+behavior-mm-contrarian-on,10,2026-12-03 17:26:47.176,contrarian#4,BUY,38,0.77,entry: newsSignal=+0.0000 priceSignal=+0.0027 combined=+0.0027 confirm=2 bars | stop=139.28 (-10%)
+behavior-mm-contrarian-on,10,2026-12-03 17:26:47.177,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.19 / ask 154.23 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.13)"
+behavior-mm-contrarian-on,11,2026-12-03 17:26:47.177,contrarian#1,BUY,23,0.70,"add-on: price above avg cost, combinedSignal=+0.0031 | stop=138.58 (-10%)"
+behavior-mm-contrarian-on,11,2026-12-03 17:26:47.177,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 5881/220 | stop=on
+behavior-mm-contrarian-on,11,2026-12-03 17:26:47.178,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 5881/220 | stop=on
+behavior-mm-contrarian-on,11,2026-12-03 17:26:47.178,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 5881/220 | stop=on
+behavior-mm-contrarian-on,11,2026-12-03 17:26:47.179,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.43 / ask 153.47 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 153.37)"
+behavior-mm-contrarian-on,12,2026-12-03 17:26:47.179,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 3542/240 | stop=on
+behavior-mm-contrarian-on,12,2026-12-03 17:26:47.179,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 5881/240 | stop=on
+behavior-mm-contrarian-on,12,2026-12-03 17:26:47.179,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 5881/240 | stop=on
+behavior-mm-contrarian-on,12,2026-12-03 17:26:47.179,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 5881/240 | stop=on
+behavior-mm-contrarian-on,12,2026-12-03 17:26:47.180,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.14 / ask 155.18 (half-spread 0.02, inventory -51, sentiment +0.00 shifts centre to 155.06)"
+behavior-mm-contrarian-on,13,2026-12-03 17:26:47.180,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 3542/260 | stop=on
+behavior-mm-contrarian-on,13,2026-12-03 17:26:47.180,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 5881/260 | stop=on
+behavior-mm-contrarian-on,13,2026-12-03 17:26:47.180,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 5881/260 | stop=on
+behavior-mm-contrarian-on,13,2026-12-03 17:26:47.180,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 5881/260 | stop=on
+behavior-mm-contrarian-on,13,2026-12-03 17:26:47.181,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.94 / ask 157.98 (half-spread 0.02, inventory -31, sentiment +0.00 shifts centre to 157.90)"
+behavior-mm-contrarian-on,14,2026-12-03 17:26:47.181,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 3542/280 | stop=on
+behavior-mm-contrarian-on,14,2026-12-03 17:26:47.181,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 5881/280 | stop=on
+behavior-mm-contrarian-on,14,2026-12-03 17:26:47.181,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 5881/280 | stop=on
+behavior-mm-contrarian-on,14,2026-12-03 17:26:47.181,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 5881/280 | stop=on
+behavior-mm-contrarian-on,14,2026-12-03 17:26:47.182,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.64 / ask 157.68 (half-spread 0.02, inventory -11, sentiment +0.00 shifts centre to 157.64)"
+behavior-mm-contrarian-on,15,2026-12-03 17:26:47.182,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 3542/300 | stop=on
+behavior-mm-contrarian-on,15,2026-12-03 17:26:47.183,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 5881/300 | stop=on
+behavior-mm-contrarian-on,15,2026-12-03 17:26:47.183,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 5881/300 | stop=on
+behavior-mm-contrarian-on,15,2026-12-03 17:26:47.183,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 5881/300 | stop=on
+behavior-mm-contrarian-on,15,2026-12-03 17:26:47.183,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.36 / ask 159.40 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 159.38)"
+behavior-mm-contrarian-on,16,2026-12-03 17:26:47.184,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0015 | turnover 3542/320 | stop=on
+behavior-mm-contrarian-on,16,2026-12-03 17:26:47.184,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0015 | turnover 5881/320 | stop=on
+behavior-mm-contrarian-on,16,2026-12-03 17:26:47.184,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0015 | turnover 5881/320 | stop=on
+behavior-mm-contrarian-on,16,2026-12-03 17:26:47.184,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0015 | turnover 5881/320 | stop=on
+behavior-mm-contrarian-on,16,2026-12-03 17:26:47.185,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.11 / ask 160.15 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 160.13)"
+behavior-mm-contrarian-on,17,2026-12-03 17:26:47.185,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0015 | turnover 3542/340 | stop=on
+behavior-mm-contrarian-on,17,2026-12-03 17:26:47.185,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0015 | turnover 5881/340 | stop=on
+behavior-mm-contrarian-on,17,2026-12-03 17:26:47.185,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0015 | turnover 5881/340 | stop=on
+behavior-mm-contrarian-on,17,2026-12-03 17:26:47.186,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0015 | turnover 5881/340 | stop=on
+behavior-mm-contrarian-on,17,2026-12-03 17:26:47.186,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.46 / ask 156.50 (half-spread 0.02, inventory 0, sentiment +0.00 shifts centre to 156.48)"
+behavior-mm-contrarian-on,18,2026-12-03 17:26:47.186,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0027 | turnover 3542/360 | stop=on
+behavior-mm-contrarian-on,18,2026-12-03 17:26:47.187,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0027 | turnover 5881/360 | stop=on
+behavior-mm-contrarian-on,18,2026-12-03 17:26:47.187,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0027 | turnover 5881/360 | stop=on
+behavior-mm-contrarian-on,18,2026-12-03 17:26:47.187,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0027 | turnover 5881/360 | stop=on
+behavior-mm-contrarian-on,18,2026-12-03 17:26:47.187,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.17 / ask 154.21 (half-spread 0.02, inventory -20, sentiment +0.00 shifts centre to 154.15)"
+behavior-mm-contrarian-on,19,2026-12-03 17:26:47.188,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 3542/380 | stop=on
+behavior-mm-contrarian-on,19,2026-12-03 17:26:47.188,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 5881/380 | stop=on
+behavior-mm-contrarian-on,19,2026-12-03 17:26:47.188,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 5881/380 | stop=on
+behavior-mm-contrarian-on,19,2026-12-03 17:26:47.188,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 5881/380 | stop=on
+behavior-mm-contrarian-on,19,2026-12-03 17:26:47.188,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.65 / ask 154.69 (half-spread 0.02, inventory -40, sentiment +0.00 shifts centre to 154.59)"
+behavior-mm-contrarian-on,20,2026-12-03 17:26:47.188,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0018 | turnover 3542/400 | stop=on
+behavior-mm-contrarian-on,20,2026-12-03 17:26:47.188,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0018 | turnover 5881/400 | stop=on
+behavior-mm-contrarian-on,20,2026-12-03 17:26:47.190,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0018 | turnover 5881/400 | stop=on
+behavior-mm-contrarian-on,20,2026-12-03 17:26:47.190,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0018 | turnover 5881/400 | stop=on
+behavior-mm-contrarian-on,20,2026-12-03 17:26:47.190,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.22 / ask 154.26 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 154.12)"
+behavior-mm-contrarian-on,21,2026-12-03 17:26:47.191,contrarian#1,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-contrarian-on,21,2026-12-03 17:26:47.191,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 5881/420 | stop=on
+behavior-mm-contrarian-on,21,2026-12-03 17:26:47.191,contrarian#3,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-contrarian-on,21,2026-12-03 17:26:47.192,contrarian#4,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-contrarian-on,21,2026-12-03 17:26:47.192,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.25 / ask 153.29 (half-spread 0.02, inventory -60, sentiment +0.00 shifts centre to 153.15)"
+behavior-mm-contrarian-on,32,2026-12-03 17:26:47.192,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 7523/440 | stop=on
+behavior-mm-contrarian-on,32,2026-12-03 17:26:47.193,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 5881/440 | stop=on
+behavior-mm-contrarian-on,32,2026-12-03 17:26:47.193,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 9862/440 | stop=on
+behavior-mm-contrarian-on,32,2026-12-03 17:26:47.193,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 9862/440 | stop=on
+behavior-mm-contrarian-on,32,2026-12-03 17:26:47.193,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.75 / ask 154.79 (half-spread 0.02, inventory -80, sentiment +0.00 shifts centre to 154.61)"
+behavior-mm-contrarian-on,33,2026-12-03 17:26:47.194,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 7523/460 | stop=on
+behavior-mm-contrarian-on,33,2026-12-03 17:26:47.194,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 5881/460 | stop=on
+behavior-mm-contrarian-on,33,2026-12-03 17:26:47.194,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 9862/460 | stop=on
+behavior-mm-contrarian-on,33,2026-12-03 17:26:47.194,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 9862/460 | stop=on
+behavior-mm-contrarian-on,33,2026-12-03 17:26:47.194,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.44 / ask 154.48 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 154.26)"
+behavior-mm-contrarian-on,34,2026-12-03 17:26:47.195,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 7523/481 | stop=on
+behavior-mm-contrarian-on,34,2026-12-03 17:26:47.195,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 5881/481 | stop=on
+behavior-mm-contrarian-on,34,2026-12-03 17:26:47.195,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 9862/480 | stop=on
+behavior-mm-contrarian-on,34,2026-12-03 17:26:47.195,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 9862/480 | stop=on
+behavior-mm-contrarian-on,34,2026-12-03 17:26:47.196,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.79 / ask 157.83 (half-spread 0.02, inventory -120, sentiment +0.00 shifts centre to 157.57)"
+behavior-mm-contrarian-on,35,2026-12-03 17:26:47.196,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 7523/500 | stop=on
+behavior-mm-contrarian-on,35,2026-12-03 17:26:47.196,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 5881/500 | stop=on
+behavior-mm-contrarian-on,35,2026-12-03 17:26:47.196,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 9862/500 | stop=on
+behavior-mm-contrarian-on,35,2026-12-03 17:26:47.196,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 9862/500 | stop=on
+behavior-mm-contrarian-on,35,2026-12-03 17:26:47.197,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.81 / ask 155.85 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 155.63)"
+behavior-mm-contrarian-on,36,2026-12-03 17:26:47.197,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 7523/521 | stop=on
+behavior-mm-contrarian-on,36,2026-12-03 17:26:47.197,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 5881/520 | stop=on
+behavior-mm-contrarian-on,36,2026-12-03 17:26:47.197,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 9862/520 | stop=on
+behavior-mm-contrarian-on,36,2026-12-03 17:26:47.198,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 9862/520 | stop=on
+behavior-mm-contrarian-on,36,2026-12-03 17:26:47.198,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.28 / ask 158.32 (half-spread 0.02, inventory -120, sentiment +0.00 shifts centre to 158.06)"
+behavior-mm-contrarian-on,37,2026-12-03 17:26:47.198,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 7523/541 | stop=on
+behavior-mm-contrarian-on,37,2026-12-03 17:26:47.198,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 5881/541 | stop=on
+behavior-mm-contrarian-on,37,2026-12-03 17:26:47.199,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 9862/540 | stop=on
+behavior-mm-contrarian-on,37,2026-12-03 17:26:47.199,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0006 | turnover 9862/540 | stop=on
+behavior-mm-contrarian-on,37,2026-12-03 17:26:47.199,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.35 / ask 158.39 (half-spread 0.02, inventory -100, sentiment +0.00 shifts centre to 158.17)"
+behavior-mm-contrarian-on,38,2026-12-03 17:26:47.200,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0054 | turnover 7523/559 | stop=on
+behavior-mm-contrarian-on,38,2026-12-03 17:26:47.200,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0054 | turnover 5881/561 | stop=on
+behavior-mm-contrarian-on,38,2026-12-03 17:26:47.200,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0054 | turnover 9862/559 | stop=on
+behavior-mm-contrarian-on,38,2026-12-03 17:26:47.200,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0054 | turnover 9862/559 | stop=on
+behavior-mm-contrarian-on,38,2026-12-03 17:26:47.201,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.35 / ask 151.39 (half-spread 0.02, inventory -80, sentiment -0.46 shifts centre to 151.21)"
+behavior-mm-contrarian-on,39,2026-12-03 17:26:47.201,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0047 | turnover 7523/580 | stop=on
+behavior-mm-contrarian-on,39,2026-12-03 17:26:47.201,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0047 | turnover 5881/581 | stop=on
+behavior-mm-contrarian-on,39,2026-12-03 17:26:47.202,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0047 | turnover 9862/579 | stop=on
+behavior-mm-contrarian-on,39,2026-12-03 17:26:47.202,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0047 | turnover 9862/578 | stop=on
+behavior-mm-contrarian-on,39,2026-12-03 17:26:47.202,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.42 / ask 150.46 (half-spread 0.02, inventory -100, sentiment -0.41 shifts centre to 150.24)"
+behavior-mm-contrarian-on,40,2026-12-03 17:26:47.202,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0040 | turnover 7523/601 | stop=on
+behavior-mm-contrarian-on,40,2026-12-03 17:26:47.203,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0040 | turnover 5881/601 | stop=on
+behavior-mm-contrarian-on,40,2026-12-03 17:26:47.203,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0040 | turnover 9862/599 | stop=on
+behavior-mm-contrarian-on,40,2026-12-03 17:26:47.203,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0040 | turnover 9862/598 | stop=on
+behavior-mm-contrarian-on,40,2026-12-03 17:26:47.203,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.74 / ask 151.78 (half-spread 0.02, inventory -120, sentiment -0.37 shifts centre to 151.52)"
+behavior-mm-contrarian-on,41,2026-12-03 17:26:47.203,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0038 | turnover 7523/621 | stop=on
+behavior-mm-contrarian-on,41,2026-12-03 17:26:47.204,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0038 | turnover 5881/621 | stop=on
+behavior-mm-contrarian-on,41,2026-12-03 17:26:47.204,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0038 | turnover 9862/619 | stop=on
+behavior-mm-contrarian-on,41,2026-12-03 17:26:47.204,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0038 | turnover 9862/618 | stop=on
+behavior-mm-contrarian-on,41,2026-12-03 17:26:47.204,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.39 / ask 151.43 (half-spread 0.02, inventory -140, sentiment -0.34 shifts centre to 151.13)"
+behavior-mm-contrarian-on,42,2026-12-03 17:26:47.205,contrarian#1,SELL,20,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-contrarian-on,42,2026-12-03 17:26:47.205,contrarian#2,SELL,5,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-contrarian-on,42,2026-12-03 17:26:47.205,contrarian#3,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-contrarian-on,42,2026-12-03 17:26:47.206,contrarian#4,SELL,26,0.65,trim: combinedSignal=-0.0045 < -0.004
+behavior-mm-contrarian-on,42,2026-12-03 17:26:47.206,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.80 / ask 152.84 (half-spread 0.02, inventory -160, sentiment -0.30 shifts centre to 152.50)"
+behavior-mm-contrarian-on,43,2026-12-03 17:26:47.207,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 10575/661 | stop=on
+behavior-mm-contrarian-on,43,2026-12-03 17:26:47.207,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 6643/661 | stop=on
+behavior-mm-contrarian-on,43,2026-12-03 17:26:47.207,contrarian#3,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-contrarian-on,43,2026-12-03 17:26:47.207,contrarian#4,SELL,26,0.65,trim: combinedSignal=-0.0048 < -0.004
+behavior-mm-contrarian-on,43,2026-12-03 17:26:47.208,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.26 / ask 153.30 (half-spread 0.02, inventory -140, sentiment -0.27 shifts centre to 153.00)"
+behavior-mm-contrarian-on,44,2026-12-03 17:26:47.208,contrarian#1,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,44,2026-12-03 17:26:47.208,contrarian#2,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,44,2026-12-03 17:26:47.208,contrarian#3,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,44,2026-12-03 17:26:47.209,contrarian#4,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,44,2026-12-03 17:26:47.209,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.97 / ask 153.01 (half-spread 0.02, inventory -120, sentiment -0.24 shifts centre to 152.75)"
+behavior-mm-contrarian-on,45,2026-12-03 17:26:47.209,contrarian#1,SELL,6,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,45,2026-12-03 17:26:47.210,contrarian#2,SELL,9,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,45,2026-12-03 17:26:47.210,contrarian#3,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,45,2026-12-03 17:26:47.210,contrarian#4,SELL,26,0.65,trim: combinedSignal=-0.0046 < -0.004
+behavior-mm-contrarian-on,45,2026-12-03 17:26:47.211,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.85 / ask 152.89 (half-spread 0.02, inventory -100, sentiment -0.22 shifts centre to 152.67)"
+behavior-mm-contrarian-on,46,2026-12-03 17:26:47.211,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0047 | turnover 15465/721 | stop=on
+behavior-mm-contrarian-on,46,2026-12-03 17:26:47.212,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0047 | turnover 11991/721 | stop=on
+behavior-mm-contrarian-on,46,2026-12-03 17:26:47.212,contrarian#3,SELL,7,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-mm-contrarian-on,46,2026-12-03 17:26:47.212,contrarian#4,SELL,26,0.65,trim: combinedSignal=-0.0047 < -0.004
+behavior-mm-contrarian-on,46,2026-12-03 17:26:47.213,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.12 / ask 153.16 (half-spread 0.02, inventory -80, sentiment -0.20 shifts centre to 152.98)"
+behavior-mm-contrarian-on,47,2026-12-03 17:26:47.213,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0033 | turnover 15465/740 | stop=on
+behavior-mm-contrarian-on,47,2026-12-03 17:26:47.214,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0033 | turnover 11991/741 | stop=on
+behavior-mm-contrarian-on,47,2026-12-03 17:26:47.214,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0033 | turnover 26826/739 | stop=on
+behavior-mm-contrarian-on,47,2026-12-03 17:26:47.214,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0033 | turnover 29733/738 | stop=on
+behavior-mm-contrarian-on,47,2026-12-03 17:26:47.215,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.32 / ask 150.36 (half-spread 0.02, inventory -60, sentiment -0.18 shifts centre to 150.22)"
+behavior-mm-contrarian-on,48,2026-12-03 17:26:47.215,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0037 | turnover 15465/760 | stop=on
+behavior-mm-contrarian-on,48,2026-12-03 17:26:47.215,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0037 | turnover 11991/761 | stop=on
+behavior-mm-contrarian-on,48,2026-12-03 17:26:47.215,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0037 | turnover 26826/759 | stop=on
+behavior-mm-contrarian-on,48,2026-12-03 17:26:47.216,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0037 | turnover 29733/757 | stop=on
+behavior-mm-contrarian-on,48,2026-12-03 17:26:47.216,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.17 / ask 151.21 (half-spread 0.02, inventory -80, sentiment -0.16 shifts centre to 151.03)"
+behavior-mm-contrarian-on,49,2026-12-03 17:26:47.216,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0045 | turnover 15465/780 | stop=on
+behavior-mm-contrarian-on,49,2026-12-03 17:26:47.216,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0045 | turnover 11991/781 | stop=on
+behavior-mm-contrarian-on,49,2026-12-03 17:26:47.216,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0045 | turnover 26826/779 | stop=on
+behavior-mm-contrarian-on,49,2026-12-03 17:26:47.217,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0045 | turnover 29733/777 | stop=on
+behavior-mm-contrarian-on,49,2026-12-03 17:26:47.217,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.86 / ask 150.90 (half-spread 0.02, inventory -80, sentiment -0.14 shifts centre to 150.72)"
+behavior-mm-contrarian-on,60,2026-12-03 17:26:47.222,contrarian#1,SELL,52,0.95,hard-negative → immediate full liquidation (informed contrarian cuts losses)
+behavior-mm-contrarian-on,60,2026-12-03 17:26:47.222,contrarian#2,SELL,15,0.95,hard-negative → immediate full liquidation (informed contrarian cuts losses)
+behavior-mm-contrarian-on,60,2026-12-03 17:26:47.223,contrarian#3,SELL,33,0.95,hard-negative → immediate full liquidation (informed contrarian cuts losses)
+behavior-mm-contrarian-on,60,2026-12-03 17:26:47.223,contrarian#4,SELL,65,0.95,hard-negative → immediate full liquidation (informed contrarian cuts losses)
+behavior-mm-contrarian-on,60,2026-12-03 17:26:47.223,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 149.18 / ask 149.22 (half-spread 0.02, inventory -80, sentiment -0.22 shifts centre to 149.04)"
+behavior-mm-contrarian-on,61,2026-12-03 17:26:47.224,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0048 | turnover 23219/820 | stop=off
+behavior-mm-contrarian-on,61,2026-12-03 17:26:47.224,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0048 | turnover 14228/821 | stop=off
+behavior-mm-contrarian-on,61,2026-12-03 17:26:47.225,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0048 | turnover 31746/818 | stop=off
+behavior-mm-contrarian-on,61,2026-12-03 17:26:47.225,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0048 | turnover 39426/816 | stop=off
+behavior-mm-contrarian-on,61,2026-12-03 17:26:47.226,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 150.16 / ask 150.20 (half-spread 0.02, inventory -80, sentiment -0.20 shifts centre to 150.02)"
+behavior-mm-contrarian-on,62,2026-12-03 17:26:47.226,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 23219/841 | stop=off
+behavior-mm-contrarian-on,62,2026-12-03 17:26:47.226,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 14228/841 | stop=off
+behavior-mm-contrarian-on,62,2026-12-03 17:26:47.226,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 31746/838 | stop=off
+behavior-mm-contrarian-on,62,2026-12-03 17:26:47.226,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 39426/836 | stop=off
+behavior-mm-contrarian-on,62,2026-12-03 17:26:47.227,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 151.50 / ask 151.54 (half-spread 0.02, inventory -100, sentiment -0.18 shifts centre to 151.32)"
+behavior-mm-contrarian-on,63,2026-12-03 17:26:47.227,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 23219/862 | stop=off
+behavior-mm-contrarian-on,63,2026-12-03 17:26:47.228,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 14228/862 | stop=off
+behavior-mm-contrarian-on,63,2026-12-03 17:26:47.228,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 31746/858 | stop=off
+behavior-mm-contrarian-on,63,2026-12-03 17:26:47.228,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0024 | turnover 39426/856 | stop=off
+behavior-mm-contrarian-on,63,2026-12-03 17:26:47.228,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.89 / ask 154.93 (half-spread 0.02, inventory -120, sentiment -0.16 shifts centre to 154.67)"
+behavior-mm-contrarian-on,64,2026-12-03 17:26:47.228,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 23219/883 | stop=off
+behavior-mm-contrarian-on,64,2026-12-03 17:26:47.228,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 14228/883 | stop=off
+behavior-mm-contrarian-on,64,2026-12-03 17:26:47.229,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 31746/878 | stop=off
+behavior-mm-contrarian-on,64,2026-12-03 17:26:47.229,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0007 | turnover 39426/876 | stop=off
+behavior-mm-contrarian-on,64,2026-12-03 17:26:47.229,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.14 / ask 156.18 (half-spread 0.02, inventory -100, sentiment -0.14 shifts centre to 155.96)"
+behavior-mm-contrarian-on,65,2026-12-03 17:26:47.230,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 23219/904 | stop=off
+behavior-mm-contrarian-on,65,2026-12-03 17:26:47.230,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 14228/902 | stop=off
+behavior-mm-contrarian-on,65,2026-12-03 17:26:47.230,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 31746/898 | stop=off
+behavior-mm-contrarian-on,65,2026-12-03 17:26:47.230,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 39426/895 | stop=off
+behavior-mm-contrarian-on,65,2026-12-03 17:26:47.231,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.96 / ask 157.00 (half-spread 0.02, inventory -80, sentiment -0.13 shifts centre to 156.82)"
+behavior-mm-contrarian-on,66,2026-12-03 17:26:47.231,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 23219/923 | stop=off
+behavior-mm-contrarian-on,66,2026-12-03 17:26:47.231,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 14228/922 | stop=off
+behavior-mm-contrarian-on,66,2026-12-03 17:26:47.231,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 31746/918 | stop=off
+behavior-mm-contrarian-on,66,2026-12-03 17:26:47.232,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 39426/915 | stop=off
+behavior-mm-contrarian-on,66,2026-12-03 17:26:47.232,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.85 / ask 153.89 (half-spread 0.02, inventory -60, sentiment -0.12 shifts centre to 153.75)"
+behavior-mm-contrarian-on,67,2026-12-03 17:26:47.232,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0011 | turnover 23219/943 | stop=off
+behavior-mm-contrarian-on,67,2026-12-03 17:26:47.232,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0011 | turnover 14228/943 | stop=off
+behavior-mm-contrarian-on,67,2026-12-03 17:26:47.233,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0011 | turnover 31746/938 | stop=off
+behavior-mm-contrarian-on,67,2026-12-03 17:26:47.233,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0011 | turnover 39426/935 | stop=off
+behavior-mm-contrarian-on,67,2026-12-03 17:26:47.233,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.27 / ask 155.31 (half-spread 0.02, inventory -80, sentiment -0.11 shifts centre to 155.13)"
+behavior-mm-contrarian-on,68,2026-12-03 17:26:47.233,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0013 | turnover 23219/963 | stop=off
+behavior-mm-contrarian-on,68,2026-12-03 17:26:47.233,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0013 | turnover 14228/963 | stop=off
+behavior-mm-contrarian-on,68,2026-12-03 17:26:47.234,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0013 | turnover 31746/958 | stop=off
+behavior-mm-contrarian-on,68,2026-12-03 17:26:47.234,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0013 | turnover 39426/955 | stop=off
+behavior-mm-contrarian-on,68,2026-12-03 17:26:47.234,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.94 / ask 154.98 (half-spread 0.02, inventory -60, sentiment -0.09 shifts centre to 154.84)"
+behavior-mm-contrarian-on,69,2026-12-03 17:26:47.234,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0014 | turnover 23219/983 | stop=off
+behavior-mm-contrarian-on,69,2026-12-03 17:26:47.234,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0014 | turnover 14228/983 | stop=off
+behavior-mm-contrarian-on,69,2026-12-03 17:26:47.235,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0014 | turnover 31746/978 | stop=off
+behavior-mm-contrarian-on,69,2026-12-03 17:26:47.235,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0014 | turnover 39426/975 | stop=off
+behavior-mm-contrarian-on,69,2026-12-03 17:26:47.235,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.77 / ask 154.81 (half-spread 0.02, inventory -60, sentiment -0.09 shifts centre to 154.67)"
+behavior-mm-contrarian-on,70,2026-12-03 17:26:47.235,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 23219/1003 | stop=off
+behavior-mm-contrarian-on,70,2026-12-03 17:26:47.236,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 14228/1002 | stop=off
+behavior-mm-contrarian-on,70,2026-12-03 17:26:47.236,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 31746/998 | stop=off
+behavior-mm-contrarian-on,70,2026-12-03 17:26:47.236,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 39426/995 | stop=off
+behavior-mm-contrarian-on,70,2026-12-03 17:26:47.236,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 153.83 / ask 153.87 (half-spread 0.02, inventory -60, sentiment -0.08 shifts centre to 153.73)"
+behavior-mm-contrarian-on,71,2026-12-03 17:26:47.237,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0034 | turnover 23219/1023 | stop=off
+behavior-mm-contrarian-on,71,2026-12-03 17:26:47.237,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0034 | turnover 14228/1022 | stop=off
+behavior-mm-contrarian-on,71,2026-12-03 17:26:47.237,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0034 | turnover 31746/1018 | stop=off
+behavior-mm-contrarian-on,71,2026-12-03 17:26:47.237,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0034 | turnover 39426/1015 | stop=off
+behavior-mm-contrarian-on,71,2026-12-03 17:26:47.237,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 152.86 / ask 152.90 (half-spread 0.02, inventory -80, sentiment -0.07 shifts centre to 152.72)"
+behavior-mm-contrarian-on,72,2026-12-03 17:26:47.238,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 23219/1044 | stop=off
+behavior-mm-contrarian-on,72,2026-12-03 17:26:47.238,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 14228/1044 | stop=off
+behavior-mm-contrarian-on,72,2026-12-03 17:26:47.238,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 31746/1038 | stop=off
+behavior-mm-contrarian-on,72,2026-12-03 17:26:47.238,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0003 | turnover 39426/1035 | stop=off
+behavior-mm-contrarian-on,72,2026-12-03 17:26:47.239,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.98 / ask 157.02 (half-spread 0.02, inventory -100, sentiment -0.06 shifts centre to 156.80)"
+behavior-mm-contrarian-on,73,2026-12-03 17:26:47.239,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 23219/1064 | stop=off
+behavior-mm-contrarian-on,73,2026-12-03 17:26:47.239,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 14228/1065 | stop=off
+behavior-mm-contrarian-on,73,2026-12-03 17:26:47.240,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 31746/1058 | stop=off
+behavior-mm-contrarian-on,73,2026-12-03 17:26:47.240,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 39426/1055 | stop=off
+behavior-mm-contrarian-on,73,2026-12-03 17:26:47.240,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.63 / ask 157.67 (half-spread 0.02, inventory -80, sentiment -0.06 shifts centre to 157.49)"
+behavior-mm-contrarian-on,74,2026-12-03 17:26:47.241,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 23219/1084 | stop=off
+behavior-mm-contrarian-on,74,2026-12-03 17:26:47.241,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 14228/1086 | stop=off
+behavior-mm-contrarian-on,74,2026-12-03 17:26:47.241,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 31746/1078 | stop=off
+behavior-mm-contrarian-on,74,2026-12-03 17:26:47.241,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0008 | turnover 39426/1075 | stop=off
+behavior-mm-contrarian-on,74,2026-12-03 17:26:47.241,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.97 / ask 159.01 (half-spread 0.02, inventory -60, sentiment -0.05 shifts centre to 158.87)"
+behavior-mm-contrarian-on,75,2026-12-03 17:26:47.242,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0059 | turnover 23219/1104 | stop=off
+behavior-mm-contrarian-on,75,2026-12-03 17:26:47.242,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-contrarian-on,75,2026-12-03 17:26:47.242,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-contrarian-on,75,2026-12-03 17:26:47.243,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0059 < -0.004
+behavior-mm-contrarian-on,75,2026-12-03 17:26:47.243,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.26 / ask 155.30 (half-spread 0.02, inventory -40, sentiment -0.05 shifts centre to 155.20)"
+behavior-mm-contrarian-on,76,2026-12-03 17:26:47.244,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 23219/1124 | stop=off
+behavior-mm-contrarian-on,76,2026-12-03 17:26:47.244,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 18108/1124 | stop=off
+behavior-mm-contrarian-on,76,2026-12-03 17:26:47.244,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 35627/1118 | stop=off
+behavior-mm-contrarian-on,76,2026-12-03 17:26:47.244,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 43306/1114 | stop=off
+behavior-mm-contrarian-on,76,2026-12-03 17:26:47.244,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.44 / ask 155.48 (half-spread 0.02, inventory -60, sentiment -0.04 shifts centre to 155.34)"
+behavior-mm-contrarian-on,77,2026-12-03 17:26:47.245,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 23219/1144 | stop=off
+behavior-mm-contrarian-on,77,2026-12-03 17:26:47.245,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 18108/1144 | stop=off
+behavior-mm-contrarian-on,77,2026-12-03 17:26:47.245,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 35627/1138 | stop=off
+behavior-mm-contrarian-on,77,2026-12-03 17:26:47.245,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 43306/1134 | stop=off
+behavior-mm-contrarian-on,77,2026-12-03 17:26:47.246,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.78 / ask 155.82 (half-spread 0.02, inventory -80, sentiment -0.04 shifts centre to 155.64)"
+behavior-mm-contrarian-on,78,2026-12-03 17:26:47.246,contrarian#1,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-contrarian-on,78,2026-12-03 17:26:47.247,contrarian#2,SELL,21,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-contrarian-on,78,2026-12-03 17:26:47.247,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-contrarian-on,78,2026-12-03 17:26:47.247,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-contrarian-on,78,2026-12-03 17:26:47.248,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.17 / ask 154.21 (half-spread 0.02, inventory -60, sentiment -0.03 shifts centre to 154.07)"
+behavior-mm-contrarian-on,79,2026-12-03 17:26:47.248,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0023 | turnover 27225/1184 | stop=off
+behavior-mm-contrarian-on,79,2026-12-03 17:26:47.248,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0023 | turnover 21344/1185 | stop=off
+behavior-mm-contrarian-on,79,2026-12-03 17:26:47.248,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0023 | turnover 39479/1177 | stop=off
+behavior-mm-contrarian-on,79,2026-12-03 17:26:47.250,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0023 | turnover 47158/1173 | stop=off
+behavior-mm-contrarian-on,79,2026-12-03 17:26:47.250,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.01 / ask 155.05 (half-spread 0.02, inventory -60, sentiment -0.03 shifts centre to 154.91)"
+behavior-mm-contrarian-on,80,2026-12-03 17:26:47.250,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0010 | turnover 27225/1206 | stop=off
+behavior-mm-contrarian-on,80,2026-12-03 17:26:47.250,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0010 | turnover 21344/1205 | stop=off
+behavior-mm-contrarian-on,80,2026-12-03 17:26:47.251,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0010 | turnover 39479/1198 | stop=off
+behavior-mm-contrarian-on,80,2026-12-03 17:26:47.251,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0010 | turnover 47158/1193 | stop=off
+behavior-mm-contrarian-on,80,2026-12-03 17:26:47.251,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.56 / ask 157.60 (half-spread 0.02, inventory -80, sentiment -0.03 shifts centre to 157.42)"
+behavior-mm-contrarian-on,81,2026-12-03 17:26:47.251,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0002 | turnover 27225/1226 | stop=off
+behavior-mm-contrarian-on,81,2026-12-03 17:26:47.252,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0002 | turnover 21344/1225 | stop=off
+behavior-mm-contrarian-on,81,2026-12-03 17:26:47.252,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0002 | turnover 39479/1218 | stop=off
+behavior-mm-contrarian-on,81,2026-12-03 17:26:47.252,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0002 | turnover 47158/1214 | stop=off
+behavior-mm-contrarian-on,81,2026-12-03 17:26:47.253,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.90 / ask 158.94 (half-spread 0.02, inventory -60, sentiment -0.02 shifts centre to 158.80)"
+behavior-mm-contrarian-on,82,2026-12-03 17:26:47.253,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 27225/1246 | stop=off
+behavior-mm-contrarian-on,82,2026-12-03 17:26:47.253,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 21344/1245 | stop=off
+behavior-mm-contrarian-on,82,2026-12-03 17:26:47.253,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 39479/1238 | stop=off
+behavior-mm-contrarian-on,82,2026-12-03 17:26:47.254,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0005 | turnover 47158/1233 | stop=off
+behavior-mm-contrarian-on,82,2026-12-03 17:26:47.254,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.40 / ask 158.44 (half-spread 0.02, inventory -40, sentiment -0.02 shifts centre to 158.34)"
+behavior-mm-contrarian-on,83,2026-12-03 17:26:47.255,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0010 | turnover 27225/1266 | stop=off
+behavior-mm-contrarian-on,83,2026-12-03 17:26:47.255,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0010 | turnover 21344/1265 | stop=off
+behavior-mm-contrarian-on,83,2026-12-03 17:26:47.255,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0010 | turnover 39479/1258 | stop=off
+behavior-mm-contrarian-on,83,2026-12-03 17:26:47.256,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0010 | turnover 47158/1253 | stop=off
+behavior-mm-contrarian-on,83,2026-12-03 17:26:47.256,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.18 / ask 161.22 (half-spread 0.02, inventory -20, sentiment -0.02 shifts centre to 161.16)"
+behavior-mm-contrarian-on,84,2026-12-03 17:26:47.256,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0032 | turnover 27225/1287 | stop=off
+behavior-mm-contrarian-on,84,2026-12-03 17:26:47.256,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0032 | turnover 21344/1285 | stop=off
+behavior-mm-contrarian-on,84,2026-12-03 17:26:47.257,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0032 | turnover 39479/1278 | stop=off
+behavior-mm-contrarian-on,84,2026-12-03 17:26:47.257,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0032 | turnover 47158/1273 | stop=off
+behavior-mm-contrarian-on,84,2026-12-03 17:26:47.257,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.33 / ask 163.37 (half-spread 0.02, inventory 0, sentiment -0.02 shifts centre to 163.35)"
+behavior-mm-contrarian-on,85,2026-12-03 17:26:47.257,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0036 | turnover 27225/1307 | stop=off
+behavior-mm-contrarian-on,85,2026-12-03 17:26:47.257,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0036 | turnover 21344/1305 | stop=off
+behavior-mm-contrarian-on,85,2026-12-03 17:26:47.258,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0036 | turnover 39479/1298 | stop=off
+behavior-mm-contrarian-on,85,2026-12-03 17:26:47.258,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0036 | turnover 47158/1293 | stop=off
+behavior-mm-contrarian-on,85,2026-12-03 17:26:47.258,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.07 / ask 164.11 (half-spread 0.02, inventory 0, sentiment -0.02 shifts centre to 164.09)"
+behavior-mm-contrarian-on,86,2026-12-03 17:26:47.258,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 27225/1327 | stop=off
+behavior-mm-contrarian-on,86,2026-12-03 17:26:47.258,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 21344/1325 | stop=off
+behavior-mm-contrarian-on,86,2026-12-03 17:26:47.258,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 39479/1318 | stop=off
+behavior-mm-contrarian-on,86,2026-12-03 17:26:47.259,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0048 | turnover 47158/1313 | stop=off
+behavior-mm-contrarian-on,86,2026-12-03 17:26:47.259,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.35 / ask 166.39 (half-spread 0.02, inventory 0, sentiment -0.01 shifts centre to 166.37)"
+behavior-mm-contrarian-on,87,2026-12-03 17:26:47.259,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 27225/1347 | stop=off
+behavior-mm-contrarian-on,87,2026-12-03 17:26:47.259,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 21344/1345 | stop=off
+behavior-mm-contrarian-on,87,2026-12-03 17:26:47.259,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 39479/1338 | stop=off
+behavior-mm-contrarian-on,87,2026-12-03 17:26:47.260,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0022 | turnover 47158/1333 | stop=off
+behavior-mm-contrarian-on,87,2026-12-03 17:26:47.260,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.45 / ask 161.49 (half-spread 0.02, inventory 0, sentiment -0.43 shifts centre to 161.47)"
+behavior-mm-contrarian-on,88,2026-12-03 17:26:47.260,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 27225/1367 | stop=off
+behavior-mm-contrarian-on,88,2026-12-03 17:26:47.260,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 21344/1366 | stop=off
+behavior-mm-contrarian-on,88,2026-12-03 17:26:47.260,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 39479/1358 | stop=off
+behavior-mm-contrarian-on,88,2026-12-03 17:26:47.260,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 47158/1353 | stop=off
+behavior-mm-contrarian-on,88,2026-12-03 17:26:47.261,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.01 / ask 163.05 (half-spread 0.02, inventory -20, sentiment -0.39 shifts centre to 162.99)"
+behavior-mm-contrarian-on,89,2026-12-03 17:26:47.261,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 27225/1387 | stop=off
+behavior-mm-contrarian-on,89,2026-12-03 17:26:47.261,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 21344/1386 | stop=off
+behavior-mm-contrarian-on,89,2026-12-03 17:26:47.261,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 39479/1378 | stop=off
+behavior-mm-contrarian-on,89,2026-12-03 17:26:47.262,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0020 | turnover 47158/1373 | stop=off
+behavior-mm-contrarian-on,89,2026-12-03 17:26:47.262,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.94 / ask 162.98 (half-spread 0.02, inventory -20, sentiment -0.35 shifts centre to 162.92)"
+behavior-mm-contrarian-on,90,2026-12-03 17:26:47.262,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0024 | turnover 27225/1407 | stop=off
+behavior-mm-contrarian-on,90,2026-12-03 17:26:47.262,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0024 | turnover 21344/1406 | stop=off
+behavior-mm-contrarian-on,90,2026-12-03 17:26:47.262,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0024 | turnover 39479/1397 | stop=off
+behavior-mm-contrarian-on,90,2026-12-03 17:26:47.263,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0024 | turnover 47158/1392 | stop=off
+behavior-mm-contrarian-on,90,2026-12-03 17:26:47.263,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.73 / ask 163.77 (half-spread 0.02, inventory -20, sentiment -0.31 shifts centre to 163.71)"
+behavior-mm-contrarian-on,91,2026-12-03 17:26:47.263,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0021 | turnover 27225/1427 | stop=off
+behavior-mm-contrarian-on,91,2026-12-03 17:26:47.263,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0021 | turnover 21344/1426 | stop=off
+behavior-mm-contrarian-on,91,2026-12-03 17:26:47.264,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0021 | turnover 39479/1417 | stop=off
+behavior-mm-contrarian-on,91,2026-12-03 17:26:47.264,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0021 | turnover 47158/1412 | stop=off
+behavior-mm-contrarian-on,91,2026-12-03 17:26:47.264,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.09 / ask 163.13 (half-spread 0.02, inventory 0, sentiment -0.28 shifts centre to 163.11)"
+behavior-mm-contrarian-on,92,2026-12-03 17:26:47.264,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0031 | turnover 27225/1448 | stop=off
+behavior-mm-contrarian-on,92,2026-12-03 17:26:47.264,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0031 | turnover 21344/1446 | stop=off
+behavior-mm-contrarian-on,92,2026-12-03 17:26:47.265,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0031 | turnover 39479/1437 | stop=off
+behavior-mm-contrarian-on,92,2026-12-03 17:26:47.265,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0031 | turnover 47158/1432 | stop=off
+behavior-mm-contrarian-on,92,2026-12-03 17:26:47.265,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.02 / ask 163.06 (half-spread 0.02, inventory 0, sentiment -0.25 shifts centre to 163.04)"
+behavior-mm-contrarian-on,93,2026-12-03 17:26:47.265,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 27225/1468 | stop=off
+behavior-mm-contrarian-on,93,2026-12-03 17:26:47.265,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 21344/1466 | stop=off
+behavior-mm-contrarian-on,93,2026-12-03 17:26:47.266,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 39479/1457 | stop=off
+behavior-mm-contrarian-on,93,2026-12-03 17:26:47.266,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 47158/1452 | stop=off
+behavior-mm-contrarian-on,93,2026-12-03 17:26:47.266,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.49 / ask 160.53 (half-spread 0.02, inventory 0, sentiment -0.23 shifts centre to 160.51)"
+behavior-mm-contrarian-on,94,2026-12-03 17:26:47.267,contrarian#1,SELL,20,0.65,trim: combinedSignal=-0.0085 < -0.004
+behavior-mm-contrarian-on,94,2026-12-03 17:26:47.267,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0085 | turnover 21344/1486 | stop=off
+behavior-mm-contrarian-on,94,2026-12-03 17:26:47.267,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0085 | turnover 39479/1477 | stop=off
+behavior-mm-contrarian-on,94,2026-12-03 17:26:47.268,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0085 < -0.004
+behavior-mm-contrarian-on,94,2026-12-03 17:26:47.268,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.06 / ask 160.10 (half-spread 0.02, inventory -20, sentiment -0.20 shifts centre to 160.04)"
+behavior-mm-contrarian-on,95,2026-12-03 17:26:47.268,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0096 | turnover 30427/1508 | stop=off
+behavior-mm-contrarian-on,95,2026-12-03 17:26:47.268,contrarian#2,SELL,24,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-mm-contrarian-on,95,2026-12-03 17:26:47.268,contrarian#3,SELL,9,0.65,trim: combinedSignal=-0.0096 < -0.004
+behavior-mm-contrarian-on,95,2026-12-03 17:26:47.270,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0096 | turnover 50360/1492 | stop=off
+behavior-mm-contrarian-on,95,2026-12-03 17:26:47.270,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.29 / ask 162.33 (half-spread 0.02, inventory -40, sentiment -0.18 shifts centre to 162.23)"
+behavior-mm-contrarian-on,96,2026-12-03 17:26:47.271,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0108 | turnover 30427/1528 | stop=off
+behavior-mm-contrarian-on,96,2026-12-03 17:26:47.271,contrarian#2,SELL,7,0.65,trim: combinedSignal=-0.0108 < -0.004
+behavior-mm-contrarian-on,96,2026-12-03 17:26:47.271,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0108 | turnover 40939/1517 | stop=off
+behavior-mm-contrarian-on,96,2026-12-03 17:26:47.271,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0108 | turnover 50360/1511 | stop=off
+behavior-mm-contrarian-on,96,2026-12-03 17:26:47.272,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.57 / ask 164.61 (half-spread 0.02, inventory -20, sentiment -0.17 shifts centre to 164.55)"
+behavior-mm-contrarian-on,97,2026-12-03 17:26:47.272,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0040 | turnover 30427/1549 | stop=off
+behavior-mm-contrarian-on,97,2026-12-03 17:26:47.272,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0040 | turnover 26391/1547 | stop=off
+behavior-mm-contrarian-on,97,2026-12-03 17:26:47.272,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0040 | turnover 40939/1537 | stop=off
+behavior-mm-contrarian-on,97,2026-12-03 17:26:47.272,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0040 | turnover 50360/1531 | stop=off
+behavior-mm-contrarian-on,97,2026-12-03 17:26:47.273,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.77 / ask 166.81 (half-spread 0.02, inventory -13, sentiment -0.15 shifts centre to 166.77)"
+behavior-mm-contrarian-on,98,2026-12-03 17:26:47.273,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 30427/1569 | stop=off
+behavior-mm-contrarian-on,98,2026-12-03 17:26:47.273,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 26391/1567 | stop=off
+behavior-mm-contrarian-on,98,2026-12-03 17:26:47.273,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 40939/1557 | stop=off
+behavior-mm-contrarian-on,98,2026-12-03 17:26:47.273,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 50360/1551 | stop=off
+behavior-mm-contrarian-on,98,2026-12-03 17:26:47.273,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.72 / ask 165.76 (half-spread 0.02, inventory -13, sentiment -0.13 shifts centre to 165.71)"
+behavior-mm-contrarian-on,99,2026-12-03 17:26:47.274,contrarian#1,SELL,13,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-contrarian-on,99,2026-12-03 17:26:47.274,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0089 | turnover 26391/1587 | stop=off
+behavior-mm-contrarian-on,99,2026-12-03 17:26:47.274,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0089 | turnover 40939/1577 | stop=off
+behavior-mm-contrarian-on,99,2026-12-03 17:26:47.274,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0089 | turnover 50360/1571 | stop=off
+behavior-mm-contrarian-on,99,2026-12-03 17:26:47.275,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.90 / ask 160.94 (half-spread 0.02, inventory -13, sentiment -0.12 shifts centre to 160.89)"
+behavior-mm-contrarian-on,100,2026-12-03 17:26:47.275,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0079 | turnover 32519/1608 | stop=off
+behavior-mm-contrarian-on,100,2026-12-03 17:26:47.275,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0079 < -0.004
+behavior-mm-contrarian-on,100,2026-12-03 17:26:47.275,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0079 | turnover 40939/1597 | stop=off
+behavior-mm-contrarian-on,100,2026-12-03 17:26:47.276,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0079 < -0.004
+behavior-mm-contrarian-on,100,2026-12-03 17:26:47.276,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.18 / ask 171.22 (half-spread 0.02, inventory -33, sentiment +0.39 shifts centre to 171.14)"
+behavior-mm-contrarian-on,101,2026-12-03 17:26:47.280,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 32519/1628 | stop=off
+behavior-mm-contrarian-on,101,2026-12-03 17:26:47.280,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,101,2026-12-03 17:26:47.280,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 40939/1617 | stop=off
+behavior-mm-contrarian-on,101,2026-12-03 17:26:47.280,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,101,2026-12-03 17:26:47.281,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.79 / ask 171.83 (half-spread 0.02, inventory -33, sentiment +0.35 shifts centre to 171.75)"
+behavior-mm-contrarian-on,102,2026-12-03 17:26:47.281,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0066 | turnover 32519/1648 | stop=off
+behavior-mm-contrarian-on,102,2026-12-03 17:26:47.281,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-mm-contrarian-on,102,2026-12-03 17:26:47.281,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0066 | turnover 40939/1637 | stop=off
+behavior-mm-contrarian-on,102,2026-12-03 17:26:47.281,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-mm-contrarian-on,102,2026-12-03 17:26:47.282,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.82 / ask 171.86 (half-spread 0.02, inventory -33, sentiment +0.32 shifts centre to 171.78)"
+behavior-mm-contrarian-on,103,2026-12-03 17:26:47.282,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0067 | turnover 32519/1668 | stop=off
+behavior-mm-contrarian-on,103,2026-12-03 17:26:47.282,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0067 < -0.004
+behavior-mm-contrarian-on,103,2026-12-03 17:26:47.282,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0067 | turnover 40939/1657 | stop=off
+behavior-mm-contrarian-on,103,2026-12-03 17:26:47.283,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0067 < -0.004
+behavior-mm-contrarian-on,103,2026-12-03 17:26:47.283,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.11 / ask 172.15 (half-spread 0.02, inventory -33, sentiment +0.29 shifts centre to 172.07)"
+behavior-mm-contrarian-on,104,2026-12-03 17:26:47.283,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0072 | turnover 32519/1688 | stop=off
+behavior-mm-contrarian-on,104,2026-12-03 17:26:47.283,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-contrarian-on,104,2026-12-03 17:26:47.284,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0072 | turnover 40939/1677 | stop=off
+behavior-mm-contrarian-on,104,2026-12-03 17:26:47.284,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-contrarian-on,104,2026-12-03 17:26:47.284,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.97 / ask 173.01 (half-spread 0.02, inventory -33, sentiment +0.26 shifts centre to 172.93)"
+behavior-mm-contrarian-on,105,2026-12-03 17:26:47.284,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 32519/1708 | stop=off
+behavior-mm-contrarian-on,105,2026-12-03 17:26:47.285,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,105,2026-12-03 17:26:47.285,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 40939/1697 | stop=off
+behavior-mm-contrarian-on,105,2026-12-03 17:26:47.285,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,105,2026-12-03 17:26:47.285,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.68 / ask 171.72 (half-spread 0.02, inventory -33, sentiment +0.23 shifts centre to 171.63)"
+behavior-mm-contrarian-on,106,2026-12-03 17:26:47.285,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0069 | turnover 32519/1729 | stop=off
+behavior-mm-contrarian-on,106,2026-12-03 17:26:47.285,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,106,2026-12-03 17:26:47.286,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0069 | turnover 40939/1717 | stop=off
+behavior-mm-contrarian-on,106,2026-12-03 17:26:47.286,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,106,2026-12-03 17:26:47.286,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.37 / ask 172.41 (half-spread 0.02, inventory -33, sentiment +0.21 shifts centre to 172.32)"
+behavior-mm-contrarian-on,107,2026-12-03 17:26:47.286,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0076 | turnover 32519/1749 | stop=off
+behavior-mm-contrarian-on,107,2026-12-03 17:26:47.286,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-contrarian-on,107,2026-12-03 17:26:47.287,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0076 | turnover 40939/1737 | stop=off
+behavior-mm-contrarian-on,107,2026-12-03 17:26:47.287,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-contrarian-on,107,2026-12-03 17:26:47.287,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.91 / ask 171.95 (half-spread 0.02, inventory -33, sentiment +0.19 shifts centre to 171.87)"
+behavior-mm-contrarian-on,108,2026-12-03 17:26:47.287,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0078 | turnover 32519/1769 | stop=off
+behavior-mm-contrarian-on,108,2026-12-03 17:26:47.287,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-mm-contrarian-on,108,2026-12-03 17:26:47.288,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0078 | turnover 40939/1757 | stop=off
+behavior-mm-contrarian-on,108,2026-12-03 17:26:47.288,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-mm-contrarian-on,108,2026-12-03 17:26:47.288,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.16 / ask 172.20 (half-spread 0.02, inventory -33, sentiment +0.17 shifts centre to 172.11)"
+behavior-mm-contrarian-on,109,2026-12-03 17:26:47.288,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0066 | turnover 32519/1789 | stop=off
+behavior-mm-contrarian-on,109,2026-12-03 17:26:47.288,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-mm-contrarian-on,109,2026-12-03 17:26:47.288,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0066 | turnover 40939/1777 | stop=off
+behavior-mm-contrarian-on,109,2026-12-03 17:26:47.288,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0066 < -0.004
+behavior-mm-contrarian-on,109,2026-12-03 17:26:47.290,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.74 / ask 171.78 (half-spread 0.02, inventory -33, sentiment +0.15 shifts centre to 171.70)"
+behavior-mm-contrarian-on,110,2026-12-03 17:26:47.290,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0127 | turnover 32519/1809 | stop=off
+behavior-mm-contrarian-on,110,2026-12-03 17:26:47.290,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0127 < -0.004
+behavior-mm-contrarian-on,110,2026-12-03 17:26:47.290,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0127 | turnover 40939/1797 | stop=off
+behavior-mm-contrarian-on,110,2026-12-03 17:26:47.290,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0127 < -0.004
+behavior-mm-contrarian-on,110,2026-12-03 17:26:47.291,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 168.18 / ask 168.22 (half-spread 0.02, inventory -33, sentiment +0.14 shifts centre to 168.13)"
+behavior-mm-contrarian-on,111,2026-12-03 17:26:47.291,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0110 | turnover 32519/1829 | stop=off
+behavior-mm-contrarian-on,111,2026-12-03 17:26:47.291,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0110 < -0.004
+behavior-mm-contrarian-on,111,2026-12-03 17:26:47.291,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0110 | turnover 40939/1817 | stop=off
+behavior-mm-contrarian-on,111,2026-12-03 17:26:47.291,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0110 < -0.004
+behavior-mm-contrarian-on,111,2026-12-03 17:26:47.292,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.09 / ask 165.13 (half-spread 0.02, inventory -33, sentiment +0.12 shifts centre to 165.05)"
+behavior-mm-contrarian-on,112,2026-12-03 17:26:47.292,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0113 | turnover 32519/1849 | stop=off
+behavior-mm-contrarian-on,112,2026-12-03 17:26:47.292,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0113 < -0.004
+behavior-mm-contrarian-on,112,2026-12-03 17:26:47.292,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0113 | turnover 40939/1837 | stop=off
+behavior-mm-contrarian-on,112,2026-12-03 17:26:47.293,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0113 < -0.004
+behavior-mm-contrarian-on,112,2026-12-03 17:26:47.293,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.49 / ask 165.53 (half-spread 0.02, inventory -33, sentiment +0.11 shifts centre to 165.44)"
+behavior-mm-contrarian-on,113,2026-12-03 17:26:47.293,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0114 | turnover 32519/1869 | stop=off
+behavior-mm-contrarian-on,113,2026-12-03 17:26:47.293,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0114 < -0.004
+behavior-mm-contrarian-on,113,2026-12-03 17:26:47.294,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0114 | turnover 40939/1857 | stop=off
+behavior-mm-contrarian-on,113,2026-12-03 17:26:47.294,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0114 < -0.004
+behavior-mm-contrarian-on,113,2026-12-03 17:26:47.294,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 165.74 / ask 165.78 (half-spread 0.02, inventory -33, sentiment +0.10 shifts centre to 165.69)"
+behavior-mm-contrarian-on,114,2026-12-03 17:26:47.294,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0105 | turnover 32519/1889 | stop=off
+behavior-mm-contrarian-on,114,2026-12-03 17:26:47.294,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0105 < -0.004
+behavior-mm-contrarian-on,114,2026-12-03 17:26:47.294,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0105 | turnover 40939/1877 | stop=off
+behavior-mm-contrarian-on,114,2026-12-03 17:26:47.295,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0105 < -0.004
+behavior-mm-contrarian-on,114,2026-12-03 17:26:47.295,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 166.02 / ask 166.06 (half-spread 0.02, inventory -33, sentiment +0.09 shifts centre to 165.98)"
+behavior-mm-contrarian-on,125,2026-12-03 17:26:47.295,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0042 | turnover 32519/1909 | stop=off
+behavior-mm-contrarian-on,125,2026-12-03 17:26:47.295,contrarian#2,SELL,13,0.65,trim: combinedSignal=-0.0042 < -0.004
+behavior-mm-contrarian-on,125,2026-12-03 17:26:47.296,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0042 | turnover 40939/1897 | stop=off
+behavior-mm-contrarian-on,125,2026-12-03 17:26:47.296,contrarian#4,SELL,20,0.65,trim: combinedSignal=-0.0042 < -0.004
+behavior-mm-contrarian-on,125,2026-12-03 17:26:47.297,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 164.15 / ask 164.19 (half-spread 0.02, inventory -33, sentiment +0.17 shifts centre to 164.10)"
+behavior-mm-contrarian-on,126,2026-12-03 17:26:47.297,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-contrarian-on,126,2026-12-03 17:26:47.298,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0099 | turnover 61656/1930 | stop=off
+behavior-mm-contrarian-on,126,2026-12-03 17:26:47.298,contrarian#3,SELL,24,0.65,trim: combinedSignal=-0.0099 < -0.004
+behavior-mm-contrarian-on,126,2026-12-03 17:26:47.298,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0099 | turnover 104613/1910 | stop=off
+behavior-mm-contrarian-on,126,2026-12-03 17:26:47.299,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 162.94 / ask 162.98 (half-spread 0.02, inventory -33, sentiment +0.15 shifts centre to 162.90)"
+behavior-mm-contrarian-on,127,2026-12-03 17:26:47.299,contrarian#1,SELL,6,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,127,2026-12-03 17:26:47.299,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 61656/1950 | stop=off
+behavior-mm-contrarian-on,127,2026-12-03 17:26:47.299,contrarian#3,SELL,6,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,127,2026-12-03 17:26:47.300,contrarian#4,SELL,21,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,127,2026-12-03 17:26:47.300,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.81 / ask 158.85 (half-spread 0.02, inventory -13, sentiment -0.22 shifts centre to 158.80)"
+behavior-mm-contrarian-on,128,2026-12-03 17:26:47.300,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 37381/1969 | stop=off
+behavior-mm-contrarian-on,128,2026-12-03 17:26:47.301,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-contrarian-on,128,2026-12-03 17:26:47.301,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 45801/1955 | stop=off
+behavior-mm-contrarian-on,128,2026-12-03 17:26:47.301,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 107950/1949 | stop=off
+behavior-mm-contrarian-on,128,2026-12-03 17:26:47.302,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.14 / ask 158.18 (half-spread 0.02, inventory -33, sentiment -0.20 shifts centre to 158.09)"
+behavior-mm-contrarian-on,129,2026-12-03 17:26:47.303,contrarian#1,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-contrarian-on,129,2026-12-03 17:26:47.303,contrarian#2,SELL,6,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-contrarian-on,129,2026-12-03 17:26:47.303,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-contrarian-on,129,2026-12-03 17:26:47.304,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-contrarian-on,129,2026-12-03 17:26:47.304,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.17 / ask 158.21 (half-spread 0.02, inventory -33, sentiment -0.18 shifts centre to 158.13)"
+behavior-mm-contrarian-on,130,2026-12-03 17:26:47.305,contrarian#1,SELL,5,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-contrarian-on,130,2026-12-03 17:26:47.305,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0072 | turnover 66559/2011 | stop=off
+behavior-mm-contrarian-on,130,2026-12-03 17:26:47.306,contrarian#3,SELL,5,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-contrarian-on,130,2026-12-03 17:26:47.306,contrarian#4,SELL,5,0.65,trim: combinedSignal=-0.0072 < -0.004
+behavior-mm-contrarian-on,130,2026-12-03 17:26:47.307,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.73 / ask 157.77 (half-spread 0.02, inventory -33, sentiment -0.16 shifts centre to 157.68)"
+behavior-mm-contrarian-on,131,2026-12-03 17:26:47.307,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 42124/2028 | stop=off
+behavior-mm-contrarian-on,131,2026-12-03 17:26:47.307,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-contrarian-on,131,2026-12-03 17:26:47.308,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 50544/2013 | stop=off
+behavior-mm-contrarian-on,131,2026-12-03 17:26:47.308,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 112693/2007 | stop=off
+behavior-mm-contrarian-on,131,2026-12-03 17:26:47.308,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.50 / ask 159.54 (half-spread 0.02, inventory -51, sentiment -0.14 shifts centre to 159.42)"
+behavior-mm-contrarian-on,132,2026-12-03 17:26:47.308,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-contrarian-on,132,2026-12-03 17:26:47.308,contrarian#2,SELL,6,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-contrarian-on,132,2026-12-03 17:26:47.310,contrarian#3,SELL,24,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-contrarian-on,132,2026-12-03 17:26:47.310,contrarian#4,SELL,4,0.65,trim: combinedSignal=-0.0091 < -0.004
+behavior-mm-contrarian-on,132,2026-12-03 17:26:47.310,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.44 / ask 161.48 (half-spread 0.02, inventory -71, sentiment -0.13 shifts centre to 161.32)"
+behavior-mm-contrarian-on,133,2026-12-03 17:26:47.310,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 45996/2069 | stop=off
+behavior-mm-contrarian-on,133,2026-12-03 17:26:47.311,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 71513/2072 | stop=off
+behavior-mm-contrarian-on,133,2026-12-03 17:26:47.311,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 54417/2052 | stop=off
+behavior-mm-contrarian-on,133,2026-12-03 17:26:47.311,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0001 | turnover 113338/2047 | stop=off
+behavior-mm-contrarian-on,133,2026-12-03 17:26:47.312,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.56 / ask 159.60 (half-spread 0.02, inventory -51, sentiment -0.12 shifts centre to 159.47)"
+behavior-mm-contrarian-on,134,2026-12-03 17:26:47.312,contrarian#1,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,134,2026-12-03 17:26:47.312,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0080 | turnover 71513/2092 | stop=off
+behavior-mm-contrarian-on,134,2026-12-03 17:26:47.313,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,134,2026-12-03 17:26:47.313,contrarian#4,SELL,24,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,134,2026-12-03 17:26:47.313,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.31 / ask 159.35 (half-spread 0.02, inventory -51, sentiment -0.11 shifts centre to 159.23)"
+behavior-mm-contrarian-on,135,2026-12-03 17:26:47.314,contrarian#1,SELL,12,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-contrarian-on,135,2026-12-03 17:26:47.314,contrarian#2,SELL,4,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-contrarian-on,135,2026-12-03 17:26:47.314,contrarian#3,SELL,24,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-contrarian-on,135,2026-12-03 17:26:47.314,contrarian#4,SELL,5,0.65,trim: combinedSignal=-0.0089 < -0.004
+behavior-mm-contrarian-on,135,2026-12-03 17:26:47.315,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.96 / ask 161.00 (half-spread 0.02, inventory -51, sentiment -0.10 shifts centre to 160.88)"
+behavior-mm-contrarian-on,136,2026-12-03 17:26:47.315,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0090 | turnover 51909/2129 | stop=off
+behavior-mm-contrarian-on,136,2026-12-03 17:26:47.316,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0090 | turnover 72157/2132 | stop=off
+behavior-mm-contrarian-on,136,2026-12-03 17:26:47.316,contrarian#3,SELL,6,0.65,trim: combinedSignal=-0.0090 < -0.004
+behavior-mm-contrarian-on,136,2026-12-03 17:26:47.316,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0090 | turnover 117965/2106 | stop=off
+behavior-mm-contrarian-on,136,2026-12-03 17:26:47.316,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 161.06 / ask 161.10 (half-spread 0.02, inventory -31, sentiment -0.09 shifts centre to 161.01)"
+behavior-mm-contrarian-on,137,2026-12-03 17:26:47.317,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0081 < -0.004
+behavior-mm-contrarian-on,137,2026-12-03 17:26:47.317,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 72157/2152 | stop=off
+behavior-mm-contrarian-on,137,2026-12-03 17:26:47.317,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 63226/2132 | stop=off
+behavior-mm-contrarian-on,137,2026-12-03 17:26:47.317,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0081 | turnover 117965/2126 | stop=off
+behavior-mm-contrarian-on,137,2026-12-03 17:26:47.318,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.59 / ask 169.63 (half-spread 0.02, inventory -31, sentiment +0.42 shifts centre to 169.55)"
+behavior-mm-contrarian-on,138,2026-12-03 17:26:47.318,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0057 < -0.004
+behavior-mm-contrarian-on,138,2026-12-03 17:26:47.318,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0057 | turnover 72157/2172 | stop=off
+behavior-mm-contrarian-on,138,2026-12-03 17:26:47.318,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0057 | turnover 63226/2152 | stop=off
+behavior-mm-contrarian-on,138,2026-12-03 17:26:47.319,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0057 | turnover 117965/2146 | stop=off
+behavior-mm-contrarian-on,138,2026-12-03 17:26:47.319,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 170.15 / ask 170.19 (half-spread 0.02, inventory -31, sentiment +0.38 shifts centre to 170.10)"
+behavior-mm-contrarian-on,139,2026-12-03 17:26:47.319,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0063 < -0.004
+behavior-mm-contrarian-on,139,2026-12-03 17:26:47.319,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 72157/2193 | stop=off
+behavior-mm-contrarian-on,139,2026-12-03 17:26:47.319,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 63226/2172 | stop=off
+behavior-mm-contrarian-on,139,2026-12-03 17:26:47.320,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 117965/2166 | stop=off
+behavior-mm-contrarian-on,139,2026-12-03 17:26:47.320,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.39 / ask 171.44 (half-spread 0.02, inventory -31, sentiment +0.34 shifts centre to 171.35)"
+behavior-mm-contrarian-on,140,2026-12-03 17:26:47.320,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0063 < -0.004
+behavior-mm-contrarian-on,140,2026-12-03 17:26:47.320,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 72157/2213 | stop=off
+behavior-mm-contrarian-on,140,2026-12-03 17:26:47.320,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 63226/2191 | stop=off
+behavior-mm-contrarian-on,140,2026-12-03 17:26:47.320,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0063 | turnover 117965/2186 | stop=off
+behavior-mm-contrarian-on,140,2026-12-03 17:26:47.320,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.35 / ask 171.40 (half-spread 0.02, inventory -31, sentiment +0.31 shifts centre to 171.31)"
+behavior-mm-contrarian-on,141,2026-12-03 17:26:47.321,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0078 < -0.004
+behavior-mm-contrarian-on,141,2026-12-03 17:26:47.321,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0078 | turnover 72157/2233 | stop=off
+behavior-mm-contrarian-on,141,2026-12-03 17:26:47.321,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0078 | turnover 63226/2211 | stop=off
+behavior-mm-contrarian-on,141,2026-12-03 17:26:47.321,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0078 | turnover 117965/2205 | stop=off
+behavior-mm-contrarian-on,141,2026-12-03 17:26:47.321,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 172.23 / ask 172.28 (half-spread 0.02, inventory -31, sentiment +0.28 shifts centre to 172.19)"
+behavior-mm-contrarian-on,142,2026-12-03 17:26:47.322,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-mm-contrarian-on,142,2026-12-03 17:26:47.322,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 72157/2253 | stop=off
+behavior-mm-contrarian-on,142,2026-12-03 17:26:47.322,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 63226/2231 | stop=off
+behavior-mm-contrarian-on,142,2026-12-03 17:26:47.322,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 117965/2225 | stop=off
+behavior-mm-contrarian-on,142,2026-12-03 17:26:47.323,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 171.60 / ask 171.64 (half-spread 0.02, inventory -31, sentiment +0.25 shifts centre to 171.55)"
+behavior-mm-contrarian-on,143,2026-12-03 17:26:47.323,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,143,2026-12-03 17:26:47.323,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 72157/2273 | stop=off
+behavior-mm-contrarian-on,143,2026-12-03 17:26:47.323,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 63226/2251 | stop=off
+behavior-mm-contrarian-on,143,2026-12-03 17:26:47.323,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0065 | turnover 117965/2245 | stop=off
+behavior-mm-contrarian-on,143,2026-12-03 17:26:47.324,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.69 / ask 169.73 (half-spread 0.02, inventory -31, sentiment +0.22 shifts centre to 169.65)"
+behavior-mm-contrarian-on,144,2026-12-03 17:26:47.324,contrarian#1,SELL,23,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-contrarian-on,144,2026-12-03 17:26:47.324,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0061 | turnover 72157/2293 | stop=off
+behavior-mm-contrarian-on,144,2026-12-03 17:26:47.324,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0061 | turnover 63226/2271 | stop=off
+behavior-mm-contrarian-on,144,2026-12-03 17:26:47.324,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0061 | turnover 117965/2265 | stop=off
+behavior-mm-contrarian-on,144,2026-12-03 17:26:47.325,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 169.08 / ask 169.12 (half-spread 0.02, inventory -31, sentiment +0.20 shifts centre to 169.04)"
+behavior-mm-contrarian-on,145,2026-12-03 17:26:47.325,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0044 < -0.004
+behavior-mm-contrarian-on,145,2026-12-03 17:26:47.325,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0044 | turnover 72157/2313 | stop=off
+behavior-mm-contrarian-on,145,2026-12-03 17:26:47.325,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0044 | turnover 63226/2291 | stop=off
+behavior-mm-contrarian-on,145,2026-12-03 17:26:47.325,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0044 | turnover 117965/2285 | stop=off
+behavior-mm-contrarian-on,145,2026-12-03 17:26:47.325,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.71 / ask 167.75 (half-spread 0.02, inventory -31, sentiment +0.18 shifts centre to 167.66)"
+behavior-mm-contrarian-on,146,2026-12-03 17:26:47.326,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0043 < -0.004
+behavior-mm-contrarian-on,146,2026-12-03 17:26:47.326,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0043 | turnover 72157/2333 | stop=off
+behavior-mm-contrarian-on,146,2026-12-03 17:26:47.326,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0043 | turnover 63226/2311 | stop=off
+behavior-mm-contrarian-on,146,2026-12-03 17:26:47.326,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0043 | turnover 117965/2305 | stop=off
+behavior-mm-contrarian-on,146,2026-12-03 17:26:47.326,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.50 / ask 167.54 (half-spread 0.02, inventory -31, sentiment +0.16 shifts centre to 167.46)"
+behavior-mm-contrarian-on,147,2026-12-03 17:26:47.326,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0134 < -0.004
+behavior-mm-contrarian-on,147,2026-12-03 17:26:47.327,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0134 | turnover 72157/2353 | stop=off
+behavior-mm-contrarian-on,147,2026-12-03 17:26:47.327,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0134 | turnover 63226/2331 | stop=off
+behavior-mm-contrarian-on,147,2026-12-03 17:26:47.327,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0134 | turnover 117965/2325 | stop=off
+behavior-mm-contrarian-on,147,2026-12-03 17:26:47.327,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.64 / ask 167.68 (half-spread 0.02, inventory -31, sentiment +0.15 shifts centre to 167.59)"
+behavior-mm-contrarian-on,148,2026-12-03 17:26:47.327,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0132 < -0.004
+behavior-mm-contrarian-on,148,2026-12-03 17:26:47.328,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0132 | turnover 72157/2374 | stop=off
+behavior-mm-contrarian-on,148,2026-12-03 17:26:47.328,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0132 | turnover 63226/2351 | stop=off
+behavior-mm-contrarian-on,148,2026-12-03 17:26:47.328,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0132 | turnover 117965/2344 | stop=off
+behavior-mm-contrarian-on,148,2026-12-03 17:26:47.328,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 167.25 / ask 167.29 (half-spread 0.02, inventory -31, sentiment +0.13 shifts centre to 167.21)"
+behavior-mm-contrarian-on,149,2026-12-03 17:26:47.328,contrarian#1,SELL,24,0.65,trim: combinedSignal=-0.0103 < -0.004
+behavior-mm-contrarian-on,149,2026-12-03 17:26:47.328,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0103 | turnover 72157/2394 | stop=off
+behavior-mm-contrarian-on,149,2026-12-03 17:26:47.328,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0103 | turnover 63226/2371 | stop=off
+behavior-mm-contrarian-on,149,2026-12-03 17:26:47.330,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0103 | turnover 117965/2364 | stop=off
+behavior-mm-contrarian-on,149,2026-12-03 17:26:47.330,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 163.59 / ask 163.63 (half-spread 0.02, inventory -31, sentiment +0.12 shifts centre to 163.55)"
+behavior-mm-contrarian-on,160,2026-12-03 17:26:47.334,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 103279/2412 | stop=off
+behavior-mm-contrarian-on,160,2026-12-03 17:26:47.334,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 72157/2414 | stop=off
+behavior-mm-contrarian-on,160,2026-12-03 17:26:47.335,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 63226/2391 | stop=off
+behavior-mm-contrarian-on,160,2026-12-03 17:26:47.335,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0034 | turnover 117965/2384 | stop=off
+behavior-mm-contrarian-on,160,2026-12-03 17:26:47.335,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.95 / ask 159.99 (half-spread 0.02, inventory -11, sentiment +0.04 shifts centre to 159.95)"
+behavior-mm-contrarian-on,161,2026-12-03 17:26:47.335,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0076 | turnover 103279/2432 | stop=off
+behavior-mm-contrarian-on,161,2026-12-03 17:26:47.336,contrarian#2,SELL,11,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-contrarian-on,161,2026-12-03 17:26:47.336,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-contrarian-on,161,2026-12-03 17:26:47.337,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0076 < -0.004
+behavior-mm-contrarian-on,161,2026-12-03 17:26:47.337,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.40 / ask 158.44 (half-spread 0.02, inventory -11, sentiment +0.03 shifts centre to 158.40)"
+behavior-mm-contrarian-on,162,2026-12-03 17:26:47.338,contrarian#1,SELL,25,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-contrarian-on,162,2026-12-03 17:26:47.338,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0054 | turnover 73899/2455 | stop=off
+behavior-mm-contrarian-on,162,2026-12-03 17:26:47.339,contrarian#3,SELL,5,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-contrarian-on,162,2026-12-03 17:26:47.339,contrarian#4,SELL,1,0.65,trim: combinedSignal=-0.0054 < -0.004
+behavior-mm-contrarian-on,162,2026-12-03 17:26:47.340,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.25 / ask 156.29 (half-spread 0.02, inventory -11, sentiment +0.03 shifts centre to 156.25)"
+behavior-mm-contrarian-on,163,2026-12-03 17:26:47.340,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0053 | turnover 107185/2471 | stop=off
+behavior-mm-contrarian-on,163,2026-12-03 17:26:47.340,contrarian#2,SELL,26,0.65,trim: combinedSignal=-0.0053 < -0.004
+behavior-mm-contrarian-on,163,2026-12-03 17:26:47.340,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0053 | turnover 67967/2450 | stop=off
+behavior-mm-contrarian-on,163,2026-12-03 17:26:47.341,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0053 | turnover 122081/2441 | stop=off
+behavior-mm-contrarian-on,163,2026-12-03 17:26:47.341,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 154.24 / ask 154.28 (half-spread 0.02, inventory -31, sentiment +0.03 shifts centre to 154.20)"
+behavior-mm-contrarian-on,164,2026-12-03 17:26:47.342,contrarian#1,SELL,25,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,164,2026-12-03 17:26:47.342,contrarian#2,SELL,5,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,164,2026-12-03 17:26:47.342,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,164,2026-12-03 17:26:47.342,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0065 < -0.004
+behavior-mm-contrarian-on,164,2026-12-03 17:26:47.343,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 156.52 / ask 156.56 (half-spread 0.02, inventory -51, sentiment +0.02 shifts centre to 156.44)"
+behavior-mm-contrarian-on,165,2026-12-03 17:26:47.343,contrarian#1,SELL,1,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-contrarian-on,165,2026-12-03 17:26:47.344,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0071 | turnover 78691/2513 | stop=off
+behavior-mm-contrarian-on,165,2026-12-03 17:26:47.344,contrarian#3,SELL,6,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-contrarian-on,165,2026-12-03 17:26:47.344,contrarian#4,SELL,5,0.65,trim: combinedSignal=-0.0071 < -0.004
+behavior-mm-contrarian-on,165,2026-12-03 17:26:47.345,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.51 / ask 157.55 (half-spread 0.02, inventory -43, sentiment +0.02 shifts centre to 157.45)"
+behavior-mm-contrarian-on,166,2026-12-03 17:26:47.345,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0069 | turnover 111254/2533 | stop=off
+behavior-mm-contrarian-on,166,2026-12-03 17:26:47.346,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,166,2026-12-03 17:26:47.346,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0069 | turnover 72822/2507 | stop=off
+behavior-mm-contrarian-on,166,2026-12-03 17:26:47.346,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0069 | turnover 126779/2497 | stop=off
+behavior-mm-contrarian-on,166,2026-12-03 17:26:47.347,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.22 / ask 157.26 (half-spread 0.02, inventory -43, sentiment +0.02 shifts centre to 157.16)"
+behavior-mm-contrarian-on,167,2026-12-03 17:26:47.347,contrarian#1,SELL,17,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,167,2026-12-03 17:26:47.347,contrarian#2,SELL,6,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,167,2026-12-03 17:26:47.347,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,167,2026-12-03 17:26:47.348,contrarian#4,SELL,24,0.65,trim: combinedSignal=-0.0080 < -0.004
+behavior-mm-contrarian-on,167,2026-12-03 17:26:47.348,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 159.27 / ask 159.31 (half-spread 0.02, inventory -63, sentiment +0.02 shifts centre to 159.17)"
+behavior-mm-contrarian-on,168,2026-12-03 17:26:47.348,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 113959/2574 | stop=off
+behavior-mm-contrarian-on,168,2026-12-03 17:26:47.349,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0087 | turnover 83574/2574 | stop=off
+behavior-mm-contrarian-on,168,2026-12-03 17:26:47.349,contrarian#3,SELL,6,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-mm-contrarian-on,168,2026-12-03 17:26:47.349,contrarian#4,SELL,7,0.65,trim: combinedSignal=-0.0087 < -0.004
+behavior-mm-contrarian-on,168,2026-12-03 17:26:47.350,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 160.69 / ask 160.73 (half-spread 0.02, inventory -44, sentiment +0.02 shifts centre to 160.62)"
+behavior-mm-contrarian-on,169,2026-12-03 17:26:47.350,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 113959/2594 | stop=off
+behavior-mm-contrarian-on,169,2026-12-03 17:26:47.351,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0074 < -0.004
+behavior-mm-contrarian-on,169,2026-12-03 17:26:47.351,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 77765/2567 | stop=off
+behavior-mm-contrarian-on,169,2026-12-03 17:26:47.351,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0074 | turnover 131723/2556 | stop=off
+behavior-mm-contrarian-on,169,2026-12-03 17:26:47.352,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.07 / ask 158.11 (half-spread 0.02, inventory -24, sentiment +0.01 shifts centre to 158.04)"
+behavior-mm-contrarian-on,170,2026-12-03 17:26:47.352,contrarian#1,SELL,18,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,170,2026-12-03 17:26:47.353,contrarian#2,SELL,6,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,170,2026-12-03 17:26:47.353,contrarian#3,SELL,13,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,170,2026-12-03 17:26:47.354,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,170,2026-12-03 17:26:47.354,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.21 / ask 157.25 (half-spread 0.02, inventory -24, sentiment +0.01 shifts centre to 157.18)"
+behavior-mm-contrarian-on,171,2026-12-03 17:26:47.355,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 116789/2635 | stop=off
+behavior-mm-contrarian-on,171,2026-12-03 17:26:47.355,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 88468/2634 | stop=off
+behavior-mm-contrarian-on,171,2026-12-03 17:26:47.355,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0075 | turnover 79809/2607 | stop=off
+behavior-mm-contrarian-on,171,2026-12-03 17:26:47.356,contrarian#4,SELL,6,0.65,trim: combinedSignal=-0.0075 < -0.004
+behavior-mm-contrarian-on,171,2026-12-03 17:26:47.356,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 158.31 / ask 158.35 (half-spread 0.02, inventory -26, sentiment +0.01 shifts centre to 158.27)"
+behavior-mm-contrarian-on,172,2026-12-03 17:26:47.357,contrarian#1,SELL,20,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-contrarian-on,172,2026-12-03 17:26:47.357,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-contrarian-on,172,2026-12-03 17:26:47.358,contrarian#3,SELL,20,0.65,trim: combinedSignal=-0.0061 < -0.004
+behavior-mm-contrarian-on,172,2026-12-03 17:26:47.358,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=-0.0061 | turnover 136602/2614 | stop=off
+behavior-mm-contrarian-on,172,2026-12-03 17:26:47.358,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.71 / ask 155.75 (half-spread 0.02, inventory -26, sentiment +0.01 shifts centre to 155.67)"
+behavior-mm-contrarian-on,173,2026-12-03 17:26:47.359,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 119902/2675 | stop=off
+behavior-mm-contrarian-on,173,2026-12-03 17:26:47.359,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 92360/2673 | stop=off
+behavior-mm-contrarian-on,173,2026-12-03 17:26:47.359,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 82922/2645 | stop=off
+behavior-mm-contrarian-on,173,2026-12-03 17:26:47.360,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 136602/2634 | stop=off
+behavior-mm-contrarian-on,173,2026-12-03 17:26:47.360,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 155.79 / ask 155.83 (half-spread 0.02, inventory -46, sentiment +0.01 shifts centre to 155.72)"
+behavior-mm-contrarian-on,174,2026-12-03 17:26:47.360,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 119902/2696 | stop=off
+behavior-mm-contrarian-on,174,2026-12-03 17:26:47.360,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 92360/2693 | stop=off
+behavior-mm-contrarian-on,174,2026-12-03 17:26:47.360,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 82922/2665 | stop=off
+behavior-mm-contrarian-on,174,2026-12-03 17:26:47.360,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0009 | turnover 136602/2655 | stop=off
+behavior-mm-contrarian-on,174,2026-12-03 17:26:47.361,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.70 / ask 157.74 (half-spread 0.02, inventory -66, sentiment +0.01 shifts centre to 157.59)"
+behavior-mm-contrarian-on,175,2026-12-03 17:26:47.361,contrarian#1,SELL,9,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,175,2026-12-03 17:26:47.362,contrarian#2,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,175,2026-12-03 17:26:47.362,contrarian#3,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,175,2026-12-03 17:26:47.362,contrarian#4,SELL,25,0.65,trim: combinedSignal=-0.0069 < -0.004
+behavior-mm-contrarian-on,175,2026-12-03 17:26:47.363,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.17 / ask 157.21 (half-spread 0.02, inventory -46, sentiment +0.01 shifts centre to 157.10)"
+behavior-mm-contrarian-on,176,2026-12-03 17:26:47.363,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 121316/2736 | stop=off
+behavior-mm-contrarian-on,176,2026-12-03 17:26:47.364,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 96288/2733 | stop=off
+behavior-mm-contrarian-on,176,2026-12-03 17:26:47.364,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 86849/2704 | stop=off
+behavior-mm-contrarian-on,176,2026-12-03 17:26:47.364,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0008 | turnover 140530/2694 | stop=off
+behavior-mm-contrarian-on,176,2026-12-03 17:26:47.364,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 157.87 / ask 157.91 (half-spread 0.02, inventory -46, sentiment +0.01 shifts centre to 157.80)"
+behavior-mm-contrarian-on,187,2026-12-03 17:26:47.365,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0037 | turnover 121316/2754 | stop=off
+behavior-mm-contrarian-on,187,2026-12-03 17:26:47.366,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0037 | turnover 96288/2739 | stop=off
+behavior-mm-contrarian-on,187,2026-12-03 17:26:47.366,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0037 | turnover 86849/2712 | stop=off
+behavior-mm-contrarian-on,187,2026-12-03 17:26:47.366,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0037 | turnover 140530/2703 | stop=off
+behavior-mm-contrarian-on,187,2026-12-03 17:26:47.367,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.30 / ask 141.34 (half-spread 0.02, inventory -26, sentiment -0.41 shifts centre to 141.27)"
+behavior-mm-contrarian-on,188,2026-12-03 17:26:47.367,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 121316/2776 | stop=off
+behavior-mm-contrarian-on,188,2026-12-03 17:26:47.367,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 96288/2766 | stop=off
+behavior-mm-contrarian-on,188,2026-12-03 17:26:47.368,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 86849/2736 | stop=off
+behavior-mm-contrarian-on,188,2026-12-03 17:26:47.368,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0031 | turnover 140530/2715 | stop=off
+behavior-mm-contrarian-on,188,2026-12-03 17:26:47.368,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.14 / ask 140.18 (half-spread 0.02, inventory -46, sentiment -0.37 shifts centre to 140.07)"
+behavior-mm-contrarian-on,189,2026-12-03 17:26:47.370,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 121316/2796 | stop=off
+behavior-mm-contrarian-on,189,2026-12-03 17:26:47.370,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 96288/2788 | stop=off
+behavior-mm-contrarian-on,189,2026-12-03 17:26:47.371,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 86849/2757 | stop=off
+behavior-mm-contrarian-on,189,2026-12-03 17:26:47.371,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 140530/2728 | stop=off
+behavior-mm-contrarian-on,189,2026-12-03 17:26:47.371,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.20 / ask 139.24 (half-spread 0.02, inventory -66, sentiment -0.33 shifts centre to 139.09)"
+behavior-mm-contrarian-on,190,2026-12-03 17:26:47.371,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 121316/2817 | stop=off
+behavior-mm-contrarian-on,190,2026-12-03 17:26:47.372,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 96288/2808 | stop=off
+behavior-mm-contrarian-on,190,2026-12-03 17:26:47.372,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 86849/2777 | stop=off
+behavior-mm-contrarian-on,190,2026-12-03 17:26:47.372,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 140530/2738 | stop=off
+behavior-mm-contrarian-on,190,2026-12-03 17:26:47.373,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.58 / ask 136.62 (half-spread 0.02, inventory -86, sentiment -0.30 shifts centre to 136.43)"
+behavior-mm-contrarian-on,191,2026-12-03 17:26:47.373,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0051 | turnover 121316/2837 | stop=off
+behavior-mm-contrarian-on,191,2026-12-03 17:26:47.373,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0051 | turnover 96288/2829 | stop=off
+behavior-mm-contrarian-on,191,2026-12-03 17:26:47.374,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0051 | turnover 86849/2798 | stop=off
+behavior-mm-contrarian-on,191,2026-12-03 17:26:47.374,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0051 | turnover 140530/2757 | stop=off
+behavior-mm-contrarian-on,191,2026-12-03 17:26:47.374,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.48 / ask 136.52 (half-spread 0.02, inventory -106, sentiment -0.27 shifts centre to 136.29)"
+behavior-mm-contrarian-on,192,2026-12-03 17:26:47.375,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 121316/2857 | stop=off
+behavior-mm-contrarian-on,192,2026-12-03 17:26:47.375,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 96288/2851 | stop=off
+behavior-mm-contrarian-on,192,2026-12-03 17:26:47.375,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 86849/2817 | stop=off
+behavior-mm-contrarian-on,192,2026-12-03 17:26:47.375,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0041 | turnover 140530/2781 | stop=off
+behavior-mm-contrarian-on,192,2026-12-03 17:26:47.376,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 138.32 / ask 138.36 (half-spread 0.02, inventory -126, sentiment -0.24 shifts centre to 138.09)"
+behavior-mm-contrarian-on,193,2026-12-03 17:26:47.376,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 121316/2877 | stop=off
+behavior-mm-contrarian-on,193,2026-12-03 17:26:47.376,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 96288/2871 | stop=off
+behavior-mm-contrarian-on,193,2026-12-03 17:26:47.377,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 86849/2833 | stop=off
+behavior-mm-contrarian-on,193,2026-12-03 17:26:47.377,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0050 | turnover 140530/2797 | stop=off
+behavior-mm-contrarian-on,193,2026-12-03 17:26:47.377,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 136.78 / ask 136.82 (half-spread 0.02, inventory -146, sentiment -0.22 shifts centre to 136.50)"
+behavior-mm-contrarian-on,194,2026-12-03 17:26:47.377,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 121316/2897 | stop=off
+behavior-mm-contrarian-on,194,2026-12-03 17:26:47.378,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 96288/2893 | stop=off
+behavior-mm-contrarian-on,194,2026-12-03 17:26:47.378,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 86849/2857 | stop=off
+behavior-mm-contrarian-on,194,2026-12-03 17:26:47.378,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 140530/2822 | stop=off
+behavior-mm-contrarian-on,194,2026-12-03 17:26:47.378,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.30 / ask 139.34 (half-spread 0.02, inventory -166, sentiment -0.20 shifts centre to 138.99)"
+behavior-mm-contrarian-on,195,2026-12-03 17:26:47.379,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0071 | turnover 121316/2917 | stop=off
+behavior-mm-contrarian-on,195,2026-12-03 17:26:47.379,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0071 | turnover 96288/2915 | stop=off
+behavior-mm-contrarian-on,195,2026-12-03 17:26:47.380,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0071 | turnover 86849/2880 | stop=off
+behavior-mm-contrarian-on,195,2026-12-03 17:26:47.380,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0071 | turnover 140530/2848 | stop=off
+behavior-mm-contrarian-on,195,2026-12-03 17:26:47.380,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.03 / ask 143.07 (half-spread 0.02, inventory -186, sentiment +0.23 shifts centre to 142.68)"
+behavior-mm-contrarian-on,196,2026-12-03 17:26:47.380,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0082 | turnover 121316/2941 | stop=off
+behavior-mm-contrarian-on,196,2026-12-03 17:26:47.381,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0082 | turnover 96288/2939 | stop=off
+behavior-mm-contrarian-on,196,2026-12-03 17:26:47.381,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0082 | turnover 86849/2901 | stop=off
+behavior-mm-contrarian-on,196,2026-12-03 17:26:47.381,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0082 | turnover 140530/2866 | stop=off
+behavior-mm-contrarian-on,196,2026-12-03 17:26:47.382,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.03 / ask 144.07 (half-spread 0.02, inventory -166, sentiment +0.21 shifts centre to 143.72)"
+behavior-mm-contrarian-on,197,2026-12-03 17:26:47.382,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 121316/2961 | stop=off
+behavior-mm-contrarian-on,197,2026-12-03 17:26:47.382,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 96288/2957 | stop=off
+behavior-mm-contrarian-on,197,2026-12-03 17:26:47.382,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 86849/2920 | stop=off
+behavior-mm-contrarian-on,197,2026-12-03 17:26:47.382,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 140530/2885 | stop=off
+behavior-mm-contrarian-on,197,2026-12-03 17:26:47.383,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.49 / ask 142.53 (half-spread 0.02, inventory -146, sentiment +0.19 shifts centre to 142.22)"
+behavior-mm-contrarian-on,198,2026-12-03 17:26:47.383,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0091 | turnover 121316/2981 | stop=off
+behavior-mm-contrarian-on,198,2026-12-03 17:26:47.383,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0091 | turnover 96288/2977 | stop=off
+behavior-mm-contrarian-on,198,2026-12-03 17:26:47.383,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0091 | turnover 86849/2940 | stop=off
+behavior-mm-contrarian-on,198,2026-12-03 17:26:47.384,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0091 | turnover 140530/2904 | stop=off
+behavior-mm-contrarian-on,198,2026-12-03 17:26:47.384,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.23 / ask 142.27 (half-spread 0.02, inventory -126, sentiment +0.17 shifts centre to 142.00)"
+behavior-mm-contrarian-on,199,2026-12-03 17:26:47.384,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0094 | turnover 121316/3000 | stop=off
+behavior-mm-contrarian-on,199,2026-12-03 17:26:47.385,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0094 | turnover 96288/2996 | stop=off
+behavior-mm-contrarian-on,199,2026-12-03 17:26:47.385,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0094 | turnover 86849/2959 | stop=off
+behavior-mm-contrarian-on,199,2026-12-03 17:26:47.385,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0094 | turnover 140530/2924 | stop=off
+behavior-mm-contrarian-on,199,2026-12-03 17:26:47.385,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.77 / ask 141.81 (half-spread 0.02, inventory -126, sentiment +0.15 shifts centre to 141.54)"
+behavior-mm-contrarian-on,200,2026-12-03 17:26:47.386,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 121316/3019 | stop=off
+behavior-mm-contrarian-on,200,2026-12-03 17:26:47.386,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 96288/3015 | stop=off
+behavior-mm-contrarian-on,200,2026-12-03 17:26:47.386,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 86849/2979 | stop=off
+behavior-mm-contrarian-on,200,2026-12-03 17:26:47.386,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140530/2944 | stop=off
+behavior-mm-contrarian-on,200,2026-12-03 17:26:47.387,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.79 / ask 140.83 (half-spread 0.02, inventory -126, sentiment +0.14 shifts centre to 140.56)"
+behavior-mm-contrarian-on,201,2026-12-03 17:26:47.391,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 121316/3037 | stop=off
+behavior-mm-contrarian-on,201,2026-12-03 17:26:47.391,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 96288/3033 | stop=off
+behavior-mm-contrarian-on,201,2026-12-03 17:26:47.391,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 86849/2998 | stop=off
+behavior-mm-contrarian-on,201,2026-12-03 17:26:47.392,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 140530/2963 | stop=off
+behavior-mm-contrarian-on,201,2026-12-03 17:26:47.392,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.96 / ask 140.00 (half-spread 0.02, inventory -146, sentiment +0.12 shifts centre to 139.69)"
+behavior-mm-contrarian-on,202,2026-12-03 17:26:47.392,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0108 | turnover 121316/3055 | stop=off
+behavior-mm-contrarian-on,202,2026-12-03 17:26:47.392,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0108 | turnover 96288/3052 | stop=off
+behavior-mm-contrarian-on,202,2026-12-03 17:26:47.393,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0108 | turnover 86849/3016 | stop=off
+behavior-mm-contrarian-on,202,2026-12-03 17:26:47.393,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0108 | turnover 140530/2983 | stop=off
+behavior-mm-contrarian-on,202,2026-12-03 17:26:47.393,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.19 / ask 139.23 (half-spread 0.02, inventory -166, sentiment +0.11 shifts centre to 138.87)"
+behavior-mm-contrarian-on,203,2026-12-03 17:26:47.394,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0115 | turnover 121316/3073 | stop=off
+behavior-mm-contrarian-on,203,2026-12-03 17:26:47.394,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0115 | turnover 96288/3069 | stop=off
+behavior-mm-contrarian-on,203,2026-12-03 17:26:47.394,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0115 | turnover 86849/3030 | stop=off
+behavior-mm-contrarian-on,203,2026-12-03 17:26:47.395,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0115 | turnover 140530/2999 | stop=off
+behavior-mm-contrarian-on,203,2026-12-03 17:26:47.395,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.78 / ask 137.82 (half-spread 0.02, inventory -186, sentiment +0.10 shifts centre to 137.43)"
+behavior-mm-contrarian-on,204,2026-12-03 17:26:47.395,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 121316/3098 | stop=off
+behavior-mm-contrarian-on,204,2026-12-03 17:26:47.396,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 96288/3094 | stop=off
+behavior-mm-contrarian-on,204,2026-12-03 17:26:47.396,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 86849/3055 | stop=off
+behavior-mm-contrarian-on,204,2026-12-03 17:26:47.396,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 140530/3021 | stop=off
+behavior-mm-contrarian-on,204,2026-12-03 17:26:47.396,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.06 / ask 140.10 (half-spread 0.02, inventory -206, sentiment +0.09 shifts centre to 139.67)"
+behavior-mm-contrarian-on,205,2026-12-03 17:26:47.397,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 121316/3119 | stop=off
+behavior-mm-contrarian-on,205,2026-12-03 17:26:47.397,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 96288/3115 | stop=off
+behavior-mm-contrarian-on,205,2026-12-03 17:26:47.397,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 86849/3077 | stop=off
+behavior-mm-contrarian-on,205,2026-12-03 17:26:47.397,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0020 | turnover 140530/3042 | stop=off
+behavior-mm-contrarian-on,205,2026-12-03 17:26:47.398,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.76 / ask 140.80 (half-spread 0.02, inventory -206, sentiment +0.08 shifts centre to 140.36)"
+behavior-mm-contrarian-on,206,2026-12-03 17:26:47.398,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 121316/3138 | stop=off
+behavior-mm-contrarian-on,206,2026-12-03 17:26:47.399,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 96288/3130 | stop=off
+behavior-mm-contrarian-on,206,2026-12-03 17:26:47.399,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 86849/3089 | stop=off
+behavior-mm-contrarian-on,206,2026-12-03 17:26:47.399,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 140530/3054 | stop=off
+behavior-mm-contrarian-on,206,2026-12-03 17:26:47.400,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.61 / ask 137.65 (half-spread 0.02, inventory -186, sentiment +0.07 shifts centre to 137.26)"
+behavior-mm-contrarian-on,207,2026-12-03 17:26:47.401,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 121316/3159 | stop=off
+behavior-mm-contrarian-on,207,2026-12-03 17:26:47.401,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 96288/3159 | stop=off
+behavior-mm-contrarian-on,207,2026-12-03 17:26:47.401,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 86849/3122 | stop=off
+behavior-mm-contrarian-on,207,2026-12-03 17:26:47.401,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 140530/3086 | stop=off
+behavior-mm-contrarian-on,207,2026-12-03 17:26:47.402,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.52 / ask 144.56 (half-spread 0.02, inventory -206, sentiment +0.57 shifts centre to 144.13)"
+behavior-mm-contrarian-on,208,2026-12-03 17:26:47.402,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 121316/3182 | stop=off
+behavior-mm-contrarian-on,208,2026-12-03 17:26:47.402,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 96288/3180 | stop=off
+behavior-mm-contrarian-on,208,2026-12-03 17:26:47.403,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 86849/3140 | stop=off
+behavior-mm-contrarian-on,208,2026-12-03 17:26:47.403,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 140530/3104 | stop=off
+behavior-mm-contrarian-on,208,2026-12-03 17:26:47.403,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.37 / ask 143.41 (half-spread 0.02, inventory -186, sentiment +0.51 shifts centre to 143.02)"
+behavior-mm-contrarian-on,209,2026-12-03 17:26:47.403,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 121316/3202 | stop=off
+behavior-mm-contrarian-on,209,2026-12-03 17:26:47.404,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 96288/3202 | stop=off
+behavior-mm-contrarian-on,209,2026-12-03 17:26:47.404,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 86849/3161 | stop=off
+behavior-mm-contrarian-on,209,2026-12-03 17:26:47.404,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 140530/3125 | stop=off
+behavior-mm-contrarian-on,209,2026-12-03 17:26:47.404,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 144.01 / ask 144.05 (half-spread 0.02, inventory -166, sentiment +0.46 shifts centre to 143.70)"
+behavior-mm-contrarian-on,210,2026-12-03 17:26:47.405,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0077 | turnover 121316/3223 | stop=off
+behavior-mm-contrarian-on,210,2026-12-03 17:26:47.405,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0077 | turnover 96288/3222 | stop=off
+behavior-mm-contrarian-on,210,2026-12-03 17:26:47.405,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0077 | turnover 86849/3182 | stop=off
+behavior-mm-contrarian-on,210,2026-12-03 17:26:47.405,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0077 | turnover 140530/3146 | stop=off
+behavior-mm-contrarian-on,210,2026-12-03 17:26:47.406,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.03 / ask 145.07 (half-spread 0.02, inventory -146, sentiment +0.41 shifts centre to 144.75)"
+behavior-mm-contrarian-on,211,2026-12-03 17:26:47.407,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 121316/3243 | stop=off
+behavior-mm-contrarian-on,211,2026-12-03 17:26:47.407,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 96288/3241 | stop=off
+behavior-mm-contrarian-on,211,2026-12-03 17:26:47.407,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 86849/3202 | stop=off
+behavior-mm-contrarian-on,211,2026-12-03 17:26:47.408,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0064 | turnover 140530/3166 | stop=off
+behavior-mm-contrarian-on,211,2026-12-03 17:26:47.408,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 147.42 / ask 147.46 (half-spread 0.02, inventory -126, sentiment +0.37 shifts centre to 147.19)"
+behavior-mm-contrarian-on,212,2026-12-03 17:26:47.408,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0072 | turnover 121316/3264 | stop=off
+behavior-mm-contrarian-on,212,2026-12-03 17:26:47.408,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0072 | turnover 96288/3263 | stop=off
+behavior-mm-contrarian-on,212,2026-12-03 17:26:47.408,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0072 | turnover 86849/3222 | stop=off
+behavior-mm-contrarian-on,212,2026-12-03 17:26:47.408,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0072 | turnover 140530/3185 | stop=off
+behavior-mm-contrarian-on,212,2026-12-03 17:26:47.410,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.79 / ask 145.83 (half-spread 0.02, inventory -106, sentiment +0.33 shifts centre to 145.60)"
+behavior-mm-contrarian-on,213,2026-12-03 17:26:47.410,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0074 | turnover 121316/3284 | stop=off
+behavior-mm-contrarian-on,213,2026-12-03 17:26:47.410,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0074 | turnover 96288/3283 | stop=off
+behavior-mm-contrarian-on,213,2026-12-03 17:26:47.411,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0074 | turnover 86849/3242 | stop=off
+behavior-mm-contrarian-on,213,2026-12-03 17:26:47.411,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0074 | turnover 140530/3204 | stop=off
+behavior-mm-contrarian-on,213,2026-12-03 17:26:47.411,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 145.37 / ask 145.41 (half-spread 0.02, inventory -86, sentiment +0.30 shifts centre to 145.22)"
+behavior-mm-contrarian-on,214,2026-12-03 17:26:47.411,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 121316/3302 | stop=off
+behavior-mm-contrarian-on,214,2026-12-03 17:26:47.412,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 96288/3301 | stop=off
+behavior-mm-contrarian-on,214,2026-12-03 17:26:47.412,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 86849/3261 | stop=off
+behavior-mm-contrarian-on,214,2026-12-03 17:26:47.412,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 140530/3223 | stop=off
+behavior-mm-contrarian-on,214,2026-12-03 17:26:47.413,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.00 / ask 143.04 (half-spread 0.02, inventory -66, sentiment +0.27 shifts centre to 142.89)"
+behavior-mm-contrarian-on,215,2026-12-03 17:26:47.413,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 121316/3324 | stop=off
+behavior-mm-contrarian-on,215,2026-12-03 17:26:47.413,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 96288/3321 | stop=off
+behavior-mm-contrarian-on,215,2026-12-03 17:26:47.413,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 86849/3281 | stop=off
+behavior-mm-contrarian-on,215,2026-12-03 17:26:47.414,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0086 | turnover 140530/3242 | stop=off
+behavior-mm-contrarian-on,215,2026-12-03 17:26:47.414,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 143.11 / ask 143.15 (half-spread 0.02, inventory -86, sentiment +0.24 shifts centre to 142.96)"
+behavior-mm-contrarian-on,216,2026-12-03 17:26:47.415,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 121316/3340 | stop=off
+behavior-mm-contrarian-on,216,2026-12-03 17:26:47.415,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 96288/3335 | stop=off
+behavior-mm-contrarian-on,216,2026-12-03 17:26:47.415,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 86849/3297 | stop=off
+behavior-mm-contrarian-on,216,2026-12-03 17:26:47.416,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140530/3255 | stop=off
+behavior-mm-contrarian-on,216,2026-12-03 17:26:47.416,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.93 / ask 140.97 (half-spread 0.02, inventory -106, sentiment +0.22 shifts centre to 140.74)"
+behavior-mm-contrarian-on,217,2026-12-03 17:26:47.417,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0016 | turnover 121316/3364 | stop=off
+behavior-mm-contrarian-on,217,2026-12-03 17:26:47.417,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0016 | turnover 96288/3357 | stop=off
+behavior-mm-contrarian-on,217,2026-12-03 17:26:47.417,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0016 | turnover 86849/3320 | stop=off
+behavior-mm-contrarian-on,217,2026-12-03 17:26:47.417,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0016 | turnover 140530/3276 | stop=off
+behavior-mm-contrarian-on,217,2026-12-03 17:26:47.418,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.23 / ask 141.27 (half-spread 0.02, inventory -126, sentiment +0.20 shifts centre to 141.00)"
+behavior-mm-contrarian-on,218,2026-12-03 17:26:47.418,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 121316/3383 | stop=off
+behavior-mm-contrarian-on,218,2026-12-03 17:26:47.418,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 96288/3377 | stop=off
+behavior-mm-contrarian-on,218,2026-12-03 17:26:47.418,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 86849/3340 | stop=off
+behavior-mm-contrarian-on,218,2026-12-03 17:26:47.419,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0019 | turnover 140530/3294 | stop=off
+behavior-mm-contrarian-on,218,2026-12-03 17:26:47.419,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.86 / ask 140.90 (half-spread 0.02, inventory -146, sentiment +0.18 shifts centre to 140.58)"
+behavior-mm-contrarian-on,229,2026-12-03 17:26:47.420,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0057 | turnover 121316/3399 | stop=off
+behavior-mm-contrarian-on,229,2026-12-03 17:26:47.420,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0057 | turnover 96288/3387 | stop=off
+behavior-mm-contrarian-on,229,2026-12-03 17:26:47.420,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0057 | turnover 86849/3351 | stop=off
+behavior-mm-contrarian-on,229,2026-12-03 17:26:47.420,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0057 | turnover 140530/3300 | stop=off
+behavior-mm-contrarian-on,229,2026-12-03 17:26:47.422,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.88 / ask 135.92 (half-spread 0.02, inventory -146, sentiment -0.24 shifts centre to 135.61)"
+behavior-mm-contrarian-on,230,2026-12-03 17:26:47.422,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0044 | turnover 121316/3424 | stop=off
+behavior-mm-contrarian-on,230,2026-12-03 17:26:47.422,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0044 | turnover 96288/3410 | stop=off
+behavior-mm-contrarian-on,230,2026-12-03 17:26:47.423,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0044 | turnover 86849/3366 | stop=off
+behavior-mm-contrarian-on,230,2026-12-03 17:26:47.423,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0044 | turnover 140530/3319 | stop=off
+behavior-mm-contrarian-on,230,2026-12-03 17:26:47.424,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.92 / ask 135.96 (half-spread 0.02, inventory -166, sentiment -0.22 shifts centre to 135.61)"
+behavior-mm-contrarian-on,231,2026-12-03 17:26:47.424,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 121316/3444 | stop=off
+behavior-mm-contrarian-on,231,2026-12-03 17:26:47.424,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 96288/3435 | stop=off
+behavior-mm-contrarian-on,231,2026-12-03 17:26:47.424,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 86849/3391 | stop=off
+behavior-mm-contrarian-on,231,2026-12-03 17:26:47.424,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0036 | turnover 140530/3343 | stop=off
+behavior-mm-contrarian-on,231,2026-12-03 17:26:47.425,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.57 / ask 137.61 (half-spread 0.02, inventory -186, sentiment -0.19 shifts centre to 137.22)"
+behavior-mm-contrarian-on,232,2026-12-03 17:26:47.425,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 121316/3464 | stop=off
+behavior-mm-contrarian-on,232,2026-12-03 17:26:47.425,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 96288/3457 | stop=off
+behavior-mm-contrarian-on,232,2026-12-03 17:26:47.425,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 86849/3416 | stop=off
+behavior-mm-contrarian-on,232,2026-12-03 17:26:47.426,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140530/3369 | stop=off
+behavior-mm-contrarian-on,232,2026-12-03 17:26:47.426,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.79 / ask 139.83 (half-spread 0.02, inventory -206, sentiment -0.17 shifts centre to 139.40)"
+behavior-mm-contrarian-on,233,2026-12-03 17:26:47.426,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 121316/3484 | stop=off
+behavior-mm-contrarian-on,233,2026-12-03 17:26:47.426,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 96288/3477 | stop=off
+behavior-mm-contrarian-on,233,2026-12-03 17:26:47.427,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 86849/3435 | stop=off
+behavior-mm-contrarian-on,233,2026-12-03 17:26:47.427,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0026 | turnover 140530/3388 | stop=off
+behavior-mm-contrarian-on,233,2026-12-03 17:26:47.427,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.47 / ask 139.51 (half-spread 0.02, inventory -186, sentiment -0.16 shifts centre to 139.12)"
+behavior-mm-contrarian-on,234,2026-12-03 17:26:47.427,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 121316/3504 | stop=off
+behavior-mm-contrarian-on,234,2026-12-03 17:26:47.427,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 96288/3498 | stop=off
+behavior-mm-contrarian-on,234,2026-12-03 17:26:47.428,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 86849/3458 | stop=off
+behavior-mm-contrarian-on,234,2026-12-03 17:26:47.428,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 140530/3410 | stop=off
+behavior-mm-contrarian-on,234,2026-12-03 17:26:47.428,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.49 / ask 140.53 (half-spread 0.02, inventory -186, sentiment -0.14 shifts centre to 140.14)"
+behavior-mm-contrarian-on,235,2026-12-03 17:26:47.428,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 121316/3525 | stop=off
+behavior-mm-contrarian-on,235,2026-12-03 17:26:47.428,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 96288/3518 | stop=off
+behavior-mm-contrarian-on,235,2026-12-03 17:26:47.429,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 86849/3480 | stop=off
+behavior-mm-contrarian-on,235,2026-12-03 17:26:47.429,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140530/3431 | stop=off
+behavior-mm-contrarian-on,235,2026-12-03 17:26:47.430,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.98 / ask 141.02 (half-spread 0.02, inventory -166, sentiment -0.13 shifts centre to 140.67)"
+behavior-mm-contrarian-on,236,2026-12-03 17:26:47.430,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0131 | turnover 121316/3545 | stop=off
+behavior-mm-contrarian-on,236,2026-12-03 17:26:47.430,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0131 | turnover 96288/3538 | stop=off
+behavior-mm-contrarian-on,236,2026-12-03 17:26:47.430,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0131 | turnover 86849/3489 | stop=off
+behavior-mm-contrarian-on,236,2026-12-03 17:26:47.430,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0131 | turnover 140530/3441 | stop=off
+behavior-mm-contrarian-on,236,2026-12-03 17:26:47.430,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.04 / ask 137.08 (half-spread 0.02, inventory -146, sentiment -0.47 shifts centre to 136.77)"
+behavior-mm-contrarian-on,237,2026-12-03 17:26:47.431,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0118 | turnover 121316/3564 | stop=off
+behavior-mm-contrarian-on,237,2026-12-03 17:26:47.431,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0118 | turnover 96288/3558 | stop=off
+behavior-mm-contrarian-on,237,2026-12-03 17:26:47.431,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0118 | turnover 86849/3509 | stop=off
+behavior-mm-contrarian-on,237,2026-12-03 17:26:47.432,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0118 | turnover 140530/3459 | stop=off
+behavior-mm-contrarian-on,237,2026-12-03 17:26:47.432,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.13 / ask 137.17 (half-spread 0.02, inventory -166, sentiment -0.43 shifts centre to 136.82)"
+behavior-mm-contrarian-on,248,2026-12-03 17:26:47.433,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 121316/3587 | stop=off
+behavior-mm-contrarian-on,248,2026-12-03 17:26:47.433,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 96288/3578 | stop=off
+behavior-mm-contrarian-on,248,2026-12-03 17:26:47.433,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 86849/3538 | stop=off
+behavior-mm-contrarian-on,248,2026-12-03 17:26:47.433,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140530/3489 | stop=off
+behavior-mm-contrarian-on,248,2026-12-03 17:26:47.434,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.33 / ask 141.37 (half-spread 0.02, inventory -186, sentiment -0.13 shifts centre to 140.98)"
+behavior-mm-contrarian-on,249,2026-12-03 17:26:47.435,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 121316/3611 | stop=off
+behavior-mm-contrarian-on,249,2026-12-03 17:26:47.435,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 96288/3598 | stop=off
+behavior-mm-contrarian-on,249,2026-12-03 17:26:47.436,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 86849/3560 | stop=off
+behavior-mm-contrarian-on,249,2026-12-03 17:26:47.436,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 140530/3508 | stop=off
+behavior-mm-contrarian-on,249,2026-12-03 17:26:47.436,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 142.36 / ask 142.40 (half-spread 0.02, inventory -166, sentiment -0.12 shifts centre to 142.04)"
+behavior-mm-contrarian-on,250,2026-12-03 17:26:47.437,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 121316/3626 | stop=off
+behavior-mm-contrarian-on,250,2026-12-03 17:26:47.437,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 96288/3618 | stop=off
+behavior-mm-contrarian-on,250,2026-12-03 17:26:47.437,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 86849/3576 | stop=off
+behavior-mm-contrarian-on,250,2026-12-03 17:26:47.437,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0103 | turnover 140530/3527 | stop=off
+behavior-mm-contrarian-on,250,2026-12-03 17:26:47.438,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.94 / ask 139.98 (half-spread 0.02, inventory -146, sentiment -0.11 shifts centre to 139.67)"
+behavior-mm-contrarian-on,251,2026-12-03 17:26:47.442,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 121316/3648 | stop=off
+behavior-mm-contrarian-on,251,2026-12-03 17:26:47.442,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 96288/3639 | stop=off
+behavior-mm-contrarian-on,251,2026-12-03 17:26:47.443,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 86849/3598 | stop=off
+behavior-mm-contrarian-on,251,2026-12-03 17:26:47.443,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140530/3547 | stop=off
+behavior-mm-contrarian-on,251,2026-12-03 17:26:47.443,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 140.79 / ask 140.83 (half-spread 0.02, inventory -166, sentiment -0.10 shifts centre to 140.48)"
+behavior-mm-contrarian-on,252,2026-12-03 17:26:47.443,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 121316/3665 | stop=off
+behavior-mm-contrarian-on,252,2026-12-03 17:26:47.444,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 96288/3658 | stop=off
+behavior-mm-contrarian-on,252,2026-12-03 17:26:47.444,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 86849/3615 | stop=off
+behavior-mm-contrarian-on,252,2026-12-03 17:26:47.444,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140530/3566 | stop=off
+behavior-mm-contrarian-on,252,2026-12-03 17:26:47.445,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 139.50 / ask 139.54 (half-spread 0.02, inventory -166, sentiment -0.09 shifts centre to 139.18)"
+behavior-mm-contrarian-on,253,2026-12-03 17:26:47.445,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 121316/3690 | stop=off
+behavior-mm-contrarian-on,253,2026-12-03 17:26:47.445,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 96288/3679 | stop=off
+behavior-mm-contrarian-on,253,2026-12-03 17:26:47.445,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 86849/3638 | stop=off
+behavior-mm-contrarian-on,253,2026-12-03 17:26:47.446,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0087 | turnover 140530/3586 | stop=off
+behavior-mm-contrarian-on,253,2026-12-03 17:26:47.446,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.18 / ask 141.22 (half-spread 0.02, inventory -186, sentiment -0.08 shifts centre to 140.83)"
+behavior-mm-contrarian-on,254,2026-12-03 17:26:47.446,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0084 | turnover 121316/3712 | stop=off
+behavior-mm-contrarian-on,254,2026-12-03 17:26:47.446,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0084 | turnover 96288/3700 | stop=off
+behavior-mm-contrarian-on,254,2026-12-03 17:26:47.446,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0084 | turnover 86849/3660 | stop=off
+behavior-mm-contrarian-on,254,2026-12-03 17:26:47.447,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0084 | turnover 140530/3605 | stop=off
+behavior-mm-contrarian-on,254,2026-12-03 17:26:47.447,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 141.74 / ask 141.78 (half-spread 0.02, inventory -186, sentiment -0.07 shifts centre to 141.39)"
+behavior-mm-contrarian-on,265,2026-12-03 17:26:47.448,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0113 | turnover 121316/3697 | stop=off
+behavior-mm-contrarian-on,265,2026-12-03 17:26:47.448,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0113 | turnover 96288/3707 | stop=off
+behavior-mm-contrarian-on,265,2026-12-03 17:26:47.448,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0113 | turnover 86849/3640 | stop=off
+behavior-mm-contrarian-on,265,2026-12-03 17:26:47.448,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0113 | turnover 140530/3625 | stop=off
+behavior-mm-contrarian-on,265,2026-12-03 17:26:47.449,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.21 / ask 127.25 (half-spread 0.02, inventory -166, sentiment -0.20 shifts centre to 126.90)"
+behavior-mm-contrarian-on,266,2026-12-03 17:26:47.449,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0104 | turnover 121316/3715 | stop=off
+behavior-mm-contrarian-on,266,2026-12-03 17:26:47.449,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0104 | turnover 96288/3726 | stop=off
+behavior-mm-contrarian-on,266,2026-12-03 17:26:47.449,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0104 | turnover 86849/3657 | stop=off
+behavior-mm-contrarian-on,266,2026-12-03 17:26:47.449,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0104 | turnover 140530/3644 | stop=off
+behavior-mm-contrarian-on,266,2026-12-03 17:26:47.450,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.50 / ask 126.54 (half-spread 0.02, inventory -166, sentiment -0.18 shifts centre to 126.19)"
+behavior-mm-contrarian-on,267,2026-12-03 17:26:47.450,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0109 | turnover 121316/3732 | stop=off
+behavior-mm-contrarian-on,267,2026-12-03 17:26:47.450,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0109 | turnover 96288/3745 | stop=off
+behavior-mm-contrarian-on,267,2026-12-03 17:26:47.450,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0109 | turnover 86849/3674 | stop=off
+behavior-mm-contrarian-on,267,2026-12-03 17:26:47.450,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0109 | turnover 140530/3664 | stop=off
+behavior-mm-contrarian-on,267,2026-12-03 17:26:47.451,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.52 / ask 125.56 (half-spread 0.02, inventory -166, sentiment -0.16 shifts centre to 125.21)"
+behavior-mm-contrarian-on,268,2026-12-03 17:26:47.451,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 121316/3758 | stop=off
+behavior-mm-contrarian-on,268,2026-12-03 17:26:47.451,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 96288/3767 | stop=off
+behavior-mm-contrarian-on,268,2026-12-03 17:26:47.451,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 86849/3700 | stop=off
+behavior-mm-contrarian-on,268,2026-12-03 17:26:47.452,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140530/3684 | stop=off
+behavior-mm-contrarian-on,268,2026-12-03 17:26:47.452,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.59 / ask 127.63 (half-spread 0.02, inventory -166, sentiment -0.14 shifts centre to 127.28)"
+behavior-mm-contrarian-on,269,2026-12-03 17:26:47.452,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 121316/3780 | stop=off
+behavior-mm-contrarian-on,269,2026-12-03 17:26:47.452,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 96288/3788 | stop=off
+behavior-mm-contrarian-on,269,2026-12-03 17:26:47.453,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 86849/3722 | stop=off
+behavior-mm-contrarian-on,269,2026-12-03 17:26:47.453,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0083 | turnover 140530/3703 | stop=off
+behavior-mm-contrarian-on,269,2026-12-03 17:26:47.453,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.61 / ask 128.65 (half-spread 0.02, inventory -166, sentiment -0.13 shifts centre to 128.30)"
+behavior-mm-contrarian-on,270,2026-12-03 17:26:47.453,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0097 | turnover 121316/3798 | stop=off
+behavior-mm-contrarian-on,270,2026-12-03 17:26:47.453,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0097 | turnover 96288/3807 | stop=off
+behavior-mm-contrarian-on,270,2026-12-03 17:26:47.454,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0097 | turnover 86849/3740 | stop=off
+behavior-mm-contrarian-on,270,2026-12-03 17:26:47.454,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0097 | turnover 140530/3723 | stop=off
+behavior-mm-contrarian-on,270,2026-12-03 17:26:47.454,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.92 / ask 127.96 (half-spread 0.02, inventory -166, sentiment -0.12 shifts centre to 127.61)"
+behavior-mm-contrarian-on,271,2026-12-03 17:26:47.454,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0092 | turnover 121316/3820 | stop=off
+behavior-mm-contrarian-on,271,2026-12-03 17:26:47.455,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0092 | turnover 96288/3828 | stop=off
+behavior-mm-contrarian-on,271,2026-12-03 17:26:47.455,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0092 | turnover 86849/3762 | stop=off
+behavior-mm-contrarian-on,271,2026-12-03 17:26:47.455,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0092 | turnover 140530/3742 | stop=off
+behavior-mm-contrarian-on,271,2026-12-03 17:26:47.455,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.74 / ask 128.78 (half-spread 0.02, inventory -166, sentiment -0.10 shifts centre to 128.43)"
+behavior-mm-contrarian-on,272,2026-12-03 17:26:47.456,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 121316/3838 | stop=off
+behavior-mm-contrarian-on,272,2026-12-03 17:26:47.456,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 96288/3847 | stop=off
+behavior-mm-contrarian-on,272,2026-12-03 17:26:47.456,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 86849/3778 | stop=off
+behavior-mm-contrarian-on,272,2026-12-03 17:26:47.456,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140530/3762 | stop=off
+behavior-mm-contrarian-on,272,2026-12-03 17:26:47.456,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.64 / ask 127.68 (half-spread 0.02, inventory -166, sentiment -0.09 shifts centre to 127.33)"
+behavior-mm-contrarian-on,273,2026-12-03 17:26:47.457,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 121316/3856 | stop=off
+behavior-mm-contrarian-on,273,2026-12-03 17:26:47.457,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 96288/3867 | stop=off
+behavior-mm-contrarian-on,273,2026-12-03 17:26:47.457,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 86849/3797 | stop=off
+behavior-mm-contrarian-on,273,2026-12-03 17:26:47.457,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0101 | turnover 140530/3782 | stop=off
+behavior-mm-contrarian-on,273,2026-12-03 17:26:47.458,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.16 / ask 127.20 (half-spread 0.02, inventory -166, sentiment -0.08 shifts centre to 126.84)"
+behavior-mm-contrarian-on,274,2026-12-03 17:26:47.458,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0163 | turnover 121316/3880 | stop=off
+behavior-mm-contrarian-on,274,2026-12-03 17:26:47.458,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0163 | turnover 96288/3888 | stop=off
+behavior-mm-contrarian-on,274,2026-12-03 17:26:47.458,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0163 | turnover 86849/3821 | stop=off
+behavior-mm-contrarian-on,274,2026-12-03 17:26:47.458,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0163 | turnover 140530/3801 | stop=off
+behavior-mm-contrarian-on,274,2026-12-03 17:26:47.458,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 128.63 / ask 128.67 (half-spread 0.02, inventory -166, sentiment -0.08 shifts centre to 128.32)"
+behavior-mm-contrarian-on,275,2026-12-03 17:26:47.460,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 121316/3896 | stop=off
+behavior-mm-contrarian-on,275,2026-12-03 17:26:47.460,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 96288/3907 | stop=off
+behavior-mm-contrarian-on,275,2026-12-03 17:26:47.460,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 86849/3836 | stop=off
+behavior-mm-contrarian-on,275,2026-12-03 17:26:47.460,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140530/3821 | stop=off
+behavior-mm-contrarian-on,275,2026-12-03 17:26:47.460,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.20 / ask 127.24 (half-spread 0.02, inventory -166, sentiment -0.07 shifts centre to 126.89)"
+behavior-mm-contrarian-on,276,2026-12-03 17:26:47.461,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0173 | turnover 121316/3915 | stop=off
+behavior-mm-contrarian-on,276,2026-12-03 17:26:47.461,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0173 | turnover 96288/3926 | stop=off
+behavior-mm-contrarian-on,276,2026-12-03 17:26:47.461,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0173 | turnover 86849/3855 | stop=off
+behavior-mm-contrarian-on,276,2026-12-03 17:26:47.461,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0173 | turnover 140530/3840 | stop=off
+behavior-mm-contrarian-on,276,2026-12-03 17:26:47.461,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.74 / ask 126.78 (half-spread 0.02, inventory -166, sentiment -0.06 shifts centre to 126.43)"
+behavior-mm-contrarian-on,277,2026-12-03 17:26:47.462,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0174 | turnover 121316/3934 | stop=off
+behavior-mm-contrarian-on,277,2026-12-03 17:26:47.462,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0174 | turnover 96288/3946 | stop=off
+behavior-mm-contrarian-on,277,2026-12-03 17:26:47.462,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0174 | turnover 86849/3873 | stop=off
+behavior-mm-contrarian-on,277,2026-12-03 17:26:47.462,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0174 | turnover 140530/3860 | stop=off
+behavior-mm-contrarian-on,277,2026-12-03 17:26:47.463,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.47 / ask 126.51 (half-spread 0.02, inventory -166, sentiment -0.06 shifts centre to 126.15)"
+behavior-mm-contrarian-on,278,2026-12-03 17:26:47.463,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 121316/3957 | stop=off
+behavior-mm-contrarian-on,278,2026-12-03 17:26:47.464,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 96288/3967 | stop=off
+behavior-mm-contrarian-on,278,2026-12-03 17:26:47.464,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 86849/3896 | stop=off
+behavior-mm-contrarian-on,278,2026-12-03 17:26:47.464,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0090 | turnover 140530/3880 | stop=off
+behavior-mm-contrarian-on,278,2026-12-03 17:26:47.464,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.40 / ask 127.44 (half-spread 0.02, inventory -166, sentiment -0.05 shifts centre to 127.09)"
+behavior-mm-contrarian-on,279,2026-12-03 17:26:47.464,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 121316/3974 | stop=off
+behavior-mm-contrarian-on,279,2026-12-03 17:26:47.465,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 96288/3986 | stop=off
+behavior-mm-contrarian-on,279,2026-12-03 17:26:47.465,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 86849/3912 | stop=off
+behavior-mm-contrarian-on,279,2026-12-03 17:26:47.465,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140530/3899 | stop=off
+behavior-mm-contrarian-on,279,2026-12-03 17:26:47.465,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.15 / ask 126.19 (half-spread 0.02, inventory -166, sentiment -0.04 shifts centre to 125.84)"
+behavior-mm-contrarian-on,280,2026-12-03 17:26:47.465,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0100 | turnover 121316/3992 | stop=off
+behavior-mm-contrarian-on,280,2026-12-03 17:26:47.466,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0100 | turnover 96288/4005 | stop=off
+behavior-mm-contrarian-on,280,2026-12-03 17:26:47.466,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0100 | turnover 86849/3929 | stop=off
+behavior-mm-contrarian-on,280,2026-12-03 17:26:47.466,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0100 | turnover 140530/3919 | stop=off
+behavior-mm-contrarian-on,280,2026-12-03 17:26:47.466,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.42 / ask 125.46 (half-spread 0.02, inventory -166, sentiment -0.04 shifts centre to 125.11)"
+behavior-mm-contrarian-on,281,2026-12-03 17:26:47.466,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0095 | turnover 121316/4014 | stop=off
+behavior-mm-contrarian-on,281,2026-12-03 17:26:47.467,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0095 | turnover 96288/4026 | stop=off
+behavior-mm-contrarian-on,281,2026-12-03 17:26:47.467,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0095 | turnover 86849/3952 | stop=off
+behavior-mm-contrarian-on,281,2026-12-03 17:26:47.467,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0095 | turnover 140530/3938 | stop=off
+behavior-mm-contrarian-on,281,2026-12-03 17:26:47.467,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.45 / ask 126.49 (half-spread 0.02, inventory -166, sentiment -0.04 shifts centre to 126.14)"
+behavior-mm-contrarian-on,282,2026-12-03 17:26:47.467,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 121316/4028 | stop=off
+behavior-mm-contrarian-on,282,2026-12-03 17:26:47.467,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 96288/4044 | stop=off
+behavior-mm-contrarian-on,282,2026-12-03 17:26:47.468,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 86849/3964 | stop=off
+behavior-mm-contrarian-on,282,2026-12-03 17:26:47.468,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 140530/3958 | stop=off
+behavior-mm-contrarian-on,282,2026-12-03 17:26:47.469,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.02 / ask 124.06 (half-spread 0.02, inventory -166, sentiment -0.03 shifts centre to 123.71)"
+behavior-mm-contrarian-on,283,2026-12-03 17:26:47.469,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0110 | turnover 121316/4047 | stop=off
+behavior-mm-contrarian-on,283,2026-12-03 17:26:47.469,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0110 | turnover 96288/4063 | stop=off
+behavior-mm-contrarian-on,283,2026-12-03 17:26:47.469,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0110 | turnover 86849/3983 | stop=off
+behavior-mm-contrarian-on,283,2026-12-03 17:26:47.470,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0110 | turnover 140530/3978 | stop=off
+behavior-mm-contrarian-on,283,2026-12-03 17:26:47.470,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 123.58 / ask 123.62 (half-spread 0.02, inventory -166, sentiment -0.03 shifts centre to 123.27)"
+behavior-mm-contrarian-on,284,2026-12-03 17:26:47.470,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0102 | turnover 121316/4070 | stop=off
+behavior-mm-contrarian-on,284,2026-12-03 17:26:47.470,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0102 | turnover 96288/4085 | stop=off
+behavior-mm-contrarian-on,284,2026-12-03 17:26:47.470,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0102 | turnover 86849/4006 | stop=off
+behavior-mm-contrarian-on,284,2026-12-03 17:26:47.470,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0102 | turnover 140530/3997 | stop=off
+behavior-mm-contrarian-on,284,2026-12-03 17:26:47.471,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.99 / ask 125.03 (half-spread 0.02, inventory -166, sentiment -0.03 shifts centre to 124.68)"
+behavior-mm-contrarian-on,285,2026-12-03 17:26:47.471,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 121316/4089 | stop=off
+behavior-mm-contrarian-on,285,2026-12-03 17:26:47.471,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 96288/4104 | stop=off
+behavior-mm-contrarian-on,285,2026-12-03 17:26:47.471,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 86849/4024 | stop=off
+behavior-mm-contrarian-on,285,2026-12-03 17:26:47.471,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 140530/4017 | stop=off
+behavior-mm-contrarian-on,285,2026-12-03 17:26:47.471,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.40 / ask 124.44 (half-spread 0.02, inventory -166, sentiment -0.02 shifts centre to 124.09)"
+behavior-mm-contrarian-on,286,2026-12-03 17:26:47.472,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 121316/4109 | stop=off
+behavior-mm-contrarian-on,286,2026-12-03 17:26:47.472,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 96288/4124 | stop=off
+behavior-mm-contrarian-on,286,2026-12-03 17:26:47.472,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 86849/4044 | stop=off
+behavior-mm-contrarian-on,286,2026-12-03 17:26:47.472,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0105 | turnover 140530/4036 | stop=off
+behavior-mm-contrarian-on,286,2026-12-03 17:26:47.472,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 124.47 / ask 124.51 (half-spread 0.02, inventory -166, sentiment -0.02 shifts centre to 124.15)"
+behavior-mm-contrarian-on,287,2026-12-03 17:26:47.473,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 121316/4133 | stop=off
+behavior-mm-contrarian-on,287,2026-12-03 17:26:47.473,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 96288/4146 | stop=off
+behavior-mm-contrarian-on,287,2026-12-03 17:26:47.473,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 86849/4069 | stop=off
+behavior-mm-contrarian-on,287,2026-12-03 17:26:47.473,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0096 | turnover 140530/4056 | stop=off
+behavior-mm-contrarian-on,287,2026-12-03 17:26:47.473,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 126.23 / ask 126.27 (half-spread 0.02, inventory -166, sentiment -0.02 shifts centre to 125.91)"
+behavior-mm-contrarian-on,288,2026-12-03 17:26:47.474,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 121316/4157 | stop=off
+behavior-mm-contrarian-on,288,2026-12-03 17:26:47.474,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 96288/4168 | stop=off
+behavior-mm-contrarian-on,288,2026-12-03 17:26:47.474,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 86849/4093 | stop=off
+behavior-mm-contrarian-on,288,2026-12-03 17:26:47.474,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 140530/4076 | stop=off
+behavior-mm-contrarian-on,288,2026-12-03 17:26:47.474,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.56 / ask 127.60 (half-spread 0.02, inventory -166, sentiment -0.02 shifts centre to 127.24)"
+behavior-mm-contrarian-on,289,2026-12-03 17:26:47.474,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 121316/4172 | stop=off
+behavior-mm-contrarian-on,289,2026-12-03 17:26:47.475,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 96288/4186 | stop=off
+behavior-mm-contrarian-on,289,2026-12-03 17:26:47.475,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 86849/4107 | stop=off
+behavior-mm-contrarian-on,289,2026-12-03 17:26:47.475,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0098 | turnover 140530/4095 | stop=off
+behavior-mm-contrarian-on,289,2026-12-03 17:26:47.475,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.74 / ask 125.78 (half-spread 0.02, inventory -166, sentiment -0.02 shifts centre to 125.43)"
+behavior-mm-contrarian-on,290,2026-12-03 17:26:47.475,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 121316/4197 | stop=off
+behavior-mm-contrarian-on,290,2026-12-03 17:26:47.475,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 96288/4208 | stop=off
+behavior-mm-contrarian-on,290,2026-12-03 17:26:47.476,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 86849/4132 | stop=off
+behavior-mm-contrarian-on,290,2026-12-03 17:26:47.476,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0169 | turnover 140530/4115 | stop=off
+behavior-mm-contrarian-on,290,2026-12-03 17:26:47.476,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.59 / ask 127.63 (half-spread 0.02, inventory -166, sentiment -0.01 shifts centre to 127.28)"
+behavior-mm-contrarian-on,291,2026-12-03 17:26:47.476,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 121316/4212 | stop=off
+behavior-mm-contrarian-on,291,2026-12-03 17:26:47.476,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 96288/4226 | stop=off
+behavior-mm-contrarian-on,291,2026-12-03 17:26:47.476,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 86849/4146 | stop=off
+behavior-mm-contrarian-on,291,2026-12-03 17:26:47.477,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0099 | turnover 140530/4134 | stop=off
+behavior-mm-contrarian-on,291,2026-12-03 17:26:47.477,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 125.64 / ask 125.68 (half-spread 0.02, inventory -166, sentiment -0.01 shifts centre to 125.33)"
+behavior-mm-contrarian-on,292,2026-12-03 17:26:47.477,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0168 | turnover 121316/4238 | stop=off
+behavior-mm-contrarian-on,292,2026-12-03 17:26:47.477,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0168 | turnover 96288/4248 | stop=off
+behavior-mm-contrarian-on,292,2026-12-03 17:26:47.477,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0168 | turnover 86849/4172 | stop=off
+behavior-mm-contrarian-on,292,2026-12-03 17:26:47.478,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0168 | turnover 140530/4154 | stop=off
+behavior-mm-contrarian-on,292,2026-12-03 17:26:47.478,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 127.78 / ask 127.82 (half-spread 0.02, inventory -166, sentiment -0.01 shifts centre to 127.47)"
+behavior-mm-contrarian-on,293,2026-12-03 17:26:47.478,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0114 | turnover 121316/4277 | stop=off
+behavior-mm-contrarian-on,293,2026-12-03 17:26:47.478,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0114 | turnover 96288/4275 | stop=off
+behavior-mm-contrarian-on,293,2026-12-03 17:26:47.478,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0114 | turnover 86849/4214 | stop=off
+behavior-mm-contrarian-on,293,2026-12-03 17:26:47.478,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0114 | turnover 140530/4174 | stop=off
+behavior-mm-contrarian-on,293,2026-12-03 17:26:47.478,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.80 / ask 134.84 (half-spread 0.02, inventory -166, sentiment +0.45 shifts centre to 134.49)"
+behavior-mm-contrarian-on,294,2026-12-03 17:26:47.480,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0133 | turnover 121316/4296 | stop=off
+behavior-mm-contrarian-on,294,2026-12-03 17:26:47.480,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0133 | turnover 96288/4295 | stop=off
+behavior-mm-contrarian-on,294,2026-12-03 17:26:47.480,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0133 | turnover 86849/4233 | stop=off
+behavior-mm-contrarian-on,294,2026-12-03 17:26:47.480,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0133 | turnover 140530/4193 | stop=off
+behavior-mm-contrarian-on,294,2026-12-03 17:26:47.481,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.38 / ask 134.42 (half-spread 0.02, inventory -166, sentiment +0.41 shifts centre to 134.07)"
+behavior-mm-contrarian-on,295,2026-12-03 17:26:47.481,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 121316/4325 | stop=off
+behavior-mm-contrarian-on,295,2026-12-03 17:26:47.481,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 96288/4319 | stop=off
+behavior-mm-contrarian-on,295,2026-12-03 17:26:47.481,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 86849/4263 | stop=off
+behavior-mm-contrarian-on,295,2026-12-03 17:26:47.481,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0107 | turnover 140530/4213 | stop=off
+behavior-mm-contrarian-on,295,2026-12-03 17:26:47.482,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.52 / ask 137.56 (half-spread 0.02, inventory -166, sentiment +0.37 shifts centre to 137.21)"
+behavior-mm-contrarian-on,296,2026-12-03 17:26:47.482,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0106 | turnover 121316/4345 | stop=off
+behavior-mm-contrarian-on,296,2026-12-03 17:26:47.482,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0106 | turnover 96288/4339 | stop=off
+behavior-mm-contrarian-on,296,2026-12-03 17:26:47.482,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0106 | turnover 86849/4283 | stop=off
+behavior-mm-contrarian-on,296,2026-12-03 17:26:47.483,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0106 | turnover 140530/4232 | stop=off
+behavior-mm-contrarian-on,296,2026-12-03 17:26:47.483,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 137.52 / ask 137.56 (half-spread 0.02, inventory -146, sentiment +0.33 shifts centre to 137.25)"
+behavior-mm-contrarian-on,297,2026-12-03 17:26:47.483,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0154 | turnover 121316/4358 | stop=off
+behavior-mm-contrarian-on,297,2026-12-03 17:26:47.484,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0154 | turnover 96288/4354 | stop=off
+behavior-mm-contrarian-on,297,2026-12-03 17:26:47.484,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0154 | turnover 86849/4287 | stop=off
+behavior-mm-contrarian-on,297,2026-12-03 17:26:47.484,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0154 | turnover 140530/4252 | stop=off
+behavior-mm-contrarian-on,297,2026-12-03 17:26:47.484,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 132.60 / ask 132.64 (half-spread 0.02, inventory -126, sentiment -0.15 shifts centre to 132.36)"
+behavior-mm-contrarian-on,298,2026-12-03 17:26:47.484,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0129 | turnover 121316/4381 | stop=off
+behavior-mm-contrarian-on,298,2026-12-03 17:26:47.485,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0129 | turnover 96288/4376 | stop=off
+behavior-mm-contrarian-on,298,2026-12-03 17:26:47.485,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0129 | turnover 86849/4314 | stop=off
+behavior-mm-contrarian-on,298,2026-12-03 17:26:47.485,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0129 | turnover 140530/4272 | stop=off
+behavior-mm-contrarian-on,298,2026-12-03 17:26:47.485,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 134.98 / ask 135.02 (half-spread 0.02, inventory -126, sentiment -0.14 shifts centre to 134.75)"
+behavior-mm-contrarian-on,299,2026-12-03 17:26:47.485,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0127 | turnover 121316/4402 | stop=off
+behavior-mm-contrarian-on,299,2026-12-03 17:26:47.485,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0127 | turnover 96288/4397 | stop=off
+behavior-mm-contrarian-on,299,2026-12-03 17:26:47.486,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0127 | turnover 86849/4336 | stop=off
+behavior-mm-contrarian-on,299,2026-12-03 17:26:47.486,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0127 | turnover 140530/4291 | stop=off
+behavior-mm-contrarian-on,299,2026-12-03 17:26:47.486,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.43 / ask 135.47 (half-spread 0.02, inventory -126, sentiment -0.12 shifts centre to 135.20)"
+behavior-mm-contrarian-on,300,2026-12-03 17:26:47.486,contrarian#1,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0125 | turnover 121316/4422 | stop=off
+behavior-mm-contrarian-on,300,2026-12-03 17:26:47.487,contrarian#2,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0125 | turnover 96288/4417 | stop=off
+behavior-mm-contrarian-on,300,2026-12-03 17:26:47.487,contrarian#3,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0125 | turnover 86849/4356 | stop=off
+behavior-mm-contrarian-on,300,2026-12-03 17:26:47.487,contrarian#4,HOLD,0,0.00,quoting | archetype=CONTRARIAN | combinedSignal=+0.0125 | turnover 140530/4311 | stop=off
+behavior-mm-contrarian-on,300,2026-12-03 17:26:47.487,MarketMaker,HOLD,0,0.00,"quoting two-sided: bid 135.65 / ask 135.69 (half-spread 0.02, inventory -126, sentiment -0.11 shifts centre to 135.42)"

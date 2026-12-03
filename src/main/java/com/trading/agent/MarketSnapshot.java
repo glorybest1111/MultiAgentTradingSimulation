@@ -13,6 +13,9 @@ public class MarketSnapshot {
     private final double price;
     private final double marketMood;     // -1..1 新闻情绪
     private final boolean sentimentEnabled;  // 情绪是否参与策略决策（可关闭做对照实验）
+    private final boolean fearSizingEnabled;
+    // Cohn et al. (2015), p. 876, second part of the induced-fear experiment.
+    private static final double HIGH_TO_LOW_FEAR_ALLOCATION = 44.0 / 48.7;
     private final double bestBid;        // 无买单时 NaN
     private final double bestAsk;        // 无卖单时 NaN
     private final double spread;         // 无价差时 NaN
@@ -35,6 +38,16 @@ public class MarketSnapshot {
                           double bestBid, double bestAsk, double spread,
                           PriceHistory history, double cash, int position, double avgCost,
                           NewsItem latestNews) {
+        this(symbol, tick, price, marketMood, sentimentEnabled, true, bestBid, bestAsk, spread,
+                history, cash, position, avgCost, latestNews);
+    }
+
+    public MarketSnapshot(String symbol, int tick, double price, double marketMood,
+                          boolean sentimentEnabled, boolean fearSizingEnabled,
+                          double bestBid, double bestAsk, double spread,
+                          PriceHistory history, double cash, int position, double avgCost,
+                          NewsItem latestNews) {
+        this.fearSizingEnabled = fearSizingEnabled;
         this.symbol = symbol;
         this.tick = tick;
         this.price = price;
@@ -76,6 +89,22 @@ public class MarketSnapshot {
      */
     public double getSentimentBias() {
         return sentimentEnabled ? marketMood : 0.0;
+    }
+
+    /** 负面新闻情绪是恐惧的代理量。线性插值是仿真假设，见 README-behavior.md。 */
+    public double buyBudgetFactor() {
+        double fear = Math.clamp(-getSentimentBias(), 0.0, 1.0);
+        return fearSizingEnabled ? 1.0 - fear * (1.0 - HIGH_TO_LOW_FEAR_ALLOCATION) : 1.0;
+    }
+
+    /** 按实际委托价计算整股买量，受单票仓位上限和现金留存比例约束。 */
+    public int sizedLimitBuy(double limitPrice, double orderFraction,
+                             double positionLimit, double cashReserve) {
+        double positionValue = position * price;
+        double equity = cash + positionValue;
+        double budget = equity * orderFraction * buyBudgetFactor();
+        double available = Math.min(equity * positionLimit - positionValue, cash - equity * cashReserve);
+        return (int) Math.max(0, Math.min(budget, available) / limitPrice);
     }
 
     /** 策略是否应参考最新新闻（与 getSentimentBias 同步开关） */

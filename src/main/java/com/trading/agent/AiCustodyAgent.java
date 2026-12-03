@@ -122,7 +122,7 @@ public class AiCustodyAgent implements TraderAgent {
         }
 
         // 2) 自动撤单：突发利空时撤销自己的未成交挂单
-        double mood = snapshot.getMarketMood();
+        double mood = snapshot.getSentimentBias();
         if (api.isTradingHalted()) {
             return Decision.hold(getName(), "AI custody paused: circuit breaker active");
         }
@@ -164,7 +164,7 @@ public class AiCustodyAgent implements TraderAgent {
         boolean isBuy = decision.getAction() == Action.BUY;
         int quantity = Math.min(decision.getQuantity(), maxQuantity);
         if (isBuy) {
-            quantity = (int) Math.min(quantity, snapshot.getCash() / snapshot.getPrice());
+            quantity = (int) Math.min(quantity * snapshot.buyBudgetFactor(), snapshot.getCash() / snapshot.getPrice());
         } else {
             quantity = Math.min(quantity, Math.max(0, snapshot.getPosition()));
         }

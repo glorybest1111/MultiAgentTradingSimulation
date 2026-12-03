@@ -1,0 +1,11 @@
+experiment,tick,time,symbol,price,quantity,buyer,seller,reason
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.42,25,lossaverse#3,lossaverse#1,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.42,8,lossaverse#3,lossaverse#2,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.41,17,lossaverse#1,lossaverse#2,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.41,16,lossaverse#1,lossaverse#3,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.41,9,lossaverse#2,lossaverse#3,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.41,24,lossaverse#2,lossaverse#4,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.526,AAPL,148.41,1,lossaverse#4,lossaverse#4,"stop-loss triggered, converted to market order"
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.528,AAPL,148.41,8,lossaverse#4,lossaverse#1,aggressor crossed the spread
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.530,AAPL,148.41,8,lossaverse#4,lossaverse#2,aggressor crossed the spread
+behavior-mm-lossaverse-off,189,2026-12-03 17:26:46.530,AAPL,148.41,8,lossaverse#4,lossaverse#3,aggressor crossed the spread

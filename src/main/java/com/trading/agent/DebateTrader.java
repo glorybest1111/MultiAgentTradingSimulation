@@ -30,7 +30,7 @@ public class DebateTrader implements TraderAgent {
         Side side = decision.getAction() == Action.BUY ? Side.BUY : Side.SELL;
         int quantity = decision.getQuantity();
         if (side == Side.BUY) {
-            quantity = (int) Math.min(quantity, snapshot.getCash() / snapshot.getPrice());
+            quantity = (int) Math.min(quantity * snapshot.buyBudgetFactor(), snapshot.getCash() / snapshot.getPrice());
         } else {
             quantity = Math.min(quantity, Math.max(0, snapshot.getPosition()));
         }

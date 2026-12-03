@@ -4,23 +4,17 @@ import com.trading.model.Decision;
 import com.trading.model.Trade;
 
 import java.io.IOException;
+import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
+import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
-/**
- * 决策日志：将 AI 决策与成交记录写入 CSV（可解释 AI 的落盘实现）。
- *
- * <p>按<b>实验</b>分文件：一次 {@code Main} 运行会产生多个 MarketSimulation
- * （竞赛、无做市商、有做市商），若共用同一份 CSV，tick 会重复出现多遍且无法区分来源。
- * 现在每个实验生成独立文件 {@code <experiment>_decision_log.csv} / {@code <experiment>_trade_log.csv}，
- * 并在每行首列写入 experiment 名，便于合并后仍能区分。
- */
+/** 一个仿真实例对应一个独立归档目录，逐笔写入 UTF-8 CSV。 */
 public class DecisionLog {
 
     private static final DateTimeFormatter TIME_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss.SSS");
@@ -29,21 +23,35 @@ public class DecisionLog {
     private final String experiment;
     private final Path decisionFile;
     private final Path tradeFile;
-    private boolean decisionHeaderWritten;
-    private boolean tradeHeaderWritten;
+    private long decisionCount;
+    private long tradeCount;
 
     public DecisionLog(Path dir) {
         this(dir, "simulation");
     }
 
     public DecisionLog(Path dir, String experiment) {
-        this.dir = dir;
         this.experiment = sanitize(experiment);
-        this.decisionFile = dir.resolve(this.experiment + "_decision_log.csv");
-        this.tradeFile = dir.resolve(this.experiment + "_trade_log.csv");
+        String timestamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss"));
+        try {
+            Path runs = Files.createDirectories(dir.resolve("runs"));
+            this.dir = Files.createTempDirectory(runs, this.experiment + "-" + timestamp + "-");
+            this.decisionFile = this.dir.resolve("decisions.csv");
+            this.tradeFile = this.dir.resolve("trades.csv");
+            Files.writeString(decisionFile, "experiment,tick,time,agent,action,quantity,confidence,reason,"
+                    + "symbol,price,sentiment_bias,buy_budget_factor\n", StandardCharsets.UTF_8);
+            Files.writeString(tradeFile, "experiment,tick,time,symbol,price,quantity,buyer,seller,reason\n",
+                    StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            throw new UncheckedIOException("无法创建交易归档 " + dir, e);
+        }
     }
 
     public void logDecision(int tick, Decision decision) {
+        logDecision(tick, decision, null);
+    }
+
+    public synchronized void logDecision(int tick, Decision decision, MarketSnapshot snapshot) {
         List<String> row = List.of(
                 experiment,
                 String.valueOf(tick),
@@ -52,28 +60,28 @@ public class DecisionLog {
                 String.valueOf(decision.getAction()),
                 String.valueOf(decision.getQuantity()),
                 String.format(Locale.ROOT, "%.2f", decision.getConfidence()),
-                decision.getReason());
-        appendCsv(decisionFile, row,
-                List.of("experiment", "tick", "time", "agent", "action", "quantity", "confidence", "reason"),
-                !decisionHeaderWritten);
-        decisionHeaderWritten = true;
+                decision.getReason(),
+                snapshot == null ? "" : snapshot.getSymbol(),
+                snapshot == null ? "" : Double.toString(snapshot.getPrice()),
+                snapshot == null ? "" : Double.toString(snapshot.getSentimentBias()),
+                snapshot == null ? "" : Double.toString(snapshot.buyBudgetFactor()));
+        appendCsv(decisionFile, row);
+        decisionCount++;
     }
 
-    public void logTrade(int tick, Trade trade) {
+    public synchronized void logTrade(int tick, Trade trade) {
         List<String> row = List.of(
                 experiment,
                 String.valueOf(tick),
                 trade.getTimestamp().format(TIME_FORMAT),
                 trade.getSymbol(),
-                String.format(Locale.ROOT, "%.2f", trade.getPrice()),
+                Double.toString(trade.getPrice()),
                 String.valueOf(trade.getQuantity()),
                 trade.getBuyTrader(),
                 trade.getSellTrader(),
                 trade.getReason());
-        appendCsv(tradeFile, row,
-                List.of("experiment", "tick", "time", "symbol", "price", "quantity", "buyer", "seller", "reason"),
-                !tradeHeaderWritten);
-        tradeHeaderWritten = true;
+        appendCsv(tradeFile, row);
+        tradeCount++;
     }
 
     public String getExperiment() {
@@ -88,18 +96,22 @@ public class DecisionLog {
         return tradeFile;
     }
 
-    private void appendCsv(Path file, List<String> row, List<String> header, boolean writeHeader) {
+    public synchronized String summary() {
         try {
-            Files.createDirectories(dir);
-            List<String> lines = new ArrayList<>();
-            if (writeHeader && !Files.exists(file)) {
-                lines.add(toCsvLine(header));
-            }
-            lines.add(toCsvLine(row));
-            Files.write(file, lines, StandardCharsets.UTF_8,
-                    StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+            long tradeBytes = Files.size(tradeFile);
+            long decisionBytes = Files.size(decisionFile);
+            return String.format(Locale.ROOT, "归档 %s | 成交 %d 笔 / %d B | 决策 %d 条 / %d B | 合计 %d B",
+                    dir, tradeCount, tradeBytes, decisionCount, decisionBytes, tradeBytes + decisionBytes);
         } catch (IOException e) {
-            System.err.println("[DecisionLog] 写入失败: " + file + " - " + e.getMessage());
+            throw new UncheckedIOException("无法读取归档大小 " + dir, e);
+        }
+    }
+
+    private void appendCsv(Path file, List<String> row) {
+        try {
+            Files.writeString(file, toCsvLine(row) + "\n", StandardCharsets.UTF_8, StandardOpenOption.APPEND);
+        } catch (IOException e) {
+            throw new UncheckedIOException("无法写入交易归档 " + file, e);
         }
     }
 
@@ -110,7 +122,7 @@ public class DecisionLog {
                 sb.append(',');
             }
             String cell = cells.get(i) == null ? "" : cells.get(i);
-            if (cell.contains(",") || cell.contains("\"")) {
+            if (cell.contains(",") || cell.contains("\"") || cell.contains("\r") || cell.contains("\n")) {
                 sb.append('"').append(cell.replace("\"", "\"\"")).append('"');
             } else {
                 sb.append(cell);

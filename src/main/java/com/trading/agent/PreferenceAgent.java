@@ -167,12 +167,11 @@ public class PreferenceAgent implements TraderAgent {
                 && s.getCash() > price;
         if (canAdd) {
             String[] counters = PersonalityUtils.counterArgs(addCounter++);
-            int byValue = (int) (equity * ADD_PCT / price);
-            int byCap = (int) ((equity * MAX_POSITION_PCT - positionValue) / price);
-            int byCashFloor = (int) ((s.getCash() - 0.50 * equity) / price);  // 偏好类总仓位≤50%
-            int quantity = Math.max(1, Math.min(Math.min(Math.min(byValue, byCap),
-                    (int) (s.getCash() / price)), byCashFloor));
-            double buyPrice = PersonalityUtils.round2(price * 1.004);   // 限价打穿卖盘，不落虚拟流动性
+            double buyPrice = PersonalityUtils.round2(price * 1.004);
+            int quantity = s.sizedLimitBuy(buyPrice, ADD_PCT, MAX_POSITION_PCT, 0.50);
+            if (quantity == 0) {
+                return Decision.hold(name, "买入预算、现金或仓位余量不足一股");
+            }
             api.placeOrder(new Order(symbol, Side.BUY, OrderType.LIMIT, buyPrice, quantity, name));
             if (stopOrder != null) {
                 api.cancelOrder(stopOrder);
@@ -207,12 +206,8 @@ public class PreferenceAgent implements TraderAgent {
         double bidPrice = PersonalityUtils.round2(fairValue - price * 0.004);
         double askPrice = PersonalityUtils.round2(fairValue + price * 0.005);
         double equity = s.getCash() + s.getPosition() * price;
-        double positionValue = s.getPosition() * price;
         // 报价也是真实挂单：买单受「单票≤20%」「偏好类总仓位≤50%（现金≥50%兜底）」双约束
-        int bidQty = Math.min((int) (equity * ADD_PCT / bidPrice),
-                (int) (s.getCash() / bidPrice));
-        bidQty = Math.min(bidQty, (int) ((equity * MAX_POSITION_PCT - positionValue) / bidPrice));
-        bidQty = Math.min(bidQty, (int) ((s.getCash() - 0.50 * equity) / bidPrice));
+        int bidQty = s.sizedLimitBuy(bidPrice, ADD_PCT, MAX_POSITION_PCT, 0.50);
         if (bidQty > 0) {
             api.placeOrder(new Order(symbol, Side.BUY, OrderType.LIMIT, bidPrice, bidQty, name));
         }

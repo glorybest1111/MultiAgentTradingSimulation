@@ -41,6 +41,7 @@ public class AdminConsoleView {
     private final ListView<String> monitorList = new ListView<>();
     private final ListView<String> bookList = new ListView<>();
     private final Label statusLabel = new Label();
+    private final Label archiveLabel = new Label();
     private ComboBox<String> bookSymbolBox;
 
     public AdminConsoleView(TradingPlatformApplication app, Session session) {
@@ -139,8 +140,9 @@ public class AdminConsoleView {
         bookList.setPrefHeight(200);
         monitorList.setPrefHeight(200);
 
+        archiveLabel.setWrapText(true);
         HBox actions = new HBox(8, refreshButton, logoutButton);
-        VBox root = new VBox(10, header, newsBox, new HBox(10, monitorBox, bookBox), actions);
+        VBox root = new VBox(10, header, newsBox, new HBox(10, monitorBox, bookBox), archiveLabel, actions);
         root.setPadding(new Insets(12));
 
         this.stage.setScene(new Scene(root, 880, 640));
@@ -155,6 +157,7 @@ public class AdminConsoleView {
         if (!session.isValid()) {
             return;
         }
+        archiveLabel.setText(app.getSimulation().archiveSummary());
         double price = app.getPrice();
         statusLabel.setText(String.format("最新价 %.2f | 第 %d 期 | %s | 九AI磋商定价",
                 price, app.getSimulation().getCurrentTick(),

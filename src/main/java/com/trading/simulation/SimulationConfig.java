@@ -37,6 +37,8 @@ public class SimulationConfig {
     public double moodScale = 0.0005;        // 情绪对价格漂移的影响
     /** 情绪是否参与 Agent 决策（关闭后即为「无情绪」对照组） */
     public boolean sentimentAffectsStrategies = true;
+    /** 单独关闭恐惧对买入预算的调整，保留原策略的新闻和价格信号，供配对实验使用。 */
+    public boolean fearSizingEnabled = true;
     /**
      * v2.0 三AI磋商模式：true 时自动新闻按标的生成（每条新闻只冲击一只股票，
      * 各 AI 只对自己标的的新闻做反应）；false 时保持市场级新闻（旧行为，
@@ -92,6 +94,7 @@ public class SimulationConfig {
         c.moodDecay = moodDecay;
         c.moodScale = moodScale;
         c.sentimentAffectsStrategies = sentimentAffectsStrategies;
+        c.fearSizingEnabled = fearSizingEnabled;
         c.symbolScopedNews = symbolScopedNews;
         c.initialCash = initialCash;
         c.feeRate = feeRate;
