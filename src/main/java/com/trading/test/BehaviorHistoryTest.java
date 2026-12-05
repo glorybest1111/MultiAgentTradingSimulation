@@ -12,6 +12,8 @@ import com.trading.model.Decision;
 import com.trading.model.Order;
 import com.trading.model.OrderType;
 import com.trading.model.Side;
+import com.trading.persistence.AccountStateStore;
+import com.trading.persistence.MarketSnapshotStore;
 import com.trading.simulation.MarketSimulation;
 import com.trading.simulation.SimulationConfig;
 
@@ -19,6 +21,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 
 public final class BehaviorHistoryTest {
     public static void main(String[] args) throws Exception {
@@ -30,6 +33,7 @@ public final class BehaviorHistoryTest {
         Path root = Files.createTempDirectory(Files.createDirectories(Path.of("target")), "history-test-");
         checkArchive(root);
         checkSettlement(root);
+        checkSnapshotReplacement(root);
         System.out.println("BehaviorHistoryTest passed");
     }
 
@@ -90,6 +94,31 @@ public final class BehaviorHistoryTest {
         check(fills.size() == 1 && fills.getFirst().getQuantity() == 2, "partial fill");
         check(a.getTradedNotional() == 2 * bidA.getPrice(), "only filled amount counts");
         check(sim.archiveSummary().contains("成交 1 笔"), "one fill in ledger");
+    }
+
+    private static void checkSnapshotReplacement(Path root) throws Exception {
+        Path file = root.resolve("market-save.txt");
+        MarketSnapshotStore store = new MarketSnapshotStore(file);
+        var snapshot = new MarketSnapshotStore.Snapshot("demo", Map.of("A", 10.0), Map.of("A", 11.0),
+                Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(),
+                List.of(), Map.of("A", new String[]{"市场 | 行情", "-0.5"}));
+        Files.writeString(file, "old");
+        store.save(snapshot);
+        check(store.load().orElseThrow().news().get("A")[0].equals("市场 | 行情"), "market news round trip");
+        String valid = Files.readString(file);
+        var invalid = new MarketSnapshotStore.Snapshot("demo", snapshot.seeds(), snapshot.prices(),
+                Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(),
+                List.of(String.valueOf(Character.MIN_HIGH_SURROGATE)), Map.of());
+        try {
+            store.save(invalid);
+            throw new AssertionError("invalid UTF-8 snapshot should fail");
+        } catch (java.io.UncheckedIOException expected) {
+            check(Files.readString(file).equals(valid), "failed save preserves previous snapshot");
+        }
+        Files.writeString(file, valid + "ai.trader=100,0\n");
+        check(store.load().isEmpty(), "truncated market account rejected before restore");
+        Files.writeString(root.resolve("trader.txt"), "cash=500\npos.A=2\n");
+        check(new AccountStateStore(root).load("trader").isEmpty(), "truncated position handled");
     }
 
     private static void check(boolean condition, String label) {

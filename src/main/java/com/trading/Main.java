@@ -38,6 +38,9 @@ public class Main {
                 java.nio.charset.StandardCharsets.UTF_8));
         String mode = args.length > 0 ? args[0] : "";
         switch (mode) {
+            case "--behavior-batch":
+                com.trading.behavior.BehaviorExperimentMain.runPairedBatch(java.nio.file.Path.of("data"));
+                return;
             case "--behavior":
                 com.trading.behavior.BehaviorExperimentMain.main(new String[0]);
                 return;

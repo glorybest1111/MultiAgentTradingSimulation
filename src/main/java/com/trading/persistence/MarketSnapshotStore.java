@@ -74,7 +74,6 @@ public class MarketSnapshotStore {
     /** 封存：把市场快照写入存档文件（覆盖旧档） */
     public synchronized void save(Snapshot s) {
         try {
-            Files.createDirectories(file.getParent());
             StringBuilder sb = new StringBuilder();
             sb.append("savedAt=").append(s.savedAt()).append('\n');
             for (Map.Entry<String, Double> entry : s.seeds().entrySet()) {
@@ -127,7 +126,7 @@ public class MarketSnapshotStore {
                 sb.append("news.").append(entry.getKey()).append('=')
                         .append(entry.getValue()[0]).append('|').append(entry.getValue()[1]).append('\n');
             }
-            Files.writeString(file, sb.toString(), StandardCharsets.UTF_8);
+            SnapshotFile.replace(file, sb);
         } catch (IOException e) {
             throw new UncheckedIOException("封存市场数据失败: " + file, e);
         }
@@ -190,11 +189,15 @@ public class MarketSnapshotStore {
                             .put(symbol, new double[] { Double.parseDouble(parts[0]),
                                     Double.parseDouble(parts[1]) });
                 } else if (key.startsWith("ai.")) {
-                    aiAccounts.put(key.substring("ai.".length()), parseDoubleArray(value));
+                    double[] account = parseDoubleArray(value);
+                    if (account.length < 4) {
+                        throw new IllegalArgumentException("缺少 AI 账户字段");
+                    }
+                    aiAccounts.put(key.substring("ai.".length()), account);
                 } else if (key.startsWith("trade.")) {
                     tradeHistory.add(value);
                 } else if (key.startsWith("news.")) {
-                    int bar = value.indexOf('|');
+                    int bar = value.lastIndexOf('|');
                     if (bar > 0) {
                         news.put(key.substring("news.".length()),
                                 new String[] { value.substring(0, bar), value.substring(bar + 1) });
@@ -207,7 +210,7 @@ public class MarketSnapshotStore {
             }
             return Optional.of(new Snapshot(savedAt, seeds, prices, candles, buckets, curNotional,
                     curShares, candleMinutes, aiAccounts, aiPositions, tradeHistory, news));
-        } catch (IOException | NumberFormatException e) {
+        } catch (IOException | IllegalArgumentException | IndexOutOfBoundsException e) {
             System.err.println("[封存] 市场存档损坏，忽略: " + file + " (" + e.getMessage() + ")");
             return Optional.empty();
         }

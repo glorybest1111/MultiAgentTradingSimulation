@@ -53,7 +53,6 @@ public class AccountStateStore {
     /** 封存：把账户当前状态写入存档文件（覆盖旧档） */
     public synchronized void save(String username, Account account) {
         try {
-            Files.createDirectories(dir);
             StringBuilder sb = new StringBuilder();
             sb.append("savedAt=").append(LocalDateTime.now().format(FMT)).append('\n');
             sb.append("cash=").append(account.getCash()).append('\n');
@@ -68,7 +67,7 @@ public class AccountStateStore {
                 sb.append("pos.").append(entry.getKey()).append('=')
                         .append(entry.getValue()).append(',').append(avgCost).append('\n');
             }
-            Files.writeString(fileFor(username), sb.toString(), StandardCharsets.UTF_8);
+            SnapshotFile.replace(fileFor(username), sb);
         } catch (IOException e) {
             throw new UncheckedIOException("封存账户数据失败: " + username, e);
         }
@@ -121,7 +120,7 @@ public class AccountStateStore {
             }
             return Optional.of(new State(username, savedAt, cash, realizedPnl, totalFees,
                     tradeCount, positions));
-        } catch (IOException | NumberFormatException e) {
+        } catch (IOException | NumberFormatException | IndexOutOfBoundsException e) {
             System.err.println("[封存] 存档损坏，忽略: " + file + " (" + e.getMessage() + ")");
             return Optional.empty();
         }

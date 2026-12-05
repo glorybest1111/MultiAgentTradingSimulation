@@ -5,8 +5,13 @@ import com.trading.simulation.MarketSimulation;
 import com.trading.simulation.PerformanceTracker;
 import com.trading.simulation.SimulationConfig;
 
+import java.io.IOException;
+import java.io.UncheckedIOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 
 /**
  * 平行实验入口：四类实证行为画像同场竞赛 + 做市商开关对照。
@@ -26,9 +31,9 @@ public final class BehaviorExperimentMain {
         System.out.println();
 
         // 实验 A：四类画像 + 做市商同场竞赛
-        MarketSimulation.Result competition = runCompetition(true);
+        MarketSimulation.Result competition = runCompetition(true, 42, Path.of("data"), "behavior-competition");
         printCompetition(competition);
-        MarketSimulation.Result control = runCompetition(false);
+        MarketSimulation.Result control = runCompetition(false, 42, Path.of("data"), "behavior-competition-fear-off");
         System.out.printf("仅切换恐惧预算规则，同种子、同新闻：开启成交 %,d 股，关闭成交 %,d 股%n",
                 competition.totalVolume, control.totalVolume);
         System.out.println();
@@ -37,15 +42,44 @@ public final class BehaviorExperimentMain {
         printMarketMakerComparison();
     }
 
-    private static MarketSimulation.Result runCompetition(boolean fearSizing) {
+    /** 固定策略种子，仅改变每组的市场路径。同组内只切换买入预算规则。 */
+    public static void runPairedBatch(Path dataDir) {
+        try {
+            Path runs = Files.createDirectories(dataDir.resolve("runs"));
+            Path batch = Files.createTempDirectory(runs, "fear-batch-");
+            List<String> rows = new ArrayList<>();
+            rows.add("market_seed,ticks,volume_off,volume_on,delta_shares");
+            int lower = 0;
+            long totalOff = 0;
+            long totalOn = 0;
+            for (int seed = 40; seed <= 49; seed++) {
+                int off = runCompetition(false, seed, batch, "seed-" + seed + "-off").totalVolume;
+                int on = runCompetition(true, seed, batch, "seed-" + seed + "-on").totalVolume;
+                rows.add(String.format(Locale.ROOT, "%d,%d,%d,%d,%d", seed, COMPETITION_TICKS, off, on, on - off));
+                totalOff += off;
+                totalOn += on;
+                if (on < off) lower++;
+            }
+            Path summary = batch.resolve("paired-volumes.csv");
+            Files.write(summary, rows);
+            System.out.printf(Locale.ROOT, "10 组配对：%d 组成交量下降。关闭合计 %,d 股，开启合计 %,d 股。%n汇总 %s%n",
+                    lower, totalOff, totalOn, summary.toAbsolutePath());
+        } catch (IOException e) {
+            throw new UncheckedIOException("无法保存配对实验结果", e);
+        }
+    }
+
+    private static final int COMPETITION_TICKS = 300;
+
+    private static MarketSimulation.Result runCompetition(boolean fearSizing, long seed, Path dataDir, String name) {
         SimulationConfig config = new SimulationConfig();
-        config.ticks = 300;
-        config.seed = 42;
-        config.experimentName = fearSizing ? "behavior-competition" : "behavior-competition-fear-off";
+        config.ticks = COMPETITION_TICKS;
+        config.seed = seed;
+        config.experimentName = name;
         config.fearSizingEnabled = fearSizing;
         config.dashboardInterval = 0;
 
-        MarketSimulation sim = new MarketSimulation(config);
+        MarketSimulation sim = new MarketSimulation(config, dataDir);
         sim.addAgent(new BehaviorDrivenAgent("OverconfidentTrader",
                 BehaviorProfile.preset("overconfident"), 1001L));
         sim.addAgent(new BehaviorDrivenAgent("LossAverseTrader",

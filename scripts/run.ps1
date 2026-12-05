@@ -9,7 +9,7 @@
     stdout.encoding / stderr.encoding explicitly (JDK 19+).
 
 .PARAMETER Task
-    build | main | behavior | test | smoke | innovation | human | gui          (default: main)
+    build | main | behavior | behavior-batch | test | smoke | innovation | human | gui (default: main)
 
 .PARAMETER Jdk
     JDK home directory (>= 25). Auto-detected when omitted.
@@ -23,7 +23,7 @@
     .\scripts\run.ps1 gui
 #>
 param(
-    [ValidateSet('build', 'main', 'behavior', 'test', 'smoke', 'innovation', 'human', 'gui')]
+    [ValidateSet('build', 'main', 'behavior', 'behavior-batch', 'test', 'smoke', 'innovation', 'human', 'gui')]
     [string]$Task = 'main',
     [string]$Jdk = '',
     [switch]$Log
@@ -164,6 +164,7 @@ switch ($Task) {
     }
     'main' { Invoke-JavaTask @('com.trading.Main') "target\classes;$fxCp" }
     'behavior' { Invoke-JavaTask @('com.trading.Main', '--behavior') "target\classes;$fxCp" }
+    'behavior-batch' { Invoke-JavaTask @('com.trading.Main', '--behavior-batch') "target\classes;$fxCp" }
     'human' { Invoke-JavaTask @('com.trading.Main', '--human') "target\classes;$fxCp" }
     'test' { Invoke-JavaTask @('com.trading.test.CoreEngineTest') "target\classes;$fxCp" }
     'smoke' { Invoke-JavaTask @('com.trading.test.SimulationSmokeTest') "target\classes;$fxCp" }
